@@ -88,9 +88,15 @@ describe('container toolchain', () => {
 
     // Act
     const crashReportingDisabled = launcher.includes('--disable-crash-reporter');
+    const temporaryProfile = launcher.includes(
+      "mkdtempSync(join(tmpdir(), 'recipe-cards-chrome-'))",
+    );
+    const temporaryHome = launcher.includes("HOME: '/tmp'");
 
     // Assert
     expect(crashReportingDisabled).toBe(true);
+    expect(temporaryProfile).toBe(true);
+    expect(temporaryHome).toBe(true);
   });
 
   it('provides an executable Chromium at CHROME_PATH or /usr/bin/chromium', () => {

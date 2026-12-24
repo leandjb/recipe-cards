@@ -4,7 +4,10 @@ FROM node:24.24-trixie-slim
 ENV DEBIAN_FRONTEND=noninteractive \
     CHROME_PATH=/usr/bin/chromium \
     COREPACK_HOME=/tmp/corepack \
-    ASTRO_TELEMETRY_DISABLED=1
+    ASTRO_TELEMETRY_DISABLED=1 \
+    HOME=/tmp \
+    XDG_CONFIG_HOME=/tmp/.config \
+    XDG_CACHE_HOME=/tmp/.cache
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \

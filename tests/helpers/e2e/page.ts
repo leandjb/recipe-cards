@@ -1,4 +1,7 @@
 import puppeteer, { type Browser, type MediaFeature, type Page } from 'puppeteer-core';
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 export const PREVIEW_PORT = 4322;
 export const PREVIEW_ORIGIN = `http://127.0.0.1:${String(PREVIEW_PORT)}`;
@@ -19,6 +22,13 @@ export const launchBrowser = (): Promise<Browser> =>
   puppeteer.launch({
     executablePath: process.env['CHROME_PATH'] ?? '/usr/bin/chromium',
     headless: true,
+    userDataDir: mkdtempSync(join(tmpdir(), 'recipe-cards-chrome-')),
+    env: {
+      ...process.env,
+      HOME: '/tmp',
+      XDG_CONFIG_HOME: '/tmp/.config',
+      XDG_CACHE_HOME: '/tmp/.cache',
+    },
     args: [
       '--no-sandbox',
       '--disable-dev-shm-usage',
