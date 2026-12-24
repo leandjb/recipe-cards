@@ -38,6 +38,28 @@ describe('renderTokensReference', () => {
     );
   });
 
+  it('appends one table per theme with every color of that theme', () => {
+    // Arrange
+    const themes = {
+      'solarized-light': { color: { page: '#FDF6E3', text: '#073642' } },
+    };
+
+    // Act
+    const markdown = renderTokensReference({}, {}, themes);
+
+    // Assert
+    expect(markdown).toContain(
+      [
+        '## theme: solarized-light',
+        '',
+        '| Token | Value |',
+        '| --- | --- |',
+        '| `--color-page` | `#FDF6E3` |',
+        '| `--color-text` | `#073642` |',
+      ].join('\n'),
+    );
+  });
+
   it('starts with a generated-file notice and ends with one newline', () => {
     // Arrange
     const tree = { radius: { control: '0.25rem' } };

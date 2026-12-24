@@ -1,0 +1,16 @@
+.card:hover {
+  transform: scale(1.05);
+}
+
+.skip-link {
+  transform: translateY(-150%);
+}
+
+.card:focus-within {
+  color: var(--color-text);
+  transform: scale(1.02);
+}
+
+.static {
+  transform: scale(1.5);
+}

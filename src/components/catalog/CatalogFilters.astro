@@ -149,7 +149,11 @@ const difficultyLabels = [
   }
 
   .catalog-filters details {
-    border-block-end: var(--size-border-width) solid var(--color-border);
+    border-block-end: var(--size-rule-width) solid var(--color-rule);
+  }
+
+  .catalog-filters details:last-of-type {
+    border-block-end: 0;
   }
 
   .catalog-filters summary {

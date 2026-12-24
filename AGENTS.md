@@ -68,6 +68,7 @@ Each term has an English identifier for code, a Spanish label for the user inter
 | palette primitive        | `Color base`              | One of the six named brand colors that every other color builds on.                         |
 | design token             | `Token de diseño`         | A named visual value, such as a color or a size, emitted as a CSS var.                      |
 | color role               | `Rol de color`            | A design token that names what a color is for, such as text or border.                      |
+| color theme              | `Tema de color`           | A set of color-role values that overrides the base colors on the pages that select it.      |
 | touch target             | `Área táctil`             | The tappable area of a control, at least 48 by 48 CSS pixels.                               |
 | compact height           | `Altura compacta`         | The layout condition for phones held sideways, at most 500 px tall.                         |
 | voice check              | `Revisión de voz`         | The automated check of Spanish text for register, words and length.                         |
@@ -81,7 +82,7 @@ Each term has an English identifier for code, a Spanish label for the user inter
 | `src/lib/copy/`           | All user-facing Spanish copy, in `es-co.ts`, plus the voice checker and the lexicon.                                        |
 | `src/lib/color/`          | Color math, such as the WCAG contrast ratio.                                                                                |
 | `src/lib/brand/`          | Brand data: palette primitives and the page title template.                                                                 |
-| `src/components/brand/`   | Brand components: the header logo and the page metadata.                                                                    |
+| `src/components/brand/`   | Brand components: the site bar with the logo and navigation, and the page metadata.                                         |
 | `src/lib/design/`         | Design tokens, the CSS variable emitter and the token reference renderer.                                                   |
 | `src/lib/domain/`         | Domain catalogs with English ids: difficulty, note types, equipment, cooking methods, flavors, meal types, diets and units. |
 | `src/lib/recipe/`         | Recipe schema factory, validator, content rules, source parsers and low-carb derivation.                                    |
@@ -198,6 +199,8 @@ Project skills live in `.agents/skills/<name>/SKILL.md`. Load a skill when its p
 - Run `pnpm brand:assets` after changing `src/assets/brand/mark.svg`, and commit the files in `public/`. `rsvg-convert` rasterizes the mark, because ImageMagick's own SVG renderer drops strokes.
 - `.unslop-anything/chart.md` records the brand and the accepted design exceptions for `unslop-anything`.
 - Colors and font sizes MUST come from design tokens. Convention tests reject raw values, emoji and the accent color outside the primary button, the lower third and the brand name.
+- Styles under `src/` MUST NOT declare shadows or scale elements on hover or focus; the flat-depth convention test in `tests/unit/conventions/design-conventions.test.ts` fails on both. Use the `rule` color role for decorative separators only.
+- Themes override only color roles. Select one with the `theme` prop of `BaseLayout`, and run `pnpm design:reference` after any theme change.
 - Run `pnpm design:reference` after changing `src/lib/design/tokens.ts`, and commit the skill reference.
 - `src/lib/` modules that `src/tools/` imports use `.ts` extensions in their relative imports too.
 - Icons are inlined with `set:html`, so scoped styles do not reach them. Style them with `:global(...)`.
@@ -209,9 +212,13 @@ Project skills live in `.agents/skills/<name>/SKILL.md`. Load a skill when its p
 - Wake lock is released automatically when hidden and MUST be re-acquired when the document becomes visible again.
 - The Web Audio context for a timer alert MUST be created on a user gesture, such as starting the timer.
 - The cooking route uses `BaseLayout` directly with the brand header disabled, not `PageLayout`.
+- The site bar is sticky except at compact height, `scroll-padding` keeps focus visible below it, and pages set `navCurrent` to mark their section.
 - Safe-area test insets use the `--safe-left`, `--safe-right`, `--safe-top` and `--safe-bottom` CSS custom properties.
 - Only `pnpm import:medlineplus` uses the network. It sends one request per second, and a re-run without `--refresh` makes no request.
 - Never edit `photo.jpg` or `data/medlineplus/`. Re-run the importer; the photo test compares each photo with its recorded hash.
+- Test builds MUST set `ASTRO_CACHE_DIR` and a temporary `--outDir`, as `buildSite()` in `tests/helpers/build.ts` does, so that they never write the production content cache.
+- The production build MUST print no `[WARN]` or `[ERROR]` line; `tests/integration/build/clean-build.test.ts` fails on any.
+- Root config files, such as `vitest.config.ts`, import relative modules with explicit `.ts` extensions.
 
 ## OpenSpec
 

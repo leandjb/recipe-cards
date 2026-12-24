@@ -8,20 +8,40 @@ interface Props {
   image?: string | undefined;
   noindex?: boolean | undefined;
   ogType?: string | undefined;
+  navCurrent?: 'recipes' | undefined;
 }
 
-const { title, description, image, noindex = false, ogType = 'website' } = Astro.props;
+const { title, description, image, noindex = false, ogType = 'website', navCurrent } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description} image={image} noindex={noindex} ogType={ogType}>
-  <a class="skip-link" href="#main-content">
+<BaseLayout
+  title={title}
+  description={description}
+  image={image}
+  noindex={noindex}
+  ogType={ogType}
+  navCurrent={navCurrent}
+>
+  <a slot="before-header" class="skip-link" href="#main-content">
     {copy.site.skipLink}
   </a>
   <main id="main-content" class="page-main" tabindex="-1">
-    <slot />
+    {Astro.slots.has('intro') && (
+      <div class="page-intro">
+        <div class="page-column">
+          <slot name="intro" />
+        </div>
+      </div>
+    )}
+    <div class="page-column page-content">
+      <slot />
+    </div>
   </main>
   <footer class="page-footer">
-    <a href={copy.site.footerUrl}>{copy.site.footerCredit}</a>
+    <div class="page-column page-footer__inner">
+      <p class="page-footer__name">{copy.brand.name}</p>
+      <a href={copy.site.footerUrl}>{copy.site.footerCredit}</a>
+    </div>
   </footer>
 </BaseLayout>
 
@@ -43,20 +63,46 @@ const { title, description, image, noindex = false, ogType = 'website' } = Astro
   }
 
   .page-main {
-    inline-size: min(100%, 75rem);
     min-block-size: 60vh;
+  }
+
+  /* The content column is shared by the intro band, the page content and the footer, so
+     their left edges line up. */
+  .page-column {
+    inline-size: min(100%, 75rem);
     margin-inline: auto;
-    padding-block: var(--space-xl);
     padding-inline-start: max(var(--space-m), var(--safe-left));
     padding-inline-end: max(var(--space-m), var(--safe-right));
   }
 
+  .page-content {
+    padding-block: var(--space-xl);
+  }
+
+  .page-intro {
+    padding-block: var(--space-xl);
+    background-color: var(--color-surface);
+  }
+
   .page-footer {
-    min-block-size: var(--size-touch-min);
     padding-block: var(--space-m);
     padding-block-end: max(var(--space-m), var(--safe-bottom));
-    padding-inline-start: max(var(--space-m), var(--safe-left));
-    padding-inline-end: max(var(--space-m), var(--safe-right));
+    background-color: var(--color-surface);
+  }
+
+  .page-footer__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 var(--space-l);
+  }
+
+  .page-footer__name {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: var(--font-size-1);
+    font-weight: var(--font-weight-display);
+    color: var(--color-text);
   }
 
   .page-footer :global(a) {

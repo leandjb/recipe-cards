@@ -67,8 +67,7 @@ const photoSource = recipe.photo.file;
       </a>
     </h2>
     <DifficultyRating level={recipe.difficulty} />
-    <p class="recipe-card__duration">{duration}</p>
-    {mainFlavors.length > 0 && <p class="recipe-card__flavors">{mainFlavors.join(' \u00b7 ')}</p>}
+    <p class="recipe-card__meta">{[duration, ...mainFlavors].join(' \u00b7 ')}</p>
     {lowCarb && <span class="recipe-card__badge">{copy.diets['low-carb']}</span>}
   </div>
 </article>
@@ -76,27 +75,23 @@ const photoSource = recipe.photo.file;
 <style>
   .recipe-card {
     position: relative;
-    overflow: hidden;
-    background: var(--color-surface);
-    border: var(--size-border-width) solid var(--color-border);
-    border-radius: var(--radius-control);
   }
 
   .recipe-card__media {
     aspect-ratio: 4 / 3;
-    overflow: hidden;
   }
 
   .recipe-card__media :global(img) {
     inline-size: 100%;
     block-size: 100%;
     object-fit: cover;
+    border-radius: var(--radius-media);
   }
 
   .recipe-card__body {
     display: grid;
-    gap: var(--space-s);
-    padding: var(--space-m);
+    gap: var(--space-xs);
+    padding-block-start: var(--space-s);
   }
 
   .recipe-card__title {
@@ -110,15 +105,20 @@ const photoSource = recipe.photo.file;
     min-block-size: var(--size-touch-min);
   }
 
+  .recipe-card:hover .recipe-card__title-link,
+  .recipe-card:focus-within .recipe-card__title-link {
+    text-decoration-thickness: var(--size-border-width);
+  }
+
   .recipe-card__title-link::after {
     position: absolute;
     inset: 0;
     content: '';
   }
 
-  .recipe-card__duration,
-  .recipe-card__flavors {
+  .recipe-card__meta {
     margin: 0;
+    color: var(--color-text-muted);
   }
 
   .recipe-card__badge {
@@ -126,6 +126,6 @@ const photoSource = recipe.photo.file;
     padding: var(--space-2xs) var(--space-s);
     font-weight: var(--font-weight-bold);
     border: var(--size-border-width) solid var(--color-border);
-    border-radius: var(--size-touch-min);
+    border-radius: var(--radius-pill);
   }
 </style>

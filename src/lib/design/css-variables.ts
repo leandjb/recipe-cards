@@ -24,3 +24,17 @@ export const toCssVariables = (tree: TokenTree): string =>
   tokenEntries(tree)
     .map(([name, value]) => `${name}: ${value};`)
     .join(' ');
+
+export type ThemeRecord = Readonly<Record<string, { readonly color: TokenTree }>>;
+
+// One block per theme. The attribute selector also matches nested elements, such as the style guide swatches.
+export const toThemeCss = (themes: ThemeRecord): string =>
+  Object.entries(themes)
+    .map(([name, theme]) => {
+      const selector = `:root[data-theme='${name}'], [data-theme='${name}']`;
+      const declarations = tokenEntries({ color: theme.color })
+        .map(([property, value]) => `${property}: ${value};`)
+        .join(' ');
+      return `${selector} { ${declarations} }`;
+    })
+    .join('\n');

@@ -1,6 +1,7 @@
 import type { Browser, Page } from 'puppeteer-core';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { copy } from '../../src/lib/copy/es-co';
+import { expectNoA11yViolations } from '../helpers/e2e/assertions';
 import { launchBrowser, openPage, SITE_PATH } from '../helpers/e2e/page';
 
 const PHONE = { width: 390, height: 844 };
@@ -183,5 +184,99 @@ describe('cooking mode', () => {
 
     // Assert
     expect(errors).toEqual([]);
+  });
+
+  it('paints the cooking page with the solarized-light theme', async () => {
+    // Arrange
+    const { page } = await openPage(browser, `${SITE_PATH}recetas/pollo-con-mole/cocinar/`, PHONE);
+
+    // Act
+    const background = await page.$eval(
+      'body',
+      (element) => getComputedStyle(element).backgroundColor,
+    );
+    const stepColor = await page.$eval(
+      'section.step[aria-current="step"]',
+      (element) => getComputedStyle(element).color,
+    );
+
+    // Assert
+    expect(background).toBe('rgb(253, 246, 227)');
+    expect(stepColor).toBe('rgb(7, 54, 66)');
+  });
+
+  it('keeps the brand background on the recipe page', async () => {
+    // Arrange
+    const { page } = await openPage(browser, `${SITE_PATH}recetas/pollo-con-mole/`, PHONE);
+
+    // Act
+    const background = await page.$eval(
+      'body',
+      (element) => getComputedStyle(element).backgroundColor,
+    );
+
+    // Assert
+    expect(background).toBe('rgb(250, 246, 239)');
+  });
+
+  it('keeps the solarized-light background with a dark system color scheme', async () => {
+    // Arrange
+    const { page } = await openPage(browser, `${SITE_PATH}recetas/pollo-con-mole/cocinar/`, PHONE, {
+      mediaFeatures: [{ name: 'prefers-color-scheme', value: 'dark' }],
+    });
+
+    // Act
+    const background = await page.$eval(
+      'body',
+      (element) => getComputedStyle(element).backgroundColor,
+    );
+
+    // Assert
+    expect(background).toBe('rgb(253, 246, 227)');
+  });
+
+  it('keeps the solarized-light background without JavaScript', async () => {
+    // Arrange
+    const noJsPage = await browser.newPage();
+    await noJsPage.setViewport(PHONE);
+    await noJsPage.setJavaScriptEnabled(false);
+
+    // Act
+    await noJsPage.goto(`http://127.0.0.1:4322${SITE_PATH}recetas/pollo-con-mole/cocinar/`, {
+      waitUntil: 'load',
+    });
+    const background = await noJsPage.$eval(
+      'body',
+      (element) => getComputedStyle(element).backgroundColor,
+    );
+
+    // Assert
+    expect(background).toBe('rgb(253, 246, 227)');
+  });
+
+  it('gives the timer dialog the theme page background', async () => {
+    // Arrange
+    const { page } = await openPage(browser, `${SITE_PATH}recetas/pollo-con-mole/cocinar/`, PHONE);
+
+    // Act
+    await page.$eval('[data-cooking-timer-dialog]', (element) => {
+      (element as HTMLDialogElement).showModal();
+    });
+    const background = await page.$eval(
+      '[data-cooking-timer-dialog]',
+      (element) => getComputedStyle(element).backgroundColor,
+    );
+
+    // Assert
+    expect(background).toBe('rgb(253, 246, 227)');
+  });
+
+  it('passes the accessibility audit on the cooking page at phone size', async () => {
+    // Arrange
+    const { page } = await openPage(browser, `${SITE_PATH}recetas/pollo-con-mole/cocinar/`, PHONE);
+
+    // Act
+    // Assert
+    await expectNoA11yViolations(page);
   });
 });

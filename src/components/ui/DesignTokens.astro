@@ -1,9 +1,9 @@
 ---
-import { toCssVariables } from '../../lib/design/css-variables';
-import { tokens } from '../../lib/design/tokens';
+import { toCssVariables, toThemeCss } from '../../lib/design/css-variables';
+import { themes, tokens } from '../../lib/design/tokens';
 
-// Every design token as a custom property on the root element.
-const css = `:root { ${toCssVariables(tokens)} }`;
+// Every design token on the root element, then each theme's color overrides.
+const css = `:root { ${toCssVariables(tokens)} }\n${toThemeCss(themes)}`;
 ---
 
 <style is:inline set:html={css} />

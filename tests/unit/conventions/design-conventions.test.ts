@@ -1,6 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import { describe, it, expect } from 'vitest';
 import { checkRepositoryAccentUsage } from '../../helpers/conventions/accent-usage';
+import { checkRepositoryFlatDepth } from '../../helpers/conventions/flat-depth';
 import { checkRepositoryNoEmoji } from '../../helpers/conventions/no-emoji';
 import { checkRepositoryRawValues } from '../../helpers/conventions/raw-values';
 
@@ -35,6 +36,17 @@ describe('design conventions in src/', () => {
 
     // Act
     const violations = checkRepositoryNoEmoji(root);
+
+    // Assert
+    expect(violations).toEqual([]);
+  });
+
+  it('declares no shadows and no hover scaling', () => {
+    // Arrange
+    const root = repoRoot;
+
+    // Act
+    const violations = checkRepositoryFlatDepth(root);
 
     // Assert
     expect(violations).toEqual([]);

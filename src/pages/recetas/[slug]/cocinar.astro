@@ -25,6 +25,7 @@ const { recipe, slug } = Astro.props;
   description={recipe.summary}
   noindex
   showBrandHeader={false}
+  theme="solarized-light"
 >
   <CookingPage recipe={recipe} slug={slug} />
 </BaseLayout>

@@ -14,6 +14,17 @@
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
 
+/* Keeps focused elements and fragment targets below the sticky site bar. */
+html {
+  scroll-padding-block-start: calc(var(--size-site-bar) + var(--safe-top) + var(--space-s));
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  html {
+    scroll-padding-block-start: var(--space-s);
+  }
+}
+
 body {
   margin: 0;
   font-family: var(--font-body);

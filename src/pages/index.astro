@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import Mark from '../assets/brand/mark.svg';
 import PageLayout from '../layouts/PageLayout.astro';
 import RecipeCard from '../components/catalog/RecipeCard.astro';
 import CatalogFilters from '../components/catalog/CatalogFilters.astro';
@@ -25,12 +26,15 @@ const filterIndex = buildFilterIndex(
 const indexJson = JSON.stringify(filterIndex);
 ---
 
-<PageLayout>
-  <section class="catalog">
-    <header class="catalog__heading">
-      <h1>{copy.catalog.title}</h1>
-      <p>{copy.catalog.lead}</p>
-    </header>
+<PageLayout navCurrent="recipes">
+  <section slot="intro" class="home-intro">
+    <Mark class="home-intro__mark" aria-hidden="true" />
+    <h1>{copy.brand.slogan}</h1>
+    <p>{copy.catalog.lead}</p>
+  </section>
+
+  <section id="recetas" class="catalog" aria-labelledby="recetas-title">
+    <h2 id="recetas-title">{copy.catalog.title}</h2>
 
     <div class="catalog__layout">
       <aside class="catalog__filters">
@@ -48,17 +52,24 @@ const indexJson = JSON.stringify(filterIndex);
 </PageLayout>
 
 <style>
-  .catalog__heading {
-    margin-block-end: var(--space-xl);
+  .home-intro__mark {
+    display: block;
+    inline-size: var(--font-size-4);
+    block-size: var(--font-size-4);
+    margin-block-end: var(--space-s);
   }
 
-  .catalog__heading h1,
-  .catalog__heading p {
+  .home-intro h1,
+  .home-intro p {
     margin-block: 0;
   }
 
-  .catalog__heading p {
+  .home-intro p {
     margin-block-start: var(--space-s);
+  }
+
+  .catalog h2 {
+    margin-block: 0 var(--space-xl);
   }
 
   .catalog__layout {
@@ -69,7 +80,7 @@ const indexJson = JSON.stringify(filterIndex);
   .catalog__results {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
-    gap: var(--space-m);
+    gap: var(--space-xl) var(--space-m);
     margin: 0;
     padding: 0;
     list-style: none;
@@ -83,7 +94,7 @@ const indexJson = JSON.stringify(filterIndex);
 
     .catalog__filters {
       position: sticky;
-      inset-block-start: var(--space-m);
+      inset-block-start: calc(var(--size-site-bar) + var(--space-m));
     }
   }
 </style>

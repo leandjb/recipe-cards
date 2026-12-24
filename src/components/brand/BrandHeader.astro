@@ -2,49 +2,92 @@
 import Mark from '../../assets/brand/mark.svg';
 import { copy } from '../../lib/copy/es-co';
 import { href } from '../../lib/site/paths';
+
+interface Props {
+  // The section of the page that is current, set by the page that renders the bar.
+  current?: 'recipes' | undefined;
+}
+
+const { current } = Astro.props;
 ---
 
-<header class="brand-header">
-  <a class="brand-header__home" href={href('/')} aria-label={copy.brand.homeLinkLabel}>
-    <Mark class="brand-header__mark" aria-hidden="true" />
-    <span class="brand-header__name">{copy.brand.name}</span>
-  </a>
-  <p class="brand-header__slogan">{copy.brand.slogan}</p>
+<header class="site-bar">
+  <nav class="site-bar__nav" aria-label={copy.nav.label}>
+    <a class="site-bar__home" href={href('/')} aria-label={copy.brand.homeLinkLabel}>
+      <Mark class="site-bar__mark" aria-hidden="true" />
+      <span class="site-bar__name">{copy.brand.name}</span>
+    </a>
+    <a
+      class="site-bar__link"
+      href={href('/#recetas')}
+      aria-current={current === 'recipes' ? 'page' : undefined}
+    >
+      {copy.nav.recipes}
+    </a>
+  </nav>
 </header>
 
 <style>
-  .brand-header {
-    padding-block-start: max(var(--space-m), var(--safe-top));
-    padding-block-end: var(--space-m);
+  .site-bar {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    min-block-size: var(--size-site-bar);
+    padding-block-start: max(var(--space-s), var(--safe-top));
+    padding-block-end: var(--space-s);
     padding-inline-start: max(var(--space-m), var(--safe-left));
     padding-inline-end: max(var(--space-m), var(--safe-right));
+    background-color: var(--color-page);
+    border-block-end: var(--size-rule-width) solid var(--color-rule);
   }
 
-  .brand-header__home {
+  /* At compact height the bar scrolls away, so it takes no space from the content. */
+  @media (orientation: landscape) and (max-height: 500px) {
+    .site-bar {
+      position: static;
+    }
+  }
+
+  .site-bar__nav {
+    inline-size: min(100%, 75rem);
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-s);
+  }
+
+  /* The mark is one line tall, like the name, so both share one line box and one center. */
+  .site-bar__home {
     display: inline-flex;
     align-items: center;
     gap: var(--space-s);
-    min-height: var(--size-touch-min);
+    min-block-size: var(--size-touch-min);
+    font-size: var(--font-size-2);
+    line-height: var(--font-line-height-heading);
     text-decoration: none;
   }
 
-  .brand-header__mark {
-    width: var(--size-touch-min);
-    height: var(--size-touch-min);
+  .site-bar__mark {
+    inline-size: 1lh;
+    block-size: 1lh;
     flex: none;
   }
 
-  .brand-header__name {
+  .site-bar__name {
     font-family: var(--font-display);
-    font-size: var(--font-size-2);
     font-weight: var(--font-weight-display);
-    line-height: var(--font-line-height-heading);
     color: var(--color-accent);
   }
 
-  .brand-header__slogan {
-    margin: var(--space-2xs) 0 0;
-    font-size: var(--font-size-small);
-    color: var(--color-text-muted);
+  .site-bar__link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--size-touch-min);
+    text-decoration: none;
+  }
+
+  .site-bar__link[aria-current='page'] {
+    border-block-end: var(--size-focus-width) solid var(--color-text);
   }
 </style>

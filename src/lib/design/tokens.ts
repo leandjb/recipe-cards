@@ -14,27 +14,56 @@ const deepFreeze = <T extends object>(value: T): DeepReadonly<T> => {
 // Warm gold shared by the rating stars and the `important` note border.
 const GOLD = '#9A6510';
 
+const color: ColorTokens = {
+  page: palette.harina,
+  surface: palette.lino,
+  text: palette.espresso,
+  textMuted: palette.nuez,
+  accent: palette.icaco,
+  onAccent: '#FFFFFF',
+  border: '#857463',
+  focus: palette.espresso,
+  rating: GOLD,
+  rule: '#C8B9A6',
+  note: {
+    important: { background: '#FBE7B8', border: GOLD },
+    'grandma-secret': { background: '#E4EBD9', border: palette.hoja },
+    substitution: { background: '#E1EAF2', border: '#3B6687' },
+    'food-safety': { background: '#F7E0DA', border: '#A2402C' },
+    storage: { background: '#E7E9EC', border: '#556574' },
+  },
+};
+
+interface NoteColors {
+  readonly background: string;
+  readonly border: string;
+}
+
+// The shape every theme's colors must have. TypeScript rejects a theme that misses a role.
+export interface ColorTokens {
+  readonly page: string;
+  readonly surface: string;
+  readonly text: string;
+  readonly textMuted: string;
+  readonly accent: string;
+  readonly onAccent: string;
+  readonly border: string;
+  readonly focus: string;
+  readonly rating: string;
+  readonly rule: string;
+  readonly note: {
+    readonly important: NoteColors;
+    readonly 'grandma-secret': NoteColors;
+    readonly substitution: NoteColors;
+    readonly 'food-safety': NoteColors;
+    readonly storage: NoteColors;
+  };
+}
+
 // The single source of visual decisions. `toCssVariables()` emits it as custom properties;
 // tests assert every accessibility guarantee on these values.
 export const tokens = deepFreeze({
-  color: {
-    page: palette.harina,
-    surface: palette.lino,
-    text: palette.espresso,
-    textMuted: palette.nuez,
-    accent: palette.icaco,
-    onAccent: '#FFFFFF',
-    border: '#857463',
-    focus: palette.espresso,
-    rating: GOLD,
-    note: {
-      important: { background: '#FBE7B8', border: GOLD },
-      'grandma-secret': { background: '#E4EBD9', border: palette.hoja },
-      substitution: { background: '#E1EAF2', border: '#3B6687' },
-      'food-safety': { background: '#F7E0DA', border: '#A2402C' },
-      storage: { background: '#E7E9EC', border: '#556574' },
-    },
-  },
+  color,
   font: {
     display: "'Fraunces Variable', Georgia, serif",
     body: "'Atkinson Hyperlegible Next Variable', system-ui, sans-serif",
@@ -60,18 +89,47 @@ export const tokens = deepFreeze({
     '2xl': '3rem',
     '3xl': '4rem',
   },
-  radius: { control: '0.25rem', media: '0.5rem' },
+  radius: { control: '0.5rem', media: '0.75rem', pill: '999rem' },
   size: {
     touchMin: '3rem',
+    siteBar: '4.5rem',
     controlPrimary: '3.5rem',
     checkboxBox: '2rem',
     focusWidth: '3px',
     focusOffset: '2px',
     borderWidth: '2px',
+    ruleWidth: '1px',
     lowerThirdBand: '0.5rem',
   },
   motion: { duration: '150ms' },
 });
+
+// Color-only overrides of `tokens`. Each theme is selected with the `theme` prop of `BaseLayout`.
+export const themes = deepFreeze({
+  'solarized-light': {
+    color: {
+      page: '#FDF6E3',
+      surface: '#EEE8D5',
+      text: '#073642',
+      textMuted: '#36474D',
+      accent: '#86300A',
+      onAccent: '#FDF6E3',
+      border: '#586E75',
+      focus: '#073642',
+      rating: '#8A6A00',
+      rule: '#93A1A1',
+      note: {
+        important: { background: '#F7EBC6', border: '#8A6A00' },
+        'grandma-secret': { background: '#ECEFD0', border: '#5F6E00' },
+        substitution: { background: '#E0ECF4', border: '#1F6FA8' },
+        'food-safety': { background: '#F9E1DA', border: '#B02A27' },
+        storage: { background: '#DCEFEA', border: '#1D746C' },
+      },
+    } satisfies ColorTokens,
+  },
+});
+
+export type ThemeName = keyof typeof themes;
 
 export type Tokens = typeof tokens;
 

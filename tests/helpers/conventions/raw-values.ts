@@ -43,7 +43,7 @@ const astroStyleLines = (content: string): string[] => {
   });
 };
 
-const scannedLines = (file: string, content: string): string[] => {
+export const scannedStyleLines = (file: string, content: string): string[] => {
   if (EXEMPT.includes(file) || EXEMPT_PREFIXES.some((prefix) => file.startsWith(prefix))) {
     return [];
   }
@@ -60,7 +60,9 @@ const scannedLines = (file: string, content: string): string[] => {
 };
 
 export const checkRawValues = (file: string, content: string): LineViolation[] =>
-  file.startsWith('src/') ? violationsPerLine(file, scannedLines(file, content), problemIn) : [];
+  file.startsWith('src/')
+    ? violationsPerLine(file, scannedStyleLines(file, content), problemIn)
+    : [];
 
 export const checkRepositoryRawValues = (root: string): LineViolation[] =>
   readTrackedTextFiles(root, 'src/').flatMap(({ file, content }) => checkRawValues(file, content));

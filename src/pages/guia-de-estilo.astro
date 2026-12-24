@@ -11,7 +11,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { contrastRatio } from '../lib/color/contrast';
 import { copy } from '../lib/copy/es-co';
 import { cssVariableName, tokenEntries } from '../lib/design/css-variables';
-import { tokens } from '../lib/design/tokens';
+import { themes, tokens, type ColorTokens } from '../lib/design/tokens';
 import { cookingMethods } from '../lib/domain/cooking-methods';
 import { difficultyLevels } from '../lib/domain/difficulty';
 import { noteTypes } from '../lib/domain/note-types';
@@ -41,7 +41,7 @@ const swatch = (
 });
 
 // Each color is measured against the background it is meant to be used with.
-const roleSwatches: Swatch[] = [
+const roleSwatches = (color: ColorTokens): Swatch[] => [
   swatch(['color', 'page'], color.page, ['color', 'text'], color.text),
   swatch(['color', 'surface'], color.surface, ['color', 'text'], color.text),
   swatch(['color', 'text'], color.text, ['color', 'page'], color.page),
@@ -51,20 +51,33 @@ const roleSwatches: Swatch[] = [
   swatch(['color', 'border'], color.border, ['color', 'page'], color.page),
   swatch(['color', 'focus'], color.focus, ['color', 'page'], color.page),
   swatch(['color', 'rating'], color.rating, ['color', 'page'], color.page),
+  swatch(['color', 'rule'], color.rule, ['color', 'page'], color.page),
 ];
 
-const noteSwatches: Swatch[] = noteTypes.flatMap(({ id }) => {
-  const { background, border } = color.note[id];
-  return [
-    swatch(['color', 'note', id, 'background'], background, ['color', 'text'], color.text),
-    swatch(
-      ['color', 'note', id, 'border'],
-      border,
-      ['color', 'note', id, 'background'],
-      background,
-    ),
-  ];
-});
+const noteSwatches = (color: ColorTokens): Swatch[] =>
+  noteTypes.flatMap(({ id }) => {
+    const { background, border } = color.note[id];
+    return [
+      swatch(['color', 'note', id, 'background'], background, ['color', 'text'], color.text),
+      swatch(
+        ['color', 'note', id, 'border'],
+        border,
+        ['color', 'note', id, 'background'],
+        background,
+      ),
+    ];
+  });
+
+// Brand colors first, then one section per theme. Theme swatches read the theme's own variables.
+const colorSections = [
+  { heading: text.sections.colors, swatches: roleSwatches(color), theme: undefined },
+  { heading: text.sections.noteColors, swatches: noteSwatches(color), theme: undefined },
+  ...Object.entries(themes).map(([name, theme]) => ({
+    heading: `${text.sections.colorTheme}: ${name}`,
+    swatches: [...roleSwatches(theme.color), ...noteSwatches(theme.color)],
+    theme: name,
+  })),
+];
 
 const ratio = new Intl.NumberFormat('es-CO', { maximumFractionDigits: 1 });
 const contrastOf = ({ value, backgroundValue }: Swatch): string =>
@@ -83,11 +96,8 @@ const iconNames = Object.keys(import.meta.glob('../assets/icons/*.svg'))
     <h1>{text.title}</h1>
     <p>{text.intro}</p>
 
-    {[
-      { heading: text.sections.colors, swatches: roleSwatches },
-      { heading: text.sections.noteColors, swatches: noteSwatches },
-    ].map(({ heading, swatches }) => (
-      <section>
+    {colorSections.map(({ heading, swatches, theme }) => (
+      <section data-theme={theme}>
         <h2>{heading}</h2>
         <ul class="guide__swatches">
           {swatches.map((entry) => (

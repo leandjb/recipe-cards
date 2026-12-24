@@ -9,6 +9,8 @@ services:
     volumes:
       - .:/workspace
       - pnpm-store:/pnpm-store
+      - ${HOME}/.config/gh:/home/node/.config/gh
+      - ${HOME}/.ssh:/home/node/.ssh:ro
 
   dev:
     extends: app

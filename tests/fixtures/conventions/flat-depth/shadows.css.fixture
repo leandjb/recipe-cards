@@ -1,0 +1,12 @@
+.card {
+  box-shadow: 0 2px 4px var(--color-text);
+}
+
+.title {
+  text-shadow: 1px 1px var(--color-text);
+}
+
+.flat {
+  box-shadow: none;
+  text-shadow: none;
+}

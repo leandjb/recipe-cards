@@ -14,6 +14,22 @@ import { describe, it, expect } from 'vitest';
 
 const repoRoot = fileURLToPath(new URL('../../../', import.meta.url));
 
+const ROOT_CONFIGS = [
+  'astro.config.ts',
+  'vitest.config.ts',
+  'eslint.config.ts',
+  'prettier.config.ts',
+];
+const RELATIVE_IMPORT = /\bfrom\s+['"](\.{1,2}\/[^'"]*)['"]/g;
+const HAS_EXTENSION = /\.(?:[cm]?[jt]s|json)$/;
+
+// Lists the relative import specifiers without a file extension, as `file: specifier`.
+const findExtensionlessImports = (file: string): string[] =>
+  [...readFileSync(join(repoRoot, file), 'utf8').matchAll(RELATIVE_IMPORT)]
+    .map((match) => match[1] ?? '')
+    .filter((specifier) => !HAS_EXTENSION.test(specifier))
+    .map((specifier) => `${file}: ${specifier}`);
+
 const readPackageManager = (): string => {
   const manifest = JSON.parse(readFileSync(join(repoRoot, 'package.json'), 'utf8')) as {
     packageManager?: string;
@@ -97,6 +113,17 @@ describe('container toolchain', () => {
     expect(crashReportingDisabled).toBe(true);
     expect(temporaryProfile).toBe(true);
     expect(temporaryHome).toBe(true);
+  });
+
+  it('imports relative modules with a file extension in the root config files', () => {
+    // Arrange
+    const files = ROOT_CONFIGS;
+
+    // Act
+    const extensionless = files.flatMap(findExtensionlessImports);
+
+    // Assert
+    expect(extensionless, extensionless.join('\n')).toEqual([]);
   });
 
   it('provides an executable Chromium at CHROME_PATH or /usr/bin/chromium', () => {

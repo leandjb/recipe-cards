@@ -16,6 +16,10 @@ export const copy = {
     footerCredit: 'Fuente: MedlinePlus, Biblioteca Nacional de Medicina',
     footerUrl: 'https://medlineplus.gov/spanish/recetas/',
   },
+  nav: {
+    label: 'Principal',
+    recipes: 'Recetas',
+  },
   notFound: {
     title: 'Página no encontrada',
     message:
@@ -185,6 +189,7 @@ export const copy = {
     sections: {
       colors: 'Colores',
       noteColors: 'Colores de las notas',
+      colorTheme: 'Tema de color',
       fontSizes: 'Tamaños de letra',
       space: 'Espacios',
       buttons: 'Botones',

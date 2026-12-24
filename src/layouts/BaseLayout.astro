@@ -5,6 +5,7 @@ import '../styles/global.css';
 import BrandHeader from '../components/brand/BrandHeader.astro';
 import SeoHead from '../components/brand/SeoHead.astro';
 import DesignTokens from '../components/ui/DesignTokens.astro';
+import type { ThemeName } from '../lib/design/tokens';
 
 interface Props {
   title?: string | undefined;
@@ -14,6 +15,10 @@ interface Props {
   noindex?: boolean;
   ogType?: string;
   showBrandHeader?: boolean;
+  // The section of the page that the site bar marks as current.
+  navCurrent?: 'recipes' | undefined;
+  // Sets the color theme on the root element, so backgrounds and dialogs inherit it.
+  theme?: ThemeName;
 }
 
 const {
@@ -23,10 +28,12 @@ const {
   noindex = false,
   ogType = 'website',
   showBrandHeader = true,
+  navCurrent,
+  theme,
 } = Astro.props;
 ---
 
-<html lang="es-CO">
+<html lang="es-CO" data-theme={theme}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -41,7 +48,8 @@ const {
     <DesignTokens />
   </head>
   <body>
-    {showBrandHeader && <BrandHeader />}
+    <slot name="before-header" />
+    {showBrandHeader && <BrandHeader current={navCurrent} />}
     <slot />
   </body>
 </html>

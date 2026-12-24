@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, it, expect, beforeAll } from 'vitest';
 import StyleGuide from '../../../src/pages/guia-de-estilo.astro';
 import { tokenEntries } from '../../../src/lib/design/css-variables';
-import { tokens } from '../../../src/lib/design/tokens';
+import { themes, tokens } from '../../../src/lib/design/tokens';
 import { cookingMethods } from '../../../src/lib/domain/cooking-methods';
 import { noteTypes } from '../../../src/lib/domain/note-types';
 import { metaContent, tagsOf, type Attributes } from '../../helpers/html';
@@ -16,6 +16,16 @@ const withClass = (tags: readonly Attributes[], className: string): Attributes[]
 
 const countAttribute = (html: string, name: string, value: string): number =>
   html.split(`${name}="${value}"`).length - 1;
+
+// A theme section wraps the swatches of one color theme, so it is matched by its data-theme attribute.
+const THEME_SECTION = /<section[^>]*data-theme="[^"]*"[^>]*>[\s\S]*?<\/section>/g;
+
+const themeSection = (html: string, theme: string): string =>
+  [...html.matchAll(THEME_SECTION)]
+    .map((match) => match[0])
+    .find((section) => section.includes(`data-theme="${theme}"`)) ?? '';
+
+const outsideThemeSections = (html: string): string => html.replace(THEME_SECTION, '');
 
 describe('style guide page', () => {
   let html = '';
@@ -42,7 +52,8 @@ describe('style guide page', () => {
       .filter((name) => /^--(?:color|font-size|space)-/.test(name));
 
     // Act
-    const wrong = names.filter((name) => countAttribute(html, 'data-token', name) !== 1);
+    const outside = outsideThemeSections(html);
+    const wrong = names.filter((name) => countAttribute(outside, 'data-token', name) !== 1);
 
     // Assert
     expect(names.length).toBeGreaterThan(20);
@@ -58,7 +69,27 @@ describe('style guide page', () => {
 
     // Assert
     expect(missing).toEqual([]);
-    expect(html.split(':1<').length - 1).toBe(colors.length);
+    expect(outsideThemeSections(html).split(':1<').length - 1).toBe(colors.length);
+  });
+
+  it('renders one theme section with every color role and note color of the theme', () => {
+    // Arrange
+    const section = themeSection(html, 'solarized-light');
+    const expected = tokenEntries({ color: themes['solarized-light'].color }).map(
+      ([name, value]) => ({ name, value }),
+    );
+
+    // Act
+    const names = [...section.matchAll(/data-token="([^"]+)"/g)].map((match) => match[1]);
+    const missing = expected.filter(
+      ({ name, value }) => !names.includes(name) || !section.includes(`>${value}<`),
+    );
+
+    // Assert
+    expect(section).not.toBe('');
+    expect(names.sort()).toEqual(expected.map(({ name }) => name).sort());
+    expect(missing).toEqual([]);
+    expect(section.split(':1<').length - 1).toBe(expected.length);
   });
 
   it('renders the five note types', () => {

@@ -1,29 +1,8 @@
-import { mkdirSync, mkdtempSync, rmSync } from 'node:fs';
-import { join } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import { afterEach, describe, it, expect } from 'vitest';
-import { runCommand } from '../../helpers/process';
-
-const repoRoot = fileURLToPath(new URL('../../../', import.meta.url));
-const outDirs: string[] = [];
-
-// Builds into a temporary folder inside the ignored .astro/ folder, because Astro moves files
-// into the output folder and a rename across file systems fails.
-const build = (recipesDir: string) => {
-  const parent = join(repoRoot, '.astro');
-  mkdirSync(parent, { recursive: true });
-  const outDir = mkdtempSync(join(parent, 'build-test-'));
-  outDirs.push(outDir);
-  return runCommand('pnpm', ['exec', 'astro', 'build', '--outDir', outDir], {
-    cwd: repoRoot,
-    env: { RECIPES_DIR: recipesDir, ASTRO_TELEMETRY_DISABLED: '1' },
-  });
-};
+import { buildSite, removeSiteBuilds } from '../../helpers/build';
 
 afterEach(() => {
-  for (const dir of outDirs.splice(0)) {
-    rmSync(dir, { recursive: true, force: true });
-  }
+  removeSiteBuilds();
 });
 
 describe('site build with recipe content', () => {
@@ -32,7 +11,7 @@ describe('site build with recipe content', () => {
     const recipesDir = './tests/fixtures/recipes/valid';
 
     // Act
-    const result = build(recipesDir);
+    const result = buildSite({ recipesDir, ownCache: true });
 
     // Assert
     expect(result.status, result.output).toBe(0);
@@ -46,7 +25,7 @@ describe('site build with recipe content', () => {
       const recipesDir = './tests/fixtures/recipes/invalid';
 
       // Act
-      const result = build(recipesDir);
+      const result = buildSite({ recipesDir, ownCache: true });
 
       // Assert
       expect(result.status).not.toBe(0);

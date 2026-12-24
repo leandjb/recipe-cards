@@ -36,6 +36,7 @@ const shareImage = await getImage({
 const site = import.meta.env.SITE;
 const base = import.meta.env.BASE_URL;
 const pageUrl = absoluteUrl(site, base, Astro.url.pathname);
+const hasNotes = (recipe.notes ?? []).length > 0;
 ---
 
 <PageLayout
@@ -56,12 +57,22 @@ const pageUrl = absoluteUrl(site, base, Astro.url.pathname);
         <RecipeFacts recipe={recipe} />
         <CookingEntry slug={slug} />
         <RecipeOrigin origin={recipe.origin} />
-        <IngredientChecklist ingredients={recipe.ingredients} slug={slug} />
+        <div class="recipe-section recipe-section--first">
+          <IngredientChecklist ingredients={recipe.ingredients} slug={slug} />
+        </div>
       </div>
       <div class="recipe-page__right">
-        <RecipeSteps steps={recipe.steps} />
-        <RecipeNotes notes={recipe.notes} />
-        <SourceAttribution recipe={recipe} slug={slug} pageUrl={pageUrl} />
+        <div class="recipe-section">
+          <RecipeSteps steps={recipe.steps} />
+        </div>
+        {hasNotes && (
+          <div class="recipe-section">
+            <RecipeNotes notes={recipe.notes} />
+          </div>
+        )}
+        <div class="recipe-section">
+          <SourceAttribution recipe={recipe} slug={slug} pageUrl={pageUrl} />
+        </div>
       </div>
     </div>
   </article>
@@ -93,6 +104,17 @@ const pageUrl = absoluteUrl(site, base, Astro.url.pathname);
   .recipe-page__layout {
     display: grid;
     gap: var(--space-xl);
+  }
+
+  /* A hairline rule and space separate the main sections; the first section has no rule. */
+  .recipe-section {
+    padding-block-start: var(--space-xl);
+    border-block-start: var(--size-rule-width) solid var(--color-rule);
+  }
+
+  .recipe-section--first {
+    padding-block-start: 0;
+    border-block-start: 0;
   }
 
   .recipe-page__left,

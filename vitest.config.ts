@@ -1,6 +1,6 @@
 /// <reference types="vitest/config" />
 import { getViteConfig } from 'astro/config';
-import astroConfig from './astro.config';
+import astroConfig from './astro.config.ts';
 
 // Vitest serves modules from '/', so expose the Astro base path the build uses.
 const env = { BASE_URL: `${astroConfig.base ?? ''}/` };

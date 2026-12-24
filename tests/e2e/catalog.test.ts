@@ -1,9 +1,17 @@
 import type { Browser } from 'puppeteer-core';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { tokens } from '../../src/lib/design/tokens';
 import { matches, type FilterIndexEntry } from '../../src/lib/filters/match';
+import { expectFocusRing } from '../helpers/e2e/assertions';
+import { hexToRgb } from '../helpers/e2e/dom-audits';
 import { launchBrowser, openPage, SITE_PATH } from '../helpers/e2e/page';
 
 const PHONE = { width: 390, height: 844 };
+const DESKTOP = { width: 1440, height: 900 };
+const EDITORIAL_VIEWPORTS = [
+  ['phone', PHONE],
+  ['desktop', DESKTOP],
+] as const;
 
 const readIndex = async (page: import('puppeteer-core').Page): Promise<FilterIndexEntry[]> =>
   page.$eval('#recipe-index', (element) => JSON.parse(element.textContent) as FilterIndexEntry[]);
@@ -224,5 +232,130 @@ describe('catalog page', () => {
     expect([200, 304]).toContain(response.status());
     expect(cards.length).toBeGreaterThan(0);
     expect(formHidden).toBe(true);
+  });
+
+  describe.each(EDITORIAL_VIEWPORTS)('editorial styles on %s', (_name, viewport) => {
+    it('draws cards without border, background or shadow', async () => {
+      // Arrange
+      const { page } = await openPage(browser, SITE_PATH, viewport);
+
+      // Act
+      const styles = await page.$$eval('.recipe-card', (cards) =>
+        cards.map((card) => {
+          const style = getComputedStyle(card);
+          return {
+            border: style.borderTopWidth,
+            background: style.backgroundColor,
+            shadow: style.boxShadow,
+          };
+        }),
+      );
+
+      // Assert
+      expect(styles.length).toBeGreaterThan(0);
+      for (const style of styles) {
+        expect(style).toEqual({ border: '0px', background: 'rgba(0, 0, 0, 0)', shadow: 'none' });
+      }
+    });
+
+    it('rounds every card photo with the media radius at a 4:3 ratio', async () => {
+      // Arrange
+      const { page } = await openPage(browser, SITE_PATH, viewport);
+
+      // Act
+      const photos = await page.$$eval('.recipe-card img', (images) =>
+        images.map((image) => {
+          const box = image.getBoundingClientRect();
+          return {
+            radius: getComputedStyle(image).borderTopLeftRadius,
+            ratio: box.width / box.height,
+          };
+        }),
+      );
+
+      // Assert
+      expect(photos.length).toBeGreaterThan(0);
+      for (const photo of photos) {
+        expect(photo.radius).toBe('12px');
+        expect(photo.ratio).toBeGreaterThan((4 / 3) * 0.99);
+        expect(photo.ratio).toBeLessThan((4 / 3) * 1.01);
+      }
+    });
+
+    it('sets the card title in the display typeface and the meta line muted', async () => {
+      // Arrange
+      const { page } = await openPage(browser, SITE_PATH, viewport);
+
+      // Act
+      const styles = await page.$eval('.recipe-card', (card) => ({
+        titleFont: getComputedStyle(card.querySelector('.recipe-card__title-link') as Element)
+          .fontFamily,
+        metaColor: getComputedStyle(card.querySelector('.recipe-card__meta') as Element).color,
+      }));
+
+      // Assert
+      expect(styles.titleFont.startsWith('"Fraunces Variable"')).toBe(true);
+      expect(styles.metaColor).toBe(hexToRgb(tokens.color.textMuted));
+    });
+
+    it('thickens the title underline and shows a focus ring on a focused card link', async () => {
+      // Arrange
+      const { page } = await openPage(browser, SITE_PATH, viewport);
+      const selector = '.recipe-card__title-link';
+
+      // Act
+      await expectFocusRing(page, selector);
+      const thickness = await page.$eval(selector, (link) =>
+        Number.parseFloat(getComputedStyle(link).textDecorationThickness),
+      );
+
+      // Assert
+      expect(thickness).toBeGreaterThanOrEqual(2);
+    });
+
+    it('separates filter groups with hairline rules and draws no filter box', async () => {
+      // Arrange
+      const { page } = await openPage(browser, SITE_PATH, viewport);
+
+      // Act
+      const result = await page.evaluate(() => {
+        const groups = [...document.querySelectorAll('.catalog-filters details')].map((group) => {
+          const style = getComputedStyle(group);
+          return { width: style.borderBottomWidth, color: style.borderBottomColor };
+        });
+        const form = getComputedStyle(document.querySelector('.catalog-filters') as Element);
+        return { groups, formBorder: form.borderTopWidth, formBackground: form.backgroundColor };
+      });
+
+      // Assert
+      const rule = { width: '1px', color: hexToRgb(tokens.color.rule) };
+      expect(result.groups.slice(0, -1)).toEqual(result.groups.slice(0, -1).map(() => rule));
+      expect(result.groups.length).toBeGreaterThan(1);
+      expect(result.groups.at(-1)?.width).toBe('0px');
+      expect(result.formBorder).toBe('0px');
+      expect(result.formBackground).toBe('rgba(0, 0, 0, 0)');
+    });
+
+    it('gives every chip the pill radius', async () => {
+      // Arrange
+      const { page } = await openPage(browser, SITE_PATH, viewport);
+
+      // Act
+      const result = await page.evaluate(() => {
+        const rootSize = Number.parseFloat(getComputedStyle(document.documentElement).fontSize);
+        return {
+          expected: `${String(rootSize * 999)}px`,
+          radii: [...document.querySelectorAll('.chip')].map(
+            (chip) => getComputedStyle(chip).borderTopLeftRadius,
+          ),
+        };
+      });
+
+      // Assert
+      expect(result.radii.length).toBeGreaterThan(0);
+      for (const radius of result.radii) {
+        expect(radius).toBe(result.expected);
+      }
+    });
   });
 });

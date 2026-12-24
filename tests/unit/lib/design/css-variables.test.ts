@@ -1,6 +1,11 @@
 import { describe, it, expect } from 'vitest';
-import { cssVariableName, toCssVariables } from '../../../../src/lib/design/css-variables';
-import { tokens } from '../../../../src/lib/design/tokens';
+import {
+  cssVariableName,
+  tokenEntries,
+  toCssVariables,
+  toThemeCss,
+} from '../../../../src/lib/design/css-variables';
+import { themes, tokens } from '../../../../src/lib/design/tokens';
 
 describe('toCssVariables', () => {
   it('turns nested camelCase keys into kebab-case custom properties', () => {
@@ -65,5 +70,52 @@ describe('toCssVariables', () => {
 
     // Assert
     expect(name).toBe('--color-on-accent');
+  });
+});
+
+describe('toThemeCss', () => {
+  it('emits one block per theme with the data-theme selector', () => {
+    // Arrange
+    const selector = ":root[data-theme='solarized-light'], [data-theme='solarized-light']";
+
+    // Act
+    const css = toThemeCss(themes);
+
+    // Assert
+    expect(css.split(selector)).toHaveLength(2);
+  });
+
+  it('contains only color custom properties', () => {
+    // Arrange
+    const source = themes;
+
+    // Act
+    const names = [...toThemeCss(source).matchAll(/(--[\w-]+):/g)].map((match) => match[1]);
+
+    // Assert
+    expect(names.length).toBeGreaterThan(0);
+    expect(names.every((name) => name?.startsWith('--color-'))).toBe(true);
+  });
+
+  it('names only properties that the base tokens define', () => {
+    // Arrange
+    const baseNames = new Set(tokenEntries(tokens).map(([name]) => name));
+
+    // Act
+    const names = [...toThemeCss(themes).matchAll(/(--[\w-]+):/g)].map((match) => match[1]);
+
+    // Assert
+    expect(names.every((name) => baseNames.has(name ?? ''))).toBe(true);
+  });
+
+  it('yields an empty string for an empty theme record', () => {
+    // Arrange
+    const source = {};
+
+    // Act
+    const css = toThemeCss(source);
+
+    // Assert
+    expect(css).toBe('');
   });
 });

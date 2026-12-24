@@ -166,7 +166,7 @@ describe('deploy workflow', () => {
     expect(permissions[0]).toMatchObject({ pages: 'write', 'id-token': 'write' });
   });
 
-  it('enables Pages and grants build permissions when the site is not configured', () => {
+  it('configures Pages without requesting GITHUB_TOKEN enablement', () => {
     // Arrange
     const workflow = loadWorkflow('deploy.yml');
     const jobs = jobsOf(workflow);
@@ -180,7 +180,7 @@ describe('deploy workflow', () => {
     const permissions = permissionsOf(workflow, buildJob ?? {});
 
     // Assert
-    expect(enablement).toBe(true);
+    expect(enablement).toBeUndefined();
     expect(permissions).toMatchObject({ pages: 'write', 'id-token': 'write' });
   });
 });
