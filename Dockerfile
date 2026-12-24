@@ -2,7 +2,9 @@
 FROM node:24.24-trixie-slim
 
 ENV DEBIAN_FRONTEND=noninteractive \
-    CHROME_PATH=/usr/bin/chromium
+    CHROME_PATH=/usr/bin/chromium \
+    COREPACK_HOME=/tmp/corepack \
+    ASTRO_TELEMETRY_DISABLED=1
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
@@ -10,6 +12,8 @@ RUN apt-get update \
         imagemagick \
         librsvg2-bin \
         git \
+        gh=2.46.0-3 \
+        openssh-client=1:10.0p1-7+deb13u4 \
         fonts-noto-core \
         ca-certificates \
     && rm -rf /var/lib/apt/lists/*
@@ -22,6 +26,8 @@ RUN if ! command -v magick >/dev/null 2>&1; then \
 
 # Corepack reads the `packageManager` field so the pinned pnpm version is used.
 RUN corepack enable \
+    && corepack prepare pnpm@12.30.1 --activate \
+    && chmod -R a+rwx /tmp/corepack \
     && mkdir -p /pnpm-store \
     && chown node:node /pnpm-store
 

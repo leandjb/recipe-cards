@@ -44,6 +44,31 @@ describe('container toolchain', () => {
     expect(declared).toBe(`pnpm@${installed}`);
   });
 
+  it('prepares pnpm in a writable Corepack cache', () => {
+    // Arrange
+    const dockerfile = readFileSync(join(repoRoot, 'Dockerfile'), 'utf8');
+    const declared = readPackageManager().replace('pnpm@', '');
+
+    // Act
+    const cacheSetting = dockerfile.includes('COREPACK_HOME=/tmp/corepack');
+    const preparedManager = dockerfile.includes(`corepack prepare pnpm@${declared} --activate`);
+
+    // Assert
+    expect(cacheSetting).toBe(true);
+    expect(preparedManager).toBe(true);
+  });
+
+  it('disables Astro telemetry in the container', () => {
+    // Arrange
+    const dockerfile = readFileSync(join(repoRoot, 'Dockerfile'), 'utf8');
+
+    // Act
+    const telemetryDisabled = dockerfile.includes('ASTRO_TELEMETRY_DISABLED=1');
+
+    // Assert
+    expect(telemetryDisabled).toBe(true);
+  });
+
   it('provides an executable Chromium at CHROME_PATH or /usr/bin/chromium', () => {
     // Arrange
     const chromium = process.env['CHROME_PATH'] ?? '/usr/bin/chromium';
