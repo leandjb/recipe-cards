@@ -20,7 +20,7 @@
     "recipes:check": "node src/tools/recipes/check.ts",
     "test": "vitest run --project unit --project integration",
     "test:unit": "vitest run --project unit",
-    "test:integration": "vitest run --project integration",
+    "test:integration": "astro build && vitest run --project integration",
     "test:e2e": "astro build && vitest run --project e2e",
     "coverage": "vitest run --project unit --coverage",
     "lint": "eslint .",

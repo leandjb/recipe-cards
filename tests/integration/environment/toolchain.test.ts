@@ -44,6 +44,19 @@ describe('container toolchain', () => {
     expect(declared).toBe(`pnpm@${installed}`);
   });
 
+  it('builds the static site before integration tests', () => {
+    // Arrange
+    const manifest = JSON.parse(readFileSync(join(repoRoot, 'package.json'), 'utf8')) as {
+      scripts?: Record<string, string>;
+    };
+
+    // Act
+    const integrationCommand = manifest.scripts?.['test:integration'] ?? '';
+
+    // Assert
+    expect(integrationCommand).toBe('astro build && vitest run --project integration');
+  });
+
   it('prepares pnpm in a writable Corepack cache', () => {
     // Arrange
     const dockerfile = readFileSync(join(repoRoot, 'Dockerfile'), 'utf8');
