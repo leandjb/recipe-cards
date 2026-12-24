@@ -1,0 +1,60 @@
+title: Pudín de banano con tofu
+summary: Pudín frío de tofu sedoso y banano, endulzado con muy poco azúcar.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de pudín cremoso de banano con rodajas de banano encima.
+  source: https://medlineplus.gov/images/recipe_tofubananapudding_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+  - snack
+  - dessert
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: tofu
+    quantity: 65
+    unit: g
+    name: tofu sedoso
+    household: 4 cucharadas
+  - id: banano
+    quantity: 0.5
+    unit: unit
+    name: banano maduro
+  - id: azucar
+    quantity: 3.5
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+steps:
+  - text: Licue el tofu, la mitad del banano machacado, el azúcar y la vainilla hasta que esté suave.
+    uses:
+      - tofu
+      - banano
+      - azucar
+      - vainilla
+  - text: Vierta en un tazón. Tape y refrigere hasta que se enfríe.
+  - text: Ponga encima el resto del banano en rodajas.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pudin-de-platano-con-tofu/
+  retrievedAt: 2026-12-24

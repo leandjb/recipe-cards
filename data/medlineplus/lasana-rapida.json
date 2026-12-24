@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 45,
+  "description": "¿No tiene tiempo para preparar una lasaña? Pruebe esta receta de lasaña rápida. En menos de una hora puede tener una lasaña casera en la mesa. ¡Perfecta para una noche ocupada!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_quicklasagna_fb.jpg",
+  "ingredients": [
+    "1 libra de carne molida de res magra (15% de grasa)",
+    "1 cebolla grande picada",
+    "1 diente de ajo, picado muy finamente o 1/4 de cucharadita de ajo en polvo",
+    "2 tazas de salsa de tomates",
+    "4 cucharadas de perejil fresco o 4 cucharaditas de perejil seco",
+    "1 cucharadita de orégano",
+    "1 cucharadita de albahaca",
+    "1 pinta (2 tazas) de queso cottage bajo en grasa",
+    "2/3 taza de queso mozarela rallado",
+    "6 tiras de pasta para lasaña crudas",
+    "1/3 taza de queso parmesano rallado"
+  ],
+  "instructions": [
+    "Cocine la carne molida a fuego medio alto (350 °F en una sartén eléctrica) hasta que ya no esté rosada.",
+    "Escurra la grasa, añada la cebolla y cocine hasta que la cebolla esté transparente.",
+    "Añada el ajo, 1 taza de salsa de tomates y las hierbas; mezcle parejo en la sartén.",
+    "Reduzca el fuego a bajo (200 °F en una sartén eléctrica), agregue el queso cottage sobre la mezcla y añada la mitad del queso mozarela. Cubra con 4 tiras de lasaña, rompiendo las 2 que quedan para llenar los espacios abiertos.",
+    "Vierta lo que queda de salsa en forma pareja sobre la pasta. Presione suavemente la pasta hacia abajo para que se humedezca.",
+    "Cubra y cocine por 15 minutos hasta que la pasta esté tierna. Agregue lo que queda de los quesos, cubra y cocine 2 minutos más o hasta que los quesos se derritan.",
+    "Deje reposar, cubierta, de 5 a 10 minutos antes de servir.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "cf792032d0282024591b099297887a9038013c7769a60b6a644d8be2ce35570d",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 9,
+  "slug": "lasana-rapida",
+  "title": "Lasaña rápida",
+  "url": "https://medlineplus.gov/spanish/recetas/lasana-rapida/"
+}

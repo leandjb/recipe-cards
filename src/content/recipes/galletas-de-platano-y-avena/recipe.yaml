@@ -1,0 +1,76 @@
+title: Galletas de banano y avena
+summary: Galletas de solo banano maduro, avena, canela y uvas pasas, sin azúcar añadida.
+photo:
+  file: ./photo.jpg
+  alt: Dos galletas de avena y banano con uvas pasas, doradas sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_bananaoatmealcookies_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 8
+    text: Hornee las galletas en la freidora de aire a 170 °C sobre papel para hornear.
+mealTypes:
+  - dessert
+diets:
+  - dairy-free
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: banano
+    quantity: 34
+    unit: g
+    name: banano bien maduro
+    household: un tercio de banano
+  - id: avena
+    quantity: 13
+    unit: g
+    name: avena instantánea o en hojuelas
+    household: 2 cucharadas
+  - id: canela
+    unit: pinch
+    name: canela molida
+  - id: vainilla
+    quantity: 0.5
+    unit: ml
+    name: esencia de vainilla
+    household: unas gotas
+  - id: pasas
+    quantity: 5
+    unit: g
+    name: uvas pasas
+    household: 2 cucharaditas
+steps:
+  - text: Precaliente el horno a 180 °C.
+  - text: Machaque el banano con un tenedor hasta que quede casi liso. Agregue la avena, la canela, la vainilla y las uvas pasas.
+    uses:
+      - banano
+      - avena
+      - canela
+      - vainilla
+      - pasas
+  - text: Ponga dos cucharadas de masa en una bandeja engrasada y aplánelas con el revés de la cuchara.
+  - text: Hornéelas y déjelas enfriar antes de servir.
+    minutes: 12
+notes:
+  - type: grandma-secret
+    text: Mientras más maduro el banano, más dulces quedan. Use los que ya tienen pintas negras.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guárdelas en un recipiente bien tapado.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/galletas-de-platano-y-avena/
+  retrievedAt: 2026-12-24

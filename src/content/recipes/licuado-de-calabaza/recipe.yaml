@@ -1,0 +1,61 @@
+title: Licuado de calabaza
+summary: Un batido de yogur de vainilla con ahuyama y canela, que sabe a postre.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con batido espeso de color naranja claro espolvoreado con canela.
+  source: https://medlineplus.gov/images/recipe_pumpkinsmoothieinacup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - spiced
+  - dairy
+  - earthy
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: yogur
+    quantity: 163
+    unit: g
+    name: yogur de vainilla bajo en grasa
+    household: dos tercios de taza
+  - id: ahuyama
+    quantity: 61
+    unit: g
+    name: puré de ahuyama
+    household: un cuarto de taza
+  - id: azucar
+    quantity: 8
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: canela
+    unit: pinch
+    name: canela
+  - id: nuez-moscada
+    unit: pinch
+    name: nuez moscada
+steps:
+  - text: Revuelva todos los ingredientes en un tazón hasta que quede parejo. Sírvalo.
+    uses:
+      - yogur
+      - ahuyama
+      - azucar
+      - canela
+      - nuez-moscada
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/licuado-de-calabaza/
+  retrievedAt: 2026-12-24

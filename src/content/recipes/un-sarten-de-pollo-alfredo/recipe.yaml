@@ -1,0 +1,102 @@
+title: Pollo Alfredo en una sartén
+summary: Pollo, pasta penne y brócoli cocidos en una sola sartén, en salsa de leche y parmesano.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con pasta penne, trozos de pollo y brócoli en una salsa cremosa de queso.
+  source: https://medlineplus.gov/images/recipe_onepanchickenalfredo_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - dairy
+times:
+  prepMinutes: 30
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - dinner
+diets: []
+ingredients:
+  - id: pollo
+    quantity: 18
+    unit: g
+    name: pechuga de pollo en cubitos
+    household: 2 cucharadas
+  - id: aceite
+    quantity: 3.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: harina
+    quantity: 2
+    unit: g
+    name: harina de trigo
+    household: media cucharadita
+  - id: caldo
+    quantity: 53
+    unit: ml
+    name: caldo de pollo bajo en sodio
+    household: 3 cucharadas y media
+  - id: leche
+    quantity: 53
+    unit: ml
+    name: leche descremada
+    household: 3 cucharadas y media
+  - id: especias
+    unit: pinch
+    name: ajo en polvo, cebolla en polvo y albahaca
+  - id: pasta
+    quantity: 28
+    unit: g
+    name: pasta penne sin cocinar
+    household: un cuarto de taza
+  - id: brocoli
+    quantity: 22
+    unit: g
+    name: brócoli picado
+    household: un cuarto de taza
+  - id: parmesano
+    quantity: 11
+    unit: g
+    name: queso parmesano rallado
+    household: 1 cucharada colmada
+steps:
+  - text: En una sartén dore el pollo en el aceite a fuego medio alto.
+    minutes: 4
+    uses:
+      - pollo
+      - aceite
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Agregue la harina, el caldo, la leche, las especias y la pasta, y mezcle bien.
+    uses:
+      - harina
+      - caldo
+      - leche
+      - especias
+      - pasta
+  - text: Deje que hierva. Baje el fuego, tape y cocine a fuego lento hasta que la pasta esté casi tierna. Revuelva de vez en cuando.
+    minutes: 10
+  - text: Agregue el brócoli y cocine hasta que esté tierno.
+    minutes: 4
+    uses:
+      - brocoli
+  - text: Quite del fuego y agregue el queso.
+    uses:
+      - parmesano
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/un-sarten-de-pollo-alfredo/
+  retrievedAt: 2026-12-24

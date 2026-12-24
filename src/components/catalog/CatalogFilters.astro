@@ -1,0 +1,180 @@
+---
+import CheckboxChip from '../ui/CheckboxChip.astro';
+import Button from '../ui/Button.astro';
+import { copy } from '../../lib/copy/es-co';
+import { mealTypes } from '../../lib/domain/meal-types';
+import { diets } from '../../lib/domain/diets';
+import { mainFlavorIds, flavors } from '../../lib/domain/flavors';
+import { equipment } from '../../lib/domain/equipment';
+import { difficultyLevels } from '../../lib/domain/difficulty';
+
+interface Props {
+  indexJson: string;
+  total?: number;
+}
+
+const { indexJson, total = 0 } = Astro.props;
+const mainFlavors = flavors.filter((entry) =>
+  mainFlavorIds.includes(entry.id as (typeof mainFlavorIds)[number]),
+);
+const mainFlavorSlugs: Record<string, string> = {
+  sweet: 'dulce',
+  salty: 'salado',
+  sour: 'acido',
+  bitter: 'amargo',
+  umami: 'umami',
+  spicy: 'picante',
+};
+
+const difficultyLabels = [
+  copy.difficulty.levels['very-easy'],
+  copy.difficulty.levels.easy,
+  copy.difficulty.levels.medium,
+  copy.difficulty.levels.hard,
+  copy.difficulty.levels['very-hard'],
+] as const;
+---
+
+<form id="recipe-filters" class="catalog-filters" hidden>
+  <details open>
+    <summary>
+      {copy.mealTypes.heading}
+      <span class="selected-count" data-selected-count="mealTypes">
+        0
+      </span>
+    </summary>
+    <div class="catalog-filters__chips">
+      {mealTypes.map((entry) => (
+        <CheckboxChip name="comida" value={entry.urlSlug} data-filter-group="mealTypes">
+          {copy.mealTypes[entry.id]}
+        </CheckboxChip>
+      ))}
+    </div>
+  </details>
+
+  <details>
+    <summary>
+      {copy.diets.heading}
+      <span class="selected-count" data-selected-count="diets">
+        0
+      </span>
+    </summary>
+    <div class="catalog-filters__chips">
+      {diets.map((entry) => (
+        <CheckboxChip name="dieta" value={entry.urlSlug} data-filter-group="diets">
+          {copy.diets[entry.id]}
+        </CheckboxChip>
+      ))}
+    </div>
+  </details>
+
+  <details>
+    <summary>
+      {copy.flavors.heading}
+      <span class="selected-count" data-selected-count="mainFlavors">
+        0
+      </span>
+    </summary>
+    <div class="catalog-filters__chips">
+      {mainFlavors.map((entry) => (
+        <CheckboxChip
+          name="sabor"
+          value={mainFlavorSlugs[entry.id] ?? ''}
+          data-filter-group="mainFlavors"
+        >
+          {copy.flavors[entry.id]}
+        </CheckboxChip>
+      ))}
+    </div>
+  </details>
+
+  <details>
+    <summary>
+      {copy.equipment.heading}
+      <span class="selected-count" data-selected-count="equipment">
+        0
+      </span>
+    </summary>
+    <div class="catalog-filters__chips">
+      {equipment.map((entry) => (
+        <CheckboxChip name="cocina" value={entry.urlSlug} data-filter-group="equipment">
+          {copy.equipment[entry.id]}
+        </CheckboxChip>
+      ))}
+    </div>
+  </details>
+
+  <details>
+    <summary>
+      {copy.difficulty.heading}
+      <span class="selected-count" data-selected-count="difficulty">
+        0
+      </span>
+    </summary>
+    <div class="catalog-filters__chips">
+      {difficultyLevels.map((level, index) => (
+        <CheckboxChip name="dificultad" value={String(level)} data-filter-group="difficulty">
+          {difficultyLabels[index]}
+        </CheckboxChip>
+      ))}
+    </div>
+  </details>
+
+  <p class="catalog-status" role="status" aria-live="polite">
+    {copy.catalog.statusPrefix} {total} {copy.catalog.statusConnector} {total}{' '}
+    {copy.catalog.statusUnit}
+  </p>
+  <Button id="clear-filters" type="button" variant="secondary" hidden>
+    {copy.catalog.clear}
+  </Button>
+</form>
+
+<p id="catalog-empty" class="catalog-empty" hidden>
+  {copy.catalog.empty}
+</p>
+<Button id="empty-clear-filters" type="button" variant="secondary" hidden>
+  {copy.catalog.clear}
+</Button>
+
+<script type="application/json" id="recipe-index" set:html={indexJson}></script>
+
+<style>
+  .catalog-filters {
+    display: grid;
+    gap: var(--space-m);
+  }
+
+  .catalog-filters[hidden] {
+    display: none;
+  }
+
+  .catalog-filters details {
+    border-block-end: var(--size-border-width) solid var(--color-border);
+  }
+
+  .catalog-filters summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-block-size: var(--size-touch-min);
+    cursor: pointer;
+    font-weight: var(--font-weight-bold);
+  }
+
+  .selected-count {
+    min-inline-size: var(--size-touch-min);
+    text-align: center;
+  }
+
+  .catalog-filters__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    padding-block: var(--space-s);
+  }
+
+  .catalog-status,
+  .catalog-empty {
+    margin: 0;
+  }
+</style>

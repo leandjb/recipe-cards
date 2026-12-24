@@ -1,0 +1,44 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 11,
+  "cookMinutes": 30,
+  "description": "Esta receta de estofado de verduras es un abundante plato vegetariano, bajo en grasa y con gran cantidad de vitamina C. Puede usar cualquier verdura disponible.",
+  "diets": [
+    "vegetarian",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_veggiestew_fb.jpg",
+  "ingredients": [
+    "1 cucharada de aceite vegetal",
+    "1/2 taza de cebolla picada (1/2 cebolla mediana)",
+    "2 tallos de apio picados",
+    "2 zanahorias, cortadas en palitos de 2 pulgadas",
+    "1 lata (15 onzas) de tomate en trozos en su jugo",
+    "1 papa mediana cortada en trozos",
+    "1 calabacita (en rodajas de 1/4 de pulgada de grueso)",
+    "2 cucharadas perejil, cortadas",
+    "1 taza de caldo bajo en sodio (cualquier tipo)",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En una olla honda caliente el aceite a fuego medio.",
+    "Agregue la cebolla y el apio y sofría hasta que estén tiernos.",
+    "Agregue el resto de los vegetales, el caldo, sal y pimienta.",
+    "Tape y deje que se cocine a fuego lento por 30 minutos o hasta que las zanahorias y papas estén tiernas.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "b71c59626e82c5b8af9dfaaef14d93fe2d657c3395ac13977e99bd5c7ed0ed14",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "estofado-de-verduras",
+  "title": "Estofado de verduras",
+  "url": "https://medlineplus.gov/spanish/recetas/estofado-de-verduras/"
+}

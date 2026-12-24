@@ -1,0 +1,111 @@
+title: Sopa de albóndigas
+summary: Sopa de verduras con una albóndiga de carne y arroz en caldo de tomate.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa con albóndigas, trozos de verdura y caldo de tomate.
+  source: https://medlineplus.gov/images/recipe_meatballsoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 45
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - dinner
+  - soup
+diets:
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: arroz
+    quantity: 2.5
+    unit: g
+    name: arroz blanco crudo
+    household: 1 cucharadita
+  - id: zanahoria
+    quantity: 3
+    unit: g
+    name: zanahoria rallada
+    household: 1 cucharadita
+  - id: cebolla
+    quantity: 9
+    unit: g
+    name: cebolla picada finamente
+    household: 1 cucharada
+  - id: tomate
+    quantity: 25
+    unit: g
+    name: tomate finamente picado
+    household: 2 cucharadas
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: condimentos
+    unit: pinch
+    name: sal, orégano y menta
+  - id: carne
+    quantity: 25
+    unit: g
+    name: carne molida de res, pollo o pavo
+    household: 2 cucharadas
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: caldo
+    quantity: 160
+    unit: ml
+    name: caldo bajo en sodio
+    household: dos tercios de taza
+  - id: verduras
+    quantity: 22
+    unit: g
+    name: verduras picadas
+    household: 2 cucharadas
+steps:
+  - text: Mezcle en un tazón el arroz, la zanahoria, la mitad de la cebolla y del tomate, una cucharada del huevo batido y los condimentos. Agregue la carne molida y mezcle.
+    uses:
+      - arroz
+      - zanahoria
+      - huevo
+      - condimentos
+      - carne
+  - text: Con las palmas o una cuchara, forme una bola. Lávese las manos con agua y jabón después de tocar la carne cruda.
+  - text: Caliente el aceite en una olla a fuego medio. Agregue el resto de la cebolla y del tomate y cocine un minuto.
+    minutes: 1
+    uses:
+      - aceite
+      - cebolla
+      - tomate
+  - text: Agregue el caldo. Deje que hierva y baje el fuego.
+    uses:
+      - caldo
+  - text: Ponga la albóndiga en el caldo. Tape y cocine a fuego lento hasta que esté cocida por dentro.
+    minutes: 20
+    note:
+      type: food-safety
+      text: La albóndiga está lista cuando por dentro llega a 74 °C.
+  - text: Añada las verduras, tape y cocine a fuego lento hasta que estén tiernas.
+    minutes: 12
+    uses:
+      - verduras
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-albondigas/
+  retrievedAt: 2026-12-24

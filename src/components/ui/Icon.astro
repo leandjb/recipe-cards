@@ -1,0 +1,44 @@
+---
+interface Props {
+  // File name in src/assets/icons/ without the extension.
+  name: string;
+  // Accessible name. Without it the icon is decorative and hidden from assistive technology.
+  label?: string | undefined;
+  class?: string | undefined;
+}
+
+const { name, label, class: className } = Astro.props;
+
+const files = import.meta.glob<string>('../../assets/icons/*.svg', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+});
+
+const svg = files[`../../assets/icons/${name}.svg`];
+if (svg === undefined) {
+  throw new Error(`Unknown icon "${name}": add src/assets/icons/${name}.svg`);
+}
+
+const escapeAttribute = (value: string): string =>
+  value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
+
+const accessibility =
+  label === undefined ? 'aria-hidden="true"' : `role="img" aria-label="${escapeAttribute(label)}"`;
+const classes = ['icon', className].filter(Boolean).join(' ');
+
+const html = svg
+  .trim()
+  .replace('<svg ', `<svg class="${escapeAttribute(classes)}" ${accessibility} focusable="false" `);
+---
+
+<Fragment set:html={html} />
+
+<style is:global>
+  .icon {
+    inline-size: 1.5em;
+    block-size: 1.5em;
+    flex: none;
+    vertical-align: middle;
+  }
+</style>

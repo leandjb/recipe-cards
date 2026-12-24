@@ -1,0 +1,87 @@
+title: Cacerola de tortillas
+summary: Capas de tortilla integral, fríjoles negros, maíz y queso, horneadas con salsa.
+photo:
+  file: ./photo.jpg
+  alt: Porción de cazuela en capas de tortilla, fríjoles negros, maíz y queso derretido.
+  source: https://medlineplus.gov/images/recipe_tortillacasserole_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - herbal
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 15
+methods:
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+  - low-fat
+ingredients:
+  - id: salsa
+    quantity: 20
+    unit: ml
+    name: salsa mexicana
+    household: 1 cucharada y media
+  - id: salsa-tomate
+    quantity: 19
+    unit: g
+    name: salsa de tomate
+    household: 1 cucharada y media
+  - id: frijoles
+    quantity: 22
+    unit: g
+    name: fríjoles negros de lata
+    household: 2 cucharadas
+    preparation: escurridos y enjuagados
+  - id: maiz
+    quantity: 22
+    unit: g
+    name: maíz tierno escurrido
+    household: 2 cucharadas
+  - id: cilantro
+    unit: to-taste
+    name: hojas de cilantro fresco
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de harina integral pequeña
+    preparation: partida en tres
+  - id: queso
+    quantity: 9.5
+    unit: g
+    name: queso rallado
+    household: 1 cucharada y media
+steps:
+  - text: Precaliente el horno a 230 °C. Engrase un poquito un recipiente pequeño para hornear.
+  - text: Mezcle la salsa mexicana con la salsa de tomate en un tazón pequeño.
+    uses:
+      - salsa
+      - salsa-tomate
+  - text: En otro tazón, mezcle los fríjoles, el maíz y el cilantro.
+    uses:
+      - frijoles
+      - maiz
+      - cilantro
+  - text: Ponga un trozo de tortilla en el recipiente. Cubra con un poco de salsa, de fríjoles y de queso.
+    uses:
+      - tortilla
+      - queso
+  - text: Repita las capas y termine con salsa sobre el último trozo de tortilla.
+  - text: Hornee hasta que el queso se derrita y el relleno esté caliente.
+    minutes: 12
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/cacerola-de-tortillas/
+  retrievedAt: 2026-12-24

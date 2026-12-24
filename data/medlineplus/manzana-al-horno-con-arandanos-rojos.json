@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 38,
+  "cookMinutes": 5,
+  "description": "La manzana al horno con arándanos rojos es un plato de invierno perfecto para el desayuno o el postre. Pruébela con manzana verde, Golden Delicious, Jonathan o Braeburn.",
+  "diets": [
+    "gluten-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedappleandcranberries_fb.jpg",
+  "ingredients": [
+    "1 manzana (pruebe con Golden Delicious, Granny Smith, Jonathan o Braeburn)",
+    "Canela en polvo, a gusto",
+    "1 cucharada de arándanos rojos secos (cranberries)",
+    "1 cucharadita de azúcar morena",
+    "1/2 cucharadita de margarina"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Lave la manzana y remueva su corazón (donde están las semillas), deje la parte inferior de la manzana para poder rellenarla con la mezcla (ver notas).",
+    "Pele una pequeña superficie de la cáscara de la parte superior de la manzana.",
+    "Ponga la manzana en un recipiente para microondas.",
+    "Esparza canela alrededor de la parte superior de la manzana y dentro de la abertura.",
+    "Llene el centro de la manzana con los arándanos, presionando hacia abajo si es necesario.",
+    "Cubra los arándanos con la azúcar morena y la margarina.",
+    "Cubra las manzanas, sin apretar, con papel encerado.",
+    "Cocínelas en el microondas en temperatura alta por unos 2 1/2 minutos o hasta que la manzana esté suave al pincharla con un tenedor en la abertura del centro. Déjelas enfriar parcialmente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "dessert"
+  ],
+  "photoSha256": "cc65cb583c00e52d087f0a025efa83cefcd2c94ce24efbb1f2b4b2139b821059",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "manzana-al-horno-con-arandanos-rojos",
+  "title": "Manzana al horno con arándanos rojos",
+  "url": "https://medlineplus.gov/spanish/recetas/manzana-al-horno-con-arandanos-rojos/"
+}

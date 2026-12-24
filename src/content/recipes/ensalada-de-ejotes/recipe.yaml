@@ -1,0 +1,78 @@
+title: Ensalada de habichuelas
+summary: Habichuelas con verduras picadas en una vinagreta dulce, mejor de un día para otro.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de habichuelas verdes con zanahoria y cebolla picada en un tazón.
+  source: https://medlineplus.gov/images/recipe_beansalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - salty
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: vinagre
+    quantity: 4.5
+    unit: ml
+    name: vinagre
+    household: 1 cucharadita
+  - id: azucar
+    quantity: 4
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: condimentos
+    unit: to-taste
+    name: sal
+    preparation: y pimienta
+  - id: habichuelas
+    quantity: 38
+    unit: g
+    name: habichuelas de lata
+    household: un tercio de taza
+    preparation: escurridas y enjuagadas
+  - id: verduras
+    quantity: 22
+    unit: g
+    name: verduras picadas
+    household: 2 cucharadas
+    preparation: como cebolla y zanahoria
+steps:
+  - text: En un tazón, mezcle el vinagre, el azúcar y el aceite. Agregue sal y pimienta si quiere.
+    uses:
+      - vinagre
+      - azucar
+      - aceite
+      - condimentos
+  - text: Agregue las habichuelas y las verduras, y mezcle con cuidado.
+    uses:
+      - habichuelas
+      - verduras
+  - text: Tápela y guárdela en la nevera hasta servir. Hecha la víspera tiene más sabor.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-ejotes/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,84 @@
+title: Coles de bruselas con limón y eneldo
+summary: Coles de Bruselas doradas y al vapor, bañadas en una salsa de yogur con limón y eneldo.
+photo:
+  file: ./photo.jpg
+  alt: Coles de Bruselas doradas por mitades, mezcladas con salsa blanca de yogur y eneldo.
+  source: https://medlineplus.gov/images/recipe_lemondillbrusselssprouts_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sour
+  - salty
+  - bitter
+  - dairy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 10
+methods:
+  - sauteed
+  - steamed
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: yogur
+    quantity: 61
+    unit: g
+    name: yogur griego
+    household: un cuarto de taza
+  - id: eneldo
+    unit: pinch
+    name: eneldo seco
+  - id: limon
+    quantity: 1
+    unit: ml
+    name: jugo de limón
+    household: unas gotas
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: coles
+    quantity: 113
+    unit: g
+    name: coles de Bruselas
+    household: media taza
+    preparation: cortadas por la mitad
+  - id: mantequilla
+    quantity: 2.5
+    unit: g
+    name: margarina o mantequilla
+    household: media cucharadita
+  - id: agua
+    quantity: 15
+    unit: ml
+    name: agua
+    household: 1 cucharada
+steps:
+  - text: En un tazón pequeño, mezcle el yogur, el eneldo, el limón y la sal. Resérvelo.
+    uses:
+      - yogur
+      - eneldo
+      - limon
+      - sal
+  - text: Dore las coles con la mantequilla en un sartén a fuego medio, con el lado cortado hacia abajo.
+    uses:
+      - coles
+      - mantequilla
+  - text: Revuelva las coles, agregue el agua y tape. Cocine al vapor hasta que el agua se seque y estén tiernas pero crocantes.
+    minutes: 4
+    uses:
+      - agua
+  - text: Mezcle las coles con la salsa y sírvalas calientes.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/coles-de-bruselas-con-limon-y-eneldo/
+  retrievedAt: 2026-12-24

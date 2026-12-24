@@ -1,0 +1,48 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 45,
+  "description": "Esta sopa de verduras con carne de res es muy abundante, gracias a su carne, frijoles, verduras y condimentos italianos. ¡Pruebe esta receta para la cena de esta noche!",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_vegetablebeefsoup_fb.jpg",
+  "ingredients": [
+    "1 libra de carne molida magra (15% de grasa) (pavo, pollo o carne de res)",
+    "1 taza de cebolla cortada en cuadritos",
+    "1/2 taza de apio cortado en rodajas",
+    "1 taza de zanahoria cortadas en tajadas o en cuadritos",
+    "1 1/2 taza de repollo en tajadas o pedazos pequeños",
+    "1 lata (15 onzas) de frijoles rojos (tipo 'kidney') escurridos y enjuagados",
+    "2 latas (15 onzas cada una) de tomate en trozos con su liquido",
+    "1 lata (15 onzas) de salsa de tomate",
+    "1 lata (15 onzas) de judías verdes (ejotes) cortados, escurridos y enjuagados",
+    "1 taza de maíz (elote o choclo) enlatado y escurrido, congelado o recién cocinado",
+    "2 tazas de agua",
+    "3 cucharaditas o 3 cubos de caldo de carne de res, pollo o vegetales, bajo en sodio",
+    "1 cucharadita de ajo en polvo o 4 dientes de ajo finamente picados",
+    "1 cucharadita de perejil seco",
+    "1/2 cucharadita de orégano seco",
+    "1/2 cucharadita de albahaca seca",
+    "1/4 de cucharadita de pimienta",
+    "1/2 taza de macarrones (opcional)"
+  ],
+  "instructions": [
+    "En una sartén a fuego medio alto (350 °F en una sartén eléctrica), cocine la carne molida hasta que se dore, separándola mientras se cocina. Drene la grasa que sobre. Añada todo en una olla.",
+    "En la misma sartén, sofría la cebolla, el apio y la zanahoria hasta que se ablande pero sin dorar. Agréguelos a la olla.",
+    "Añada los ingredientes restantes.",
+    "Deje hervir. Luego baje el fuego y cubra para que siga hirviendo a fuego lento por unos 30 minutos.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "ed403213fccac053cb063ff87bead75ad0974c2d9b0c9652876e2733101097b5",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "sopa-de-verduras-con-carne-de-res",
+  "title": "Sopa de verduras con carne de res",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-de-verduras-con-carne-de-res/"
+}

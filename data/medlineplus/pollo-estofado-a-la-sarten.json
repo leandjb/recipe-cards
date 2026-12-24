@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 0,
+  "cookMinutes": 20,
+  "description": "¿Tiene antojo de un pollo sabroso? ¡Esta receta de pollo estofado a la sartén tiene solo tres ingredientes y apenas toma 20 minutos en cocinarse! Una forma simple y rápida de agregar proteína magra a su dieta.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_skilletbraisedchicken_fb.jpg",
+  "ingredients": [
+    "1 pechuga de pollo",
+    "1 cucharada aceite",
+    "Condimentos (sal, pimienta, sal sazonada, cebolla en polvo o ajo en polvo)"
+  ],
+  "instructions": [
+    "Aplaste la pechuga para obtener un grosor uniforme (cerca de 1 pulgada) Puede cubrir los trozos deshuesados y sin piel con una envoltura de plástico y utilizar una sartén o lata pesada para aplanarla.",
+    "polvo. Saltee por 1 minuto por lado en una sartén ligeramente aceitada sobre fuego medio-alto. Los trozos estarán ligeramente dorados.",
+    "Cubra la sartén con una tapa ajustada. Reduzca el fuego a bajo y cocine por 10 minutos. No levante la tapa.",
+    "Apague el calor. Deje reposar por 10 minutos sin quitar la tapa.",
+    "Revise la temperatura. Si está por debajo de 165 °F en la parte más gruesa, vuelva a colocarla a fuego lento hasta que la temperatura alcance los 165 °F.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas o congele para un almacenamiento más largo."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "8147c2e54b36ffedc0fea8bc18e3a5c11c506d6427cfdfa94ba933821653bdd8",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "pollo-estofado-a-la-sarten",
+  "title": "Pollo estofado a la sartén",
+  "url": "https://medlineplus.gov/spanish/recetas/pollo-estofado-a-la-sarten/"
+}

@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 13,
+  "cookMinutes": 60,
+  "description": "¿Busca una forma divertida y deliciosa de comer plátanos? Los plátanos secos son un bocadillo vegano dulce sin gluten fácil de preparar. Puede disfrutarlos en una larga caminata.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_driedbananas_fb.jpg",
+  "ingredients": [
+    "1 plátano",
+    "Opcional: Jugo de fruta ácida (de limón verde, limón, naranja o piña para reducir la oxidación)",
+    "Opcional: Canela u otros saborizantes"
+  ],
+  "instructions": [
+    "Pele los plátanos y corte en rebanadas con un grosor de 1/8 a 1/4 de pulgada. Los pedazos más gruesos tardan más en secarse.",
+    "Opcional: Sumerja en jugo de fruta ácida (de limón verde, limón, naranja o piña) para reducir la oxidación. Espolvoree con canela u otros saborizantes si desea.",
+    "Seque hasta que las piezas se puedan doblar como cuero grueso y ya no se sientan pegajosas.",
+    "Horno: Fije en la temperatura más baja (175 a 200 °F). Use horneado por convección si puede. Coloque las piezas en una sola capa en una rejilla de alambre o una bandeja (charola) para hornear. Una rejilla de alambre ayuda a un secado más rápido. Una bandeja para hornear tarda más tiempo y hay que voltear las piezas durante el proceso de secado. Tarda de 1 a 3 horas.",
+    "Deshidratador: Coloque en una sola capa en rejillas del deshidratador. Fije en 135 °F; tarda de 6 a 12 horas.",
+    "Enfríe. Almacene en un recipiente o bolsa hermética."
+  ],
+  "mealTypes": [
+    "snack"
+  ],
+  "photoSha256": "7fb6333d10f1bff9f38233c7a298b3fb2a8bd1ce397fe645f46a1aa225593d4e",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "platanos-secos",
+  "title": "Plátanos secos",
+  "url": "https://medlineplus.gov/spanish/recetas/platanos-secos/"
+}

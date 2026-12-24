@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 30,
+  "description": "Esta receta fácil mezcla el pollo y las espinacas con una rica salsa y queso para crear una caserola llena de sabor italiano clásico.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_spinachandchickenitalian_fb.jpg",
+  "ingredients": [
+    "1 taza de salsa de tomate para pasta (comprada o casera)",
+    "1 libra de pechuga de pollo, cortado o en rebanadas de 1/2 pulgada de grueso",
+    "1/4 cucharadita de sal y pimienta",
+    "1 paquete (10 onzas) de espinacas previamente descongeladas y escurridas o 4 tazas de hojas de espinacas frescas",
+    "3/4 taza de queso mozzarella desmenuzado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F.",
+    "Vierta 1/2 taza de salsa para pasta en un recipiente para hornear. Coloque las piezas de pollo encima de la salsa, luego rocíe sal y pimienta en el pollo. Coloque encima la 1/2 taza de salsa para pasta restante, las espinacas y mozzarella.",
+    "Hornee de 30 a 40 minutos hasta que el pollo esté bien cocido (165 °F si utiliza un termómetro para alimentos) y el queso empiece a dorarse.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "916e3221ae1544ae1783ca0a58926ef3261f52d6b7803ed5826646d1ca8ca738",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "espinacas-y-pollo-italiano",
+  "title": "Espinacas y pollo italiano",
+  "url": "https://medlineplus.gov/spanish/recetas/espinacas-y-pollo-italiano/"
+}

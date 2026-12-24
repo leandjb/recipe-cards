@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 29,
+  "cookMinutes": 30,
+  "description": "Esta receta de sartén de pollo alfredo tiene brócoli fresco y sabroso y pasta penne. Es cremoso, tiene queso y más bajo en calorías que la salsa alfredo de lata.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_onepanchickenalfredo_fb.jpg",
+  "ingredients": [
+    "1 pechuga de pollo grande, cortada en cubitos (alrededor de una taza)",
+    "2 cucharadas de aceite vegetal",
+    "2 cucharadas de harina blanca",
+    "1 3/4 taza de caldo de pollo bajo en sodio",
+    "1 3/4 taza de leche sin grasa o del 1%",
+    "1 cucharadita de ajo en polvo",
+    "1/2 cucharadita de cebolla en polvo",
+    "1/2 cucharadita de albahaca",
+    "8 onzas de pasta penne sin cocinar (alrededor de 3 tazas)",
+    "2 tazas de brócoli picado (fresco o congelado)",
+    "1 taza de queso parmesano rallado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén dore el pollo en aceite a fuego medio alto.",
+    "Agregue harina, caldo de pollo, leche, especias y pasta al sartén y mezcle bien.",
+    "Deje que hierva, luego reduzca la temperatura, tape y cocine a fuego lento. Cocine hasta que la pasta esté casi tierna, revuelva ocasionalmente.",
+    "Agregue el brócoli y cocine hasta que el brócoli esté tierno.",
+    "Quite del fuego y agregue el queso.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "1d7cadd13843d2b51df26c4ea56570bd871e0113f8dff4927eaeb29c745a55cb",
+  "prepMinutes": 30,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "un-sarten-de-pollo-alfredo",
+  "title": "Un sartén de pollo Alfredo",
+  "url": "https://medlineplus.gov/spanish/recetas/un-sarten-de-pollo-alfredo/"
+}

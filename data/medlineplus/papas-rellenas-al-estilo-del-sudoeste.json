@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 40,
+  "cookMinutes": 10,
+  "description": "Esta receta de papa rellena al estilo del sudoeste es una gran alternativa a la papa al horno. Las papas están rellenas de frijoles negros, salsa, maíz y queso derretido para una deliciosa y colorida guarnición.",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_southwesternstuffedpotatoes_fb.jpg",
+  "ingredients": [
+    "2 papas medianas (de unas 5 pulgadas por 2 1/2 pulgadas cada una)",
+    "1 taza de frijoles negros, enjuagados y escurridos",
+    "3/4 taza de salsa",
+    "1 taza de elote (enlatado y escurrido, congelado o recién cocinado)",
+    "1/2 taza de queso rallado (pruebe cheddar, pepper jack, o mezcla mexicana)"
+  ],
+  "instructions": [
+    "Limpie las papas bien. Con un tenedor, pinche cada papa 2 a 3 veces para perforarla. Caliente en el microondas a máxima potencia durante 5 minutos, délas vuelta y cocine otros 3 a 5 minutos, o hasta que se puedan perforar fácilmente con un tenedor. Luego déjelas a un lado.",
+    "En un tazón para microondas, mezcle los frijoles, la salsa y el elote. Caliente en el microondas durante 2 a 3 minutos, revolviendo ocasionalmente, hasta que se caliente en forma uniforme.",
+    "Corte las papas por la mitad a lo largo y aplane con un tenedor. Divida la mezcla de frijoles entre las cuatro mitades. Espolvoree con el queso y sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "c6bbea6110e1a14480ef6e1c73ad064f4cce1ed5b008ac3595c436dd465c7b36",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "papas-rellenas-al-estilo-del-sudoeste",
+  "title": "Papas rellenas al estilo del sudoeste",
+  "url": "https://medlineplus.gov/spanish/recetas/papas-rellenas-al-estilo-del-sudoeste/"
+}

@@ -1,0 +1,103 @@
+title: Espagueti a la sartén
+summary: Espagueti con carne molida y salsa de tomate, cocinado todo junto en el sartén.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con espagueti en salsa de tomate con carne molida y queso parmesano encima.
+  source: https://medlineplus.gov/images/recipe_onepanspaghetti_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+  - herbal
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - dinner
+diets:
+  - low-fat
+ingredients:
+  - id: carne
+    quantity: 23
+    unit: g
+    name: carne molida magra
+    household: 1 cucharada y media
+  - id: cebolla
+    quantity: 11
+    unit: g
+    name: cebolla
+    household: 1 cucharada y media
+    preparation: picada
+  - id: agua
+    quantity: 84
+    unit: ml
+    name: agua
+    household: un tercio de taza
+  - id: salsa
+    quantity: 42
+    unit: g
+    name: salsa de tomate
+    household: 3 cucharadas
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+  - id: azucar
+    unit: pinch
+    name: azúcar
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: romero
+    unit: pinch
+    name: romero
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: espagueti
+    quantity: 34
+    unit: g
+    name: espagueti
+    household: un puñado
+    preparation: quebrado
+  - id: parmesano
+    quantity: 11
+    unit: g
+    name: queso parmesano rallado
+    household: 2 cucharadas
+steps:
+  - text: Dore la carne y la cebolla en un sartén a fuego medio alto. Escurra la grasa.
+    uses:
+      - carne
+      - cebolla
+  - text: Agregue el agua, la salsa y los condimentos, y deje que hierva.
+    uses:
+      - agua
+      - salsa
+      - oregano
+      - azucar
+      - ajo
+      - romero
+      - pimienta
+  - text: Agregue el espagueti, tape y cocine a fuego lento. Revuelva seguido para que no se pegue.
+    minutes: 12
+    uses:
+      - espagueti
+  - text: Cuando el espagueti esté blando, cúbralo con el queso.
+    uses:
+      - parmesano
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/espagueti-a-la-sarten/
+  retrievedAt: 2026-12-24

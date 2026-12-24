@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 41,
+  "cookMinutes": 5,
+  "description": "Use yogur bajo en grasa para preparar una versión saludable de un sundae de durazno. ¡No necesita helado! La canela y el azúcar se mezclan con la fruta para obtener un dulce perfecto.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_peachsundae_fb.jpg",
+  "ingredients": [
+    "1 cucharada de margarina o mantequilla",
+    "2 tazas de duraznos picados o en rebanadas (congelados, enlatados y escurridos, o 3-4 frescos medianos)",
+    "3 cucharadas de azúcar morena firmemente empacada",
+    "1/4 cucharadita de canela molida",
+    "3 tazas (24 onzas) de yogur descremado (pruebe de durazno, vainilla, o frambuesa)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Derrita la margarina en una sartén mediana sobre fuego medio (300 °F en una sartén eléctrica).",
+    "Añada los duraznos, azúcar y la canela. Revuelva ocasionalmente hasta que los duraznos estén calientes. Retírelos del fuego.",
+    "Reparta el yogur en cinco tazones individuales. Cubra con los duraznos calientes.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "dessert"
+  ],
+  "photoSha256": "fd50fe4ae71fbbd62ba4bbe6dd811b2c66c67387ca5f9da569f215fcea059ceb",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "yogur-con-duraznos-caramelizados",
+  "title": "Yogur con duraznos caramelizados",
+  "url": "https://medlineplus.gov/spanish/recetas/yogur-con-duraznos-caramelizados/"
+}

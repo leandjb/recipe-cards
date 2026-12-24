@@ -1,0 +1,85 @@
+title: Pan de maíz
+summary: Pan de maíz esponjoso y ligeramente dorado, horneado en un molde individual.
+photo:
+  file: ./photo.jpg
+  alt: Porción cuadrada de pan de maíz dorado, con la miga amarilla y esponjosa.
+  source: https://medlineplus.gov/images/recipe_cornbread_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 20
+methods:
+  - oven-baked
+mealTypes:
+  - bread
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: harina-maiz
+    quantity: 12
+    unit: g
+    name: harina de maíz
+    household: 1 cucharada colmada
+  - id: harina-integral
+    quantity: 10
+    unit: g
+    name: harina de trigo integral
+    household: 1 cucharada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: polvo-hornear
+    unit: pinch
+    name: polvo de hornear
+  - id: azucar
+    quantity: 2
+    unit: g
+    name: azúcar
+    household: media cucharadita
+  - id: leche
+    quantity: 20
+    unit: ml
+    name: leche descremada
+    household: 4 cucharaditas
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+steps:
+  - text: Caliente el horno a 220 °C. Engrase ligeramente un molde individual.
+  - text: Mezcle las harinas, la sal, el polvo de hornear y el azúcar en un tazón.
+    uses:
+      - harina-maiz
+      - harina-integral
+      - sal
+      - polvo-hornear
+      - azucar
+  - text: En otro tazón mezcle la leche, una cucharada del huevo batido y el aceite.
+    uses:
+      - leche
+      - huevo
+      - aceite
+  - text: Añada los líquidos a los ingredientes secos y revuelva solo hasta mezclar.
+  - text: Vierta la masa en el molde y hornee hasta que la parte de arriba dore y los lados se despeguen. Sírvalo caliente.
+    minutes: 20
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde lo que sobre en un recipiente hermético a temperatura ambiente.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pan-de-maiz/
+  retrievedAt: 2026-12-24

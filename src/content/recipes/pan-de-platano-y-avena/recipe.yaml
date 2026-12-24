@@ -1,0 +1,93 @@
+title: Pan de banano y avena
+summary: Pan individual de banano maduro y avena, con poca azúcar.
+photo:
+  file: ./photo.jpg
+  alt: Rebanada de pan de banano y avena con la corteza dorada y la miga húmeda.
+  source: https://medlineplus.gov/images/recipe_bananaoatmealbread_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - fruity
+  - toasted
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+  - bread
+diets:
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: avena
+    quantity: 7.5
+    unit: g
+    name: avena en hojuelas
+    household: 2 cucharadas
+  - id: yogur
+    quantity: 5
+    unit: g
+    name: yogur natural bajo en grasa
+    household: 1 cucharadita
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: aceite
+    quantity: 6.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita y media
+  - id: azucar
+    quantity: 8
+    unit: g
+    name: azúcar
+    household: 2 cucharaditas
+  - id: banano
+    quantity: 19
+    unit: g
+    name: banano maduro machacado
+    household: 1 cucharada y media
+  - id: harina-integral
+    quantity: 15
+    unit: g
+    name: harina de trigo integral
+    household: 2 cucharadas
+  - id: leudantes
+    unit: pinch
+    name: polvo de hornear y bicarbonato de sodio
+  - id: sal
+    unit: pinch
+    name: sal
+steps:
+  - text: Caliente el horno a 180 °C. Engrase ligeramente un molde individual.
+  - text: Mezcle la avena, el yogur, una cucharada del huevo batido, el aceite, el azúcar y el banano. Déjelo reposar.
+    minutes: 10
+    uses:
+      - avena
+      - yogur
+      - huevo
+      - aceite
+      - azucar
+      - banano
+  - text: En otro tazón revuelva la harina, los polvos de hornear y la sal.
+    uses:
+      - harina-integral
+      - leudantes
+      - sal
+  - text: Agregue la mezcla de avena a la harina y revuelva con cuidado. No mezcle de más.
+  - text: Vierta la masa en el molde y hornee hasta que un palillo salga limpio. Déjelo enfriar en el molde 10 minutos.
+    minutes: 25
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Envuelva el pan y guárdelo varios días, o congélelo hasta un mes.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pan-de-platano-y-avena/
+  retrievedAt: 2026-12-24

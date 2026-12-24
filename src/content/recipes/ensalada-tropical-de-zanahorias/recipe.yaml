@@ -1,0 +1,68 @@
+title: Ensalada tropical de zanahoria
+summary: Zanahoria rallada con piña, uvas pasas y semillas de girasol, en un aderezo cremoso.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de zanahoria rallada con trozos de piña, uvas pasas y semillas tostadas.
+  source: https://medlineplus.gov/images/recipe_tropicalcarrotsalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - gluten-free
+ingredients:
+  - id: zanahoria
+    quantity: 37
+    unit: g
+    name: zanahoria
+    household: un tercio de taza
+    preparation: rallada
+  - id: pina
+    quantity: 27
+    unit: g
+    name: piña sin azúcar escurrida
+    household: 3 cucharadas
+    preparation: en trozos
+  - id: pasas
+    quantity: 18
+    unit: g
+    name: uvas pasas
+    household: 2 cucharadas
+  - id: mayonesa
+    quantity: 10
+    unit: g
+    name: mayonesa baja en grasa o yogur natural
+    household: 2 cucharaditas
+  - id: semillas
+    quantity: 6
+    unit: g
+    name: semillas de girasol o almendras fileteadas
+    household: 2 cucharaditas
+steps:
+  - text: En un tazón, mezcle la zanahoria, la piña y las uvas pasas.
+    uses:
+      - zanahoria
+      - pina
+      - pasas
+  - text: Agregue la mayonesa y las semillas, y mezcle. Tápela y guárdela en la nevera hasta servir.
+    uses:
+      - mayonesa
+      - semillas
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-tropical-de-zanahorias/
+  retrievedAt: 2026-12-24

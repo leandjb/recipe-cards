@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 15,
+  "description": "Estas bolitas de brócoli son una excelente guarnición o refrigerio que encantará a toda su familia. Una nueva manera deliciosa de servir brócoli.",
+  "diets": [
+    "vegetarian",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_broccopoppers_fb.jpg",
+  "ingredients": [
+    "1/2 taza de queso tipo cheddar rallado (2 onzas)",
+    "2 huevos",
+    "1/2 taza de migajas de pan seco",
+    "1 cucharada de harina blanca",
+    "1/4 cucharadita de ajo en polvo",
+    "1/4 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "12 onzas de brócoli, descongelado, seco y cortado en pedacitos muy pequeños (alrededor de 2 1/2 tazas)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 375 °F. Engrase ligeramente la charola para hornear.",
+    "En un tazón grande, mezcle el queso, huevos, migajas de pan, ajo en polvo, sal y pimienta.",
+    "Agregue el brócoli al tazón y revuelva todos los ingredientes para mezclar de manera uniforme.",
+    "Sirva una cucharada de la mezcla en la charola para hornear y forme una bolita. Deje un espacio de 1 pulgada entre cada bolita.",
+    "Hornee hasta que las bolitas estén doradas y el queso burbujee, alrededor de 15 minutos.",
+    "Retire del horno y deje que se enfríe de 1 a 2 minutos antes de remover de la charola y servir.",
+    "Refrigere las sobras en las siguientes dos horas.",
+    "Esta receta está inspirada en una sesión de entrenamiento para programas de nutrición infantil que brinda el Departamento de Educación de Oregón y el Concejo de Nutrición y Productos Lácteos de Oregón."
+  ],
+  "mealTypes": [
+    "snack",
+    "side"
+  ],
+  "photoSha256": "844fa3772572e916e3f9b9d60bd002b268ab94a50f20c6323ab998bf08171965",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "bolitas-de-brocoli",
+  "title": "Bolitas de brócoli",
+  "url": "https://medlineplus.gov/spanish/recetas/bolitas-de-brocoli/"
+}

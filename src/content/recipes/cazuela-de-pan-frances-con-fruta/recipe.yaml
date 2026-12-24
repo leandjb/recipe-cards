@@ -1,0 +1,104 @@
+title: Cazuela de pan francés con fruta
+summary: Pan remojado en leche con huevo y vainilla, horneado con fruta y una cubierta crocante.
+photo:
+  file: ./photo.jpg
+  alt: Porción de pan horneado con fruta en trozos y una cubierta dorada que se desmorona.
+  source: https://medlineplus.gov/images/recipe_fruityfrenchtoastcasserole_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - sweet
+  - fruity
+  - dairy
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+diets:
+  - vegetarian
+ingredients:
+  - id: pan
+    quantity: 30
+    unit: g
+    name: pan integral
+    household: 1 taza
+    preparation: en cubitos
+  - id: huevo
+    quantity: 25
+    unit: ml
+    name: huevo batido
+    household: 1 cucharada y media
+  - id: leche
+    quantity: 30
+    unit: ml
+    name: leche
+    household: 2 cucharadas
+  - id: vainilla
+    quantity: 1
+    unit: ml
+    name: esencia de vainilla
+    household: un cuarto de cucharadita
+  - id: azucar-mezcla
+    quantity: 6
+    unit: g
+    name: azúcar
+    household: 1 cucharadita y media
+  - id: fruta
+    quantity: 38
+    unit: g
+    name: fruta fresca o en almíbar escurrida
+    household: un cuarto de taza
+    preparation: picada
+  - id: margarina
+    quantity: 7
+    unit: g
+    name: margarina o mantequilla blanda
+    household: 1 cucharadita y media
+  - id: azucar-cubierta
+    quantity: 6
+    unit: g
+    name: azúcar
+    household: 1 cucharadita y media
+  - id: harina
+    quantity: 8
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+steps:
+  - text: Unte un recipiente individual para hornear con unas gotas de aceite y ponga el pan.
+    uses:
+      - pan
+  - text: Mezcle el huevo, la leche, la vainilla y el azúcar. Viértalo sobre el pan y revuelva con cuidado hasta mojarlo todo. Ponga la fruta encima.
+    uses:
+      - huevo
+      - leche
+      - vainilla
+      - azucar-mezcla
+      - fruta
+  - text: Tápelo y déjelo en la nevera hasta que el pan absorba el líquido, o toda la noche.
+    minutes: 30
+  - text: Precaliente el horno a 180 °C.
+  - text: Para la cubierta, mezcle la margarina, el azúcar y la harina hasta que se desmorone.
+    uses:
+      - margarina
+      - azucar-cubierta
+      - harina
+  - text: Espolvoree la cubierta sobre la fruta y hornee hasta que esté cocido y empiece a dorar. Sírvalo caliente.
+    minutes: 30
+    note:
+      type: food-safety
+      text: Está listo cuando el centro llega a 71 °C.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/cazuela-de-pan-frances-con-fruta/
+  retrievedAt: 2026-12-24

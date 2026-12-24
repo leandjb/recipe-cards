@@ -1,0 +1,70 @@
+title: Salsa de kiwi
+summary: Salsa fresca de kiwi con cebolla, ají y cilantro.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de salsa de kiwi picado, de color verde, con cebolla y cilantro.
+  source: https://medlineplus.gov/images/recipe_kiwisalsa_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - sweet
+  - spicy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: kiwi
+    quantity: 22
+    unit: g
+    name: kiwi pelado y picado
+    household: 2 cucharadas
+  - id: cebolla
+    quantity: 2
+    unit: g
+    name: cebolla finamente picada
+    household: 1 cucharadita
+  - id: aji
+    quantity: 2
+    unit: g
+    name: ají jalapeño sin semilla, finamente picado
+    household: media cucharadita
+  - id: cilantro
+    unit: pinch
+    name: cilantro finamente picado
+  - id: limon
+    quantity: 2
+    unit: ml
+    name: jugo de limón fresco
+    household: media cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+steps:
+  - text: Mezcle todos los ingredientes en un tazón y revuelva con suavidad.
+    uses:
+      - kiwi
+      - cebolla
+      - aji
+      - cilantro
+      - limon
+      - sal
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-de-kiwi/
+  retrievedAt: 2026-12-24

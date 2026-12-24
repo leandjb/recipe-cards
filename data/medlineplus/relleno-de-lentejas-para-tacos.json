@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 10,
+  "cookMinutes": 30,
+  "description": "Este sabroso relleno de lentejas para tacos es la alternativa vegetariana perfecta para la carne molida. ¡Pruébelo!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_lentiltacofilling_fb.jpg",
+  "ingredients": [
+    "1/2 taza de cebolla picada",
+    "1/2 taza de pimiento morrón picado (de cualquier color)",
+    "1/4 cucharadita de ajo en polvo o 1 diente de ajo, finamente picado",
+    "1 cucharadita de aceite",
+    "1/2 taza de lentejas secas, enjuagadas",
+    "4 1/2 cucharaditas de chile en polvo",
+    "11 cucharadita de comino molido",
+    "1/2 cucharadita de cilantro u orégano seco (opcional)",
+    "1 1/4 taza de caldo de cualquier sabor"
+  ],
+  "instructions": [
+    "En un sartén grande, saltee la cebolla, el pimiento morrón y el ajo en aceite hasta que queden tiernos, por unos 3 minutos.",
+    "Añada las lentejas, el chile en polvo, el comino y el cilantro/orégano (si es su preferencia). Cocine y revuelva por 1 minuto.",
+    "Añada el caldo. Cocine hasta que hierva. Reduzca el fuego, cubra y cocine a fuego lento hasta que las lentejas estén tiernas (20 a 30 minutos para lentejas marrones), agregando agua si es necesario para mantener las lentejas cubiertas.",
+    "Destape y cocine hasta que la mezcla se espese, por unos 5 a 10 minutos.",
+    "Use para tacos, envueltos o ensalada.",
+    "Refrigere lo que sobre dentro de las 2 horas siguientes."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "9335c1a120803217717e0e0050e09cd4a35c50984aeb9284bcb1a4ac8a0c6255",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "relleno-de-lentejas-para-tacos",
+  "title": "Relleno de lentejas para tacos",
+  "url": "https://medlineplus.gov/spanish/recetas/relleno-de-lentejas-para-tacos/"
+}

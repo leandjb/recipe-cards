@@ -1,0 +1,77 @@
+title: Pan rápido de trigo integral
+summary: Pan integral sin levadura, con suero de leche, horneado en un molde individual.
+photo:
+  file: ./photo.jpg
+  alt: Rebanada de pan integral dorado con la corteza firme y la miga tupida.
+  source: https://medlineplus.gov/images/recipe_wholewheatquickbread_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - bread
+diets:
+  - low-carb
+ingredients:
+  - id: harina
+    quantity: 8
+    unit: g
+    name: harina de trigo multiuso
+    household: 1 cucharada
+  - id: harina-integral
+    quantity: 11
+    unit: g
+    name: harina de trigo integral
+    household: 1 cucharada colmada
+  - id: leudantes
+    unit: pinch
+    name: bicarbonato de sodio y polvo de hornear
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: suero
+    quantity: 30
+    unit: ml
+    name: suero de leche
+    household: 2 cucharadas
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: azucar
+    quantity: 2.5
+    unit: g
+    name: azúcar morena
+    household: media cucharadita
+steps:
+  - text: Caliente el horno a 180 °C. Engrase ligeramente un molde individual.
+  - text: Mezcle las harinas, los polvos de hornear y la sal en un tazón.
+    uses:
+      - harina
+      - harina-integral
+      - leudantes
+      - sal
+  - text: En otro tazón combine el suero de leche, el aceite y el azúcar. Revuelva hasta que no queden grumos de azúcar.
+    uses:
+      - suero
+      - aceite
+      - azucar
+  - text: Añada los líquidos a las harinas y mezcle hasta humedecerlas. Vierta en el molde.
+  - text: Hornee hasta que la parte de arriba esté dorada. Enfríe un poco y sáquelo del molde.
+    minutes: 25
+notes:
+  - type: storage
+    text: Envuelva lo que sobre en plástico y guárdelo a temperatura ambiente.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pan-rapido-de-trigo-integral/
+  retrievedAt: 2026-12-24

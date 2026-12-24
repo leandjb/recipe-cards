@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 15,
+  "description": "Use moras, frambuesas, arándanos, fresas o una mezcla para hacer esta salsa de cualquier baya. Es baja en grasas, baja en sodio, vegetariana y excelente para acompañar panqueques o avena.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_anyberrysauce_fb.jpg",
+  "ingredients": [
+    "1/3 taza de azúcar",
+    "1 cucharada de maicena",
+    "1/4 taza de agua fría",
+    "4 tazas de bayas, frescas o congeladas (moras, frambuesas, arándanos, rodajas de fresas o una mezcla)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En una cacerola mediana, mezcle el azúcar, la maicena y 2 tazas de bayas (arándanos, frambuesas, fresas, entre otras). Aplaste las bayas si desea.",
+    "Cocine sobre fuego medio, revolviendo frecuentemente, hasta que la salsa empiece a espesar. Añada agua si la salsa es demasiado espesa.",
+    "Retire del fuego y agregue las bayas restantes. Aplaste las bayas si desea.",
+    "Sirva sobre panqueques, waffles o yogur.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "dessert",
+    "sauce"
+  ],
+  "photoSha256": "c41ff747d1483c7cb10a0d06b2a7525fe91bdf0b8cf8cb9139d476fc78804b74",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 9,
+  "slug": "salsa-de-cualquier-baya",
+  "title": "Salsa de cualquier baya",
+  "url": "https://medlineplus.gov/spanish/recetas/salsa-de-cualquier-baya/"
+}

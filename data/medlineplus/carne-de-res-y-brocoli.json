@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 23,
+  "cookMinutes": 30,
+  "description": "Esa receta rápida de carne de res y brócoli puede estar en la mesa en menos de una hora. Es una gran fuente de proteína, fibra y vitamina C.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_beefandbroccoli_fb.jpg",
+  "ingredients": [
+    "3/4 de libra de carne molida magra",
+    "1/4 de cucharadita de jengibre molido",
+    "3/4 de cucharadita de ajo en polvo",
+    "2 cucharadas de azúcar morena",
+    "1/4 de taza de salsa de soya baja en sodio",
+    "2 cucharaditas de maicena",
+    "1 cucharada de aceite de sésamo",
+    "1/4 de cucharadita de hojuelas de chile rojo",
+    "1/2 taza de agua",
+    "4 tazas de brócoli, picado (fresco o congelado)",
+    "3 tazas de trigo bulgur cocido"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Sofría la carne molida, el jengibre y el ajo en polvo en un sartén sobre fuego medio alto hasta que se dore la carne.",
+    "En un tazón, mezcle el azúcar, la salsa de soya, la maicena, el aceite de sésamo, las hojuelas de chile rojo y el agua.",
+    "Agregue la salsa a la carne molida y cocine durante 5 minutos. Agregue el brócoli y cocine hasta que quede tierno.",
+    "Sirva encima del trigo bulgur cocido.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "3fd37a4c9af571144ddf598c52b58dd045042e880c8c43d5e3be700e943d4bc5",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "carne-de-res-y-brocoli",
+  "title": "Carne de res y brócoli",
+  "url": "https://medlineplus.gov/spanish/recetas/carne-de-res-y-brocoli/"
+}

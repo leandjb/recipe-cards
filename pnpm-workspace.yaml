@@ -1,0 +1,5 @@
+allowBuilds:
+  puppeteer: false
+permissions:
+  unslop-anything:
+    skills: true

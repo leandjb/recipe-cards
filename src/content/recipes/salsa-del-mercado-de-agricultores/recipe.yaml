@@ -1,0 +1,85 @@
+title: Salsa del mercado de agricultores
+summary: Salsa fresca de maíz, fríjoles negros, tomate y pimentón con jugo de limón.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de salsa con maíz, fríjoles negros, tomate y pimentón verde picados.
+  source: https://medlineplus.gov/images/recipe_farmersmarketsalsa_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - salty
+  - spicy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: maiz
+    quantity: 2.5
+    unit: g
+    name: maíz tierno cocido
+    household: 1 cucharadita
+  - id: frijoles
+    quantity: 8
+    unit: g
+    name: fríjoles negros cocidos
+    household: 1 cucharada
+  - id: tomate
+    quantity: 5.5
+    unit: g
+    name: tomate picado en cubitos
+    household: 1 cucharada
+  - id: cebolla
+    quantity: 2.5
+    unit: g
+    name: cebolla picada
+    household: 1 cucharadita
+  - id: pimenton
+    quantity: 2.5
+    unit: g
+    name: pimentón verde picado
+    household: 1 cucharadita
+  - id: limon
+    quantity: 1
+    unit: ml
+    name: jugo de limón
+    household: unas gotas
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: salsa
+    quantity: 4
+    unit: ml
+    name: salsa picante tipo pico de gallo
+    household: 1 cucharadita
+steps:
+  - text: Mezcle todos los ingredientes en un recipiente. Déjelo reposar hasta el momento de servir.
+    uses:
+      - maiz
+      - frijoles
+      - tomate
+      - cebolla
+      - pimenton
+      - limon
+      - ajo
+      - salsa
+  - text: Escúrralo antes de servir.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-del-mercado-de-agricultores/
+  retrievedAt: 2026-12-24

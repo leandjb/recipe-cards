@@ -1,0 +1,82 @@
+title: Tofu horneado
+summary: Tofu marinado en soya, limón y miel, horneado hasta quedar firme y dorado.
+photo:
+  file: ./photo.jpg
+  alt: Cubos de tofu dorado horneados sobre una bandeja forrada con papel aluminio.
+  source: https://medlineplus.gov/images/recipe_bakedtofu_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+  - sweet
+times:
+  prepMinutes: 60
+  cookMinutes: 30
+methods:
+  - oven-baked
+mealTypes:
+  - lunch
+  - dinner
+  - side
+diets:
+  - vegetarian
+  - low-fat
+  - low-carb
+ingredients:
+  - id: tofu
+    quantity: 76
+    unit: g
+    name: tofu firme o extra firme
+    household: 1 rebanada gruesa
+  - id: soya
+    quantity: 18
+    unit: ml
+    name: salsa de soya baja en sodio
+    household: 1 cucharada y 1 cucharadita
+  - id: vinagre
+    quantity: 5
+    unit: ml
+    name: vinagre balsámico, de manzana o de arroz
+    household: 1 cucharadita
+  - id: miel
+    quantity: 2.5
+    unit: ml
+    name: miel de abejas
+    household: media cucharadita
+  - id: aceite
+    quantity: 10
+    unit: ml
+    name: aceite vegetal
+    household: 2 cucharaditas
+  - id: limon
+    quantity: 13
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharada
+steps:
+  - text: Con una toalla de papel presione el tofu para sacarle el agua. Córtelo en triángulos, cubos, rebanadas o palitos.
+    uses:
+      - tofu
+  - text: Mezcle en un tazón la soya, el vinagre, la miel, el aceite y el limón. Agregue el tofu y déjelo marinar.
+    minutes: 30
+    uses:
+      - soya
+      - vinagre
+      - miel
+      - aceite
+      - limon
+  - text: Caliente el horno a 180 °C. Escurra el tofu y póngalo en una bandeja forrada con papel aluminio.
+  - text: Hornee hasta que el tofu esté firme y ligeramente dorado. Voltee las piezas una vez.
+    minutes: 30
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tofu-horneado/
+  retrievedAt: 2026-12-24

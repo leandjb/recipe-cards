@@ -1,0 +1,112 @@
+title: Barritas de manzana
+summary: Manzana con uvas pasas entre dos capas de avena con canela, hecha en un molde pequeño.
+photo:
+  file: ./photo.jpg
+  alt: Barrita de avena dorada con capas de manzana en tajadas y uvas pasas en el centro.
+  source: https://medlineplus.gov/images/recipe_applebars_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - sweet
+  - fruity
+  - spiced
+  - toasted
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - snack
+  - dessert
+diets: []
+ingredients:
+  - id: harina
+    quantity: 5
+    unit: g
+    name: harina de trigo
+    household: 2 cucharaditas
+  - id: harina-integral
+    quantity: 5
+    unit: g
+    name: harina integral
+    household: 2 cucharaditas
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: bicarbonato
+    unit: pinch
+    name: bicarbonato de sodio
+  - id: azucar-morena
+    quantity: 9
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: avena
+    quantity: 7.5
+    unit: g
+    name: avena en hojuelas
+    household: 1 cucharada
+  - id: canela
+    unit: pinch
+    name: canela en polvo
+  - id: nuez-moscada
+    unit: pinch
+    name: nuez moscada
+  - id: clavo
+    unit: to-taste
+    name: clavo de olor molido
+  - id: mantequilla
+    quantity: 9.5
+    unit: g
+    name: mantequilla fría
+    household: 2 cucharaditas
+  - id: manzana
+    quantity: 31
+    unit: g
+    name: manzana pelada
+    household: un cuarto de taza
+    preparation: en tajadas
+  - id: pasas
+    quantity: 8
+    unit: g
+    name: uvas pasas
+    household: 1 cucharada
+  - id: azucar
+    quantity: 4
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+steps:
+  - text: Precaliente el horno a 180 °C. Engrase un poquito un molde pequeño para hornear.
+  - text: Mezcle las dos harinas, la sal y el bicarbonato. Agregue el azúcar morena, la avena y las especias.
+    uses:
+      - harina
+      - harina-integral
+      - sal
+      - bicarbonato
+      - azucar-morena
+      - avena
+      - canela
+      - nuez-moscada
+      - clavo
+  - text: Desmorone la mantequilla con dos cuchillos hasta que la mezcla parezca migas gruesas.
+    uses:
+      - mantequilla
+  - text: Extienda la mitad de la mezcla en el molde. Ponga encima la manzana y las uvas pasas, y espolvoree el azúcar.
+    uses:
+      - manzana
+      - pasas
+      - azucar
+  - text: Cubra con el resto de la mezcla y hornee hasta que esté dorada. Déjela enfriar antes de servir.
+    minutes: 30
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/barritas-de-manzana/
+  retrievedAt: 2026-12-24

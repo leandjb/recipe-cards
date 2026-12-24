@@ -1,0 +1,104 @@
+title: Muffins de batata y naranja
+summary: Muffin suave de batata y naranja con canela y nuez moscada.
+photo:
+  file: ./photo.jpg
+  alt: Muffin dorado de batata y naranja, con la miga anaranjada y suave.
+  source: https://medlineplus.gov/images/recipe_sweetpotatoandorangemuffins_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - citrusy
+  - spiced
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 20
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+  - snack
+  - dessert
+  - bread
+diets:
+  - vegetarian
+  - dairy-free
+ingredients:
+  - id: harina
+    quantity: 7
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+  - id: harina-integral
+    quantity: 6.5
+    unit: g
+    name: harina de trigo integral
+    household: 1 cucharada
+  - id: polvo-hornear
+    unit: pinch
+    name: polvo de hornear
+  - id: bicarbonato
+    unit: pinch
+    name: bicarbonato de sodio
+  - id: especias
+    unit: pinch
+    name: canela y nuez moscada en polvo
+  - id: batata
+    quantity: 15
+    unit: g
+    name: batata cocida y machacada
+    household: 1 cucharada colmada
+  - id: azucar
+    quantity: 6
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: naranja
+    quantity: 6.5
+    unit: ml
+    name: jugo de naranja
+    household: 1 cucharadita y media
+  - id: zanahoria
+    quantity: 2.5
+    unit: g
+    name: zanahoria rallada
+    household: 1 cucharadita
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+steps:
+  - text: Caliente el horno a 200 °C. Engrase ligeramente un molde para muffin.
+  - text: Mezcle las harinas, el polvo de hornear, el bicarbonato y las especias.
+    uses:
+      - harina
+      - harina-integral
+      - polvo-hornear
+      - bicarbonato
+      - especias
+  - text: En otro recipiente mezcle la batata, el azúcar, una cucharada del huevo batido, el jugo de naranja, la zanahoria y la vainilla.
+    uses:
+      - batata
+      - azucar
+      - huevo
+      - naranja
+      - zanahoria
+      - vainilla
+  - text: Añada los ingredientes secos a los húmedos y revuelva suavemente hasta que la harina se humedezca.
+  - text: Llene el molde hasta tres cuartas partes. Hornee hasta que dore y recupere su forma al tocarlo.
+    minutes: 20
+  - text: Déjelo enfriar 5 minutos. Afloje el borde con un cuchillo y sáquelo del molde.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en un recipiente hermético a temperatura ambiente.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/muffins-de-camote-y-naranja/
+  retrievedAt: 2026-12-24

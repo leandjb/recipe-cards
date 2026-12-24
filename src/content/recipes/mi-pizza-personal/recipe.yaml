@@ -1,0 +1,63 @@
+title: Mi pizza personal
+summary: Media pizza sobre un panecillo tostado, lista en 15 minutos.
+photo:
+  file: ./photo.jpg
+  alt: Panecillo inglés partido con salsa roja, queso derretido y verduras picadas encima.
+  source: https://medlineplus.gov/images/recipe_mypersonalpizza_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - oven-baked
+mealTypes:
+  - snack
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: panecillo
+    quantity: 0.5
+    unit: unit
+    name: panecillo inglés
+  - id: salsa
+    quantity: 22
+    unit: ml
+    name: salsa de tomate para pizza
+    household: 1 cucharada y media
+  - id: queso
+    quantity: 7
+    unit: g
+    name: queso rallado
+    household: 1 cucharada
+  - id: verduras
+    quantity: 40
+    unit: g
+    name: verduras, frutas o carne cocida picadas
+    household: 4 cucharadas
+steps:
+  - text: Caliente el horno a 200 °C. Tueste el panecillo.
+    uses:
+      - panecillo
+  - text: Esparza la salsa sobre el panecillo.
+    uses:
+      - salsa
+  - text: Añada el queso y las verduras encima.
+    uses:
+      - queso
+      - verduras
+  - text: Hornee hasta que el panecillo esté dorado y el queso derretido. Déjelo enfriar un poco antes de comer.
+    minutes: 7
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/mi-pizza-personal/
+  retrievedAt: 2026-12-24

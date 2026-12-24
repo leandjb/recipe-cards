@@ -1,0 +1,45 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 14,
+  "cookMinutes": 0,
+  "description": "Esta colorida y vegetariana ensalada vaquera es un cruce entre una ensalada de frijoles y una salsa fresca. Se puede usar como relleno para tacos, burritos o envueltos, para hamburguesas, sobre papas horneadas o como refrigerio con chips de tortilla.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_vegetariancowboysalad_fb.jpg",
+  "ingredients": [
+    "2 latas (15 onzas) de frijoles de ojo negro (black-eyed) o frijoles negros (prueba una mezcla de ambos u otros tipos de frijoles)",
+    "1 1/2 taza de maíz (enlatado y escurrido, congelado o recién cocinado)",
+    "1 rama pequeña de cilantro",
+    "1 atado de cebollines (5 cebollines)",
+    "3 tomates medianos",
+    "1 aguacate (opcional)",
+    "1 cucharada de aceite de canola o vegetal",
+    "2 cucharadas de vinagre o jugo de lima",
+    "1/2 cucharadita de sal y pimienta"
+  ],
+  "instructions": [
+    "Escurra y enjuague los frijoles de ojo negro (o frijoles negros) y el maíz.",
+    "Pique finamente el cilantro y los cebollines..",
+    "Corte los tomates y el aguacate en trozos.",
+    "Mezcle todos los ingredientes en un recipiente grande.",
+    "Mezcle el aceite, el vinagre o el jugo de la lima, la sal y la pimienta en un recipiente pequeño.",
+    "Vierta la mezcla de aceite sobre los ingredientes de la ensalada y revuelva ligeramente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "side",
+    "salad"
+  ],
+  "photoSha256": "15ce4ca345ab4eb1d5be77fa3cae4a789f02b5bcf35ac3d8fab3802e809ac300",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 15,
+  "slug": "ensalada-vaquera-vegetariana",
+  "title": "Ensalada vaquera vegetariana",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-vaquera-vegetariana/"
+}

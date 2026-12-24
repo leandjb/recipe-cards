@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 14,
+  "cookMinutes": 30,
+  "description": "¿Quién dijo que la avena tiene que ser dulce? Pruebe algo diferente y prepare esta sabrosa receta de avena salada.",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_savoryoatmeal_fb.jpg",
+  "ingredients": [
+    "1/2 taza de leche descremada o 1% de grasa",
+    "1 1/2 taza de caldo de pollo bajo en sodio",
+    "1/2 taza de avena cortada",
+    "1/3 taza de queso cheddar bajo en grasa rallado",
+    "1/4 taza de cebollines finamente picados",
+    "1/2 taza de tomates finamente picados"
+  ],
+  "instructions": [
+    "Mezcle la leche y el caldo de pollo en una sartén mediana a fuego alto. Caliente hasta que la mezcla empiece a hervir.",
+    "Incorpore la avena y baje el calor a fuego lento. Cocine por 25 a 30 minutos, revolviendo ocasionalmente, hasta que se absorba el líquido. La avena debe quedar tierna y completamente cocida.",
+    "Añada el queso y los cebollines. Cubra con tomates.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "2fa7363cf4ea0ff4d3a69e991bed809abee206b20d970f7baf5509ea7180f642",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "avena-sabrosa",
+  "title": "Avena sabrosa",
+  "url": "https://medlineplus.gov/spanish/recetas/avena-sabrosa/"
+}

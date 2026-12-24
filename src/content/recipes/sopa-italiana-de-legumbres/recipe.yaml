@@ -1,0 +1,112 @@
+title: Sopa italiana de legumbres
+summary: Sopa de fríjoles rojos, verduras y macarrones, con albahaca.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa con fríjoles rojos, calabacín, zanahoria y macarrones en caldo de tomate.
+  source: https://medlineplus.gov/images/recipe_minestronesoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - lunch
+  - dinner
+  - soup
+diets:
+  - low-fat
+ingredients:
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla pequeña picada
+  - id: apio
+    quantity: 0.25
+    unit: unit
+    name: tallo de apio picado
+  - id: zanahoria
+    quantity: 0.25
+    unit: unit
+    name: zanahoria en rodajas
+  - id: aceite
+    quantity: 3
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: papa
+    quantity: 0.25
+    unit: unit
+    name: papa en trozos
+  - id: tomate
+    quantity: 43
+    unit: g
+    name: tomate picado con su jugo
+    household: 3 cucharadas
+  - id: caldo
+    quantity: 85
+    unit: ml
+    name: caldo bajo en sodio
+    household: 6 cucharadas
+  - id: frijoles
+    quantity: 26
+    unit: g
+    name: fríjoles rojos cocidos
+    household: 2 cucharadas
+  - id: albahaca
+    unit: pinch
+    name: albahaca
+  - id: macarrones
+    quantity: 6
+    unit: g
+    name: macarrones sin cocer
+    household: 1 cucharada
+  - id: calabacin
+    quantity: 0.25
+    unit: unit
+    name: calabacín pequeño en rebanadas
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+steps:
+  - text: En una olla cocine la cebolla, el apio y la zanahoria en el aceite a fuego medio. Revuelva hasta que la cebolla esté tierna pero no dorada.
+    minutes: 5
+    uses:
+      - cebolla
+      - apio
+      - zanahoria
+      - aceite
+  - text: Agregue la papa, el tomate, el caldo, los fríjoles y la albahaca.
+    uses:
+      - papa
+      - tomate
+      - caldo
+      - frijoles
+      - albahaca
+  - text: Cocine hasta que hierva y baje el fuego. Tape y cocine a fuego lento.
+    minutes: 15
+  - text: Añada los macarrones y el calabacín. Cocine hasta que los macarrones estén tiernos.
+    minutes: 15
+    uses:
+      - macarrones
+      - calabacin
+  - text: Pruebe la sopa y ajuste la sal y la pimienta a su gusto.
+    uses:
+      - condimentos
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-italiana-de-legumbres/
+  retrievedAt: 2026-12-24

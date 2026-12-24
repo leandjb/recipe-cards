@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 2,
+  "cookMinutes": 0,
+  "description": "Esta receta de aderezo ranch tiene más sabor que cualquier aderezo comprado. Además es bajo en sodio para un aderezo de ensalada saludable.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_ranchdressing_fb.jpg",
+  "ingredients": [
+    "1/4 taza de mayonesa (regular o baja en grasa)",
+    "1/2 taza de suero de leche (buttermilk) bajo en grasa",
+    "1 cucharadita de perejil seco",
+    "1 cucharadita de ajo en polvo",
+    "1/2 cucharadita de cebolla en polvo",
+    "1/4 cucharadita de sal y pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Combine todos los ingredientes en un tazón pequeño y revuelva hasta que esté suave. Tape y enfríe hasta que esté listo para servir.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "sauce"
+  ],
+  "photoSha256": "064c6dd2269acecf1800bad5ae229e87a10fd6c931f6f9349512d60a3f4f03a7",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "aderezo-ranch",
+  "title": "Aderezo ranch",
+  "url": "https://medlineplus.gov/spanish/recetas/aderezo-ranch/"
+}

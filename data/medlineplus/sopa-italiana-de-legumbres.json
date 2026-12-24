@@ -1,0 +1,46 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 22,
+  "cookMinutes": 45,
+  "description": "Esta receta fácil y rápida de sopa italiana de legumbres es un plato abundante, saludable y lleno de verduras, frijoles y pasta.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_minestronesoup_fb.jpg",
+  "ingredients": [
+    "1 cebolla mediana picada",
+    "1 tallo de apio picado",
+    "1 zanahoria grande en rodajas",
+    "2 cucharadas de aceite vegetal",
+    "1 papa grande cortada en trozos",
+    "1 lata (15 onzas) de tomates picados en su jugo",
+    "2 latas (15 onzas cada una) de caldo bajo en sodio*",
+    "1 lata (15 onzas) de frijoles rojos, escurridos y enjuagados",
+    "1 cucharadita de albahaca",
+    "1/2 taza de macarrones sin cocer",
+    "2 calabacines pequeños en rebanadas",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En una olla mediana cocine la cebolla, el apio y la zanahoria en aceite a fuego medio y revolviendo constantemente hasta que la cebolla quede tierna, pero no dorada.",
+    "Agregue la papa, los tomates, el caldo, los frijoles y la albahaca.",
+    "Cocine hasta que hierva y luego reduzca el fuego. Tape y cocine a fuego lento por 15 minutos.",
+    "Añada los macarrones y los calabacines. Cocine por 15 minutos adicionales.",
+    "Pruebe la sopa y ajuste el sabor con sal y pimienta al gusto.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "237d614dfc1be30993e7db3c88b235f0104b298caa119156ca2a50d72b956efb",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "sopa-italiana-de-legumbres",
+  "title": "Sopa italiana de legumbres",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-italiana-de-legumbres/"
+}

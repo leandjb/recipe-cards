@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 60,
+  "description": "Este pastel de carne con papas y verduras ofrece una variedad de opciones de verduras y condimentos, lo que lo hace fácil de preparar en cualquier momento.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_superheroshepherdspie_fb.jpg",
+  "ingredients": [
+    "2 papas grandes para hornear, peladas y picadas",
+    "1/2 taza de queso cheddar rallado",
+    "1/2 taza de leche del 1% o sin grasa",
+    "1/2 cucharadita de sal",
+    "1/4 de cucharadita de pimienta",
+    "1 libra de carne molida de res magra (15% de grasa)",
+    "1 cucharadita de cebolla en polvo (opcional)",
+    "3 cucharadas de harina",
+    "4 tazas de vegetales mixtos congelados",
+    "1 taza de caldo bajo en sodio (de cualquier tipo)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Coloque las papas picadas en un sartén; agregue suficiente agua para apenas cubrir las papas. Déjelo hervir. Reduzca la temperatura a fuego lento, tape el sartén y cocine por aproximadamente 15 minutos o hasta que estén suaves.",
+    "Escurra el agua de las papas y macháquelas. Añada la leche, el queso, la sal y pimienta; ponga la mezcla a un lado.",
+    "Caliente el horno a 375 °F.",
+    "Dore la carne en un sartén grande. Espolvoree la cebolla en polvo si lo desea. Agregue la harina y cocine por 1 minuto, revolviendo constantemente.",
+    "Añada las verduras y el caldo. Cocine por alrededor de 5 minutos hasta que la mezcla tenga burbujas.",
+    "Vierta la mezcla de vegetales en un molde para hornear de 8 x 8 pulgadas. Extienda la mezcla de papas encima.",
+    "Hornee hasta que hierva y esté caliente, alrededor de 25 minutos.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "09eafb190c67cd1f3784b113e38501392c9820bcbfa6ef32ebee78d22d10f92b",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "pastel-de-carne-con-papas-y-verduras",
+  "title": "Pastel de carne con papas y verduras",
+  "url": "https://medlineplus.gov/spanish/recetas/pastel-de-carne-con-papas-y-verduras/"
+}

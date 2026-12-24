@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 24,
+  "cookMinutes": 30,
+  "description": "Con sólo tres ingredientes, usted puede hacer sus propios nuggets de pollo crujientes en su propio horno, para una opción sana que además es muy deliciosa.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_crunchychickennuggets_fb.jpg",
+  "ingredients": [
+    "1 libra de pechuga de pollo sin hueso y sin piel, cortada en cubitos de 1 pulgada",
+    "1/2 taza de salsa de barbacoa",
+    "3 tazas de hojuelas de cereal"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 375 °F.",
+    "Mezcle el pollo y la salsa de barbacoa en un tazón grande.",
+    "Vierta las hojuelas de cereal en una bolsa de plástico grande y rómpalas en partes pequeñas.",
+    "Coloque las piezas de pollo en la bolsa, séllela y mezcle para que se cubran los pedazos de pollo.",
+    "Cubra ligeramente una charola para hornear con aceite en espray. Coloque las piezas de pollo en la charola para hornear.",
+    "Horneé hasta que esté crujiente y dorado y el pollo ya no esté rosado por dentro, alrededor de 20 a 25 minutos.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "78b8ce001b47cfab3691d052f1c9c2d58ca527ca614fa1a5abc1f8371ecd883f",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "nuggets-de-pollo-crujientes",
+  "title": "Nuggets de pollo crujientes",
+  "url": "https://medlineplus.gov/spanish/recetas/nuggets-de-pollo-crujientes/"
+}

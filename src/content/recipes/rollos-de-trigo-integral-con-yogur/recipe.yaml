@@ -1,0 +1,56 @@
+title: Rollos de trigo integral con yogur
+summary: Un pan plano de harina integral y yogur, horneado en minutos sin levadura.
+photo:
+  file: ./photo.jpg
+  alt: Pan plano integral dorado, redondo, sobre una bandeja de hornear.
+  source: https://medlineplus.gov/images/recipe_wholewheatyogurtrolls_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - dairy
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - oven-baked
+mealTypes:
+  - bread
+diets:
+  - low-carb
+ingredients:
+  - id: harina
+    quantity: 18
+    unit: g
+    name: harina de trigo integral
+    household: 2 cucharadas
+  - id: leudantes
+    unit: pinch
+    name: bicarbonato de sodio
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: yogur
+    quantity: 31
+    unit: g
+    name: yogur natural bajo en grasa
+    household: 2 cucharadas
+steps:
+  - text: Caliente el horno a 230 °C. Mezcle la harina, el bicarbonato y la sal en un tazón.
+    uses:
+      - harina
+      - leudantes
+      - sal
+  - text: Haga un hueco en el centro, ponga el yogur y mezcle hasta formar una masa.
+    uses:
+      - yogur
+  - text: Con las manos enharinadas, forme una bola y estírela hasta que su superficie quede lisa.
+  - text: Póngala en una bandeja y aplástela hasta que tenga 1 cm de grosor. Hornee hasta que esté ligeramente dorada. Sírvala caliente con una sopa o ensalada.
+    minutes: 12
+notes: []
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/rollos-de-trigo-integral-con-yogur/
+  retrievedAt: 2026-12-24

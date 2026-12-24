@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 30,
+  "cookMinutes": 5,
+  "description": "Esta rica receta utiliza panecillos estilo inglés, atún, vegetales y queso. Puede ser un almuerzo o cena deliciosa llena de proteína.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_tunaveggiemelt_fb.jpg",
+  "ingredients": [
+    "1 lata (5 onzas) de atún en agua, escurrido",
+    "1/4 de taza de apio picado (aproximadamente 1 tallo)",
+    "1 cebolla verde en rodajas",
+    "1/2 taza de zanahoria rallada",
+    "1 cucharada de mayonesa",
+    "1/4 de cucharadita de pimienta",
+    "3 panecillos ingleses integrales",
+    "1/2 taza (2 onzas) de queso cheddar rallado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un tazón pequeño, mezcle el atún, el apio, la cebolla verde, la zanahoria, la mayonesa y la pimienta.",
+    "Cubra cada mitad de panecillo inglés con la mezcla de atún y queso rallado.",
+    "Ase hasta que se derrita el queso, aproximadamente 3 minutos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "36b99ba6fb59cee5d22069bfdd765f805f47c89fb06aaac93f7516868002949b",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 3,
+  "slug": "panecillo-de-verduras-y-atun-fundido",
+  "title": "Panecillo de verduras y atún fundido",
+  "url": "https://medlineplus.gov/spanish/recetas/panecillo-de-verduras-y-atun-fundido/"
+}

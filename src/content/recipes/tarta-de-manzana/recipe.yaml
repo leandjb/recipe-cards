@@ -1,0 +1,90 @@
+title: Tarta de manzana
+summary: Tarta individual de manzana con pasas y pacanas, endulzada con poca azúcar.
+photo:
+  file: ./photo.jpg
+  alt: Porción de tarta de manzana dorada con pasas y trozos de pacana.
+  source: https://medlineplus.gov/images/recipe_applecoffeecake_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - sweet
+  - fruity
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 40
+methods:
+  - oven-baked
+mealTypes:
+  - dessert
+diets:
+  - dairy-free
+ingredients:
+  - id: manzana
+    quantity: 31
+    unit: g
+    name: manzana pelada y picada
+    household: 3 cucharadas
+  - id: azucar
+    quantity: 10
+    unit: g
+    name: azúcar
+    household: 1 cucharada
+  - id: pasas
+    quantity: 7
+    unit: g
+    name: uvas pasas oscuras
+    household: 1 cucharada
+  - id: pacanas
+    quantity: 3
+    unit: g
+    name: pacanas picadas
+    household: 2 cucharaditas
+  - id: aceite
+    quantity: 3
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: vainilla
+    unit: to-taste
+    name: esencia de vainilla
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo batido
+  - id: harina
+    quantity: 16
+    unit: g
+    name: harina de trigo tamizada
+    household: 2 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: bicarbonato de sodio y canela molida
+steps:
+  - text: Caliente el horno a 180 °C. Engrase ligeramente un molde individual.
+  - text: En un tazón mezcle la manzana con el azúcar, las pasas y las pacanas. Déjelo reposar.
+    minutes: 30
+    uses:
+      - manzana
+      - azucar
+      - pasas
+      - pacanas
+  - text: Agregue el aceite, la vainilla y una cucharada del huevo batido.
+    uses:
+      - aceite
+      - vainilla
+      - huevo
+  - text: Mezcle la harina con el bicarbonato y la canela. Agregue la mezcla de manzana poco a poco, revolviendo solo para humedecer la harina.
+    uses:
+      - harina
+      - condimentos
+  - text: Vierta la mezcla en el molde. Hornee hasta que un palillo salga limpio del centro. Sirva la tarta tibia.
+    minutes: 25
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/tarta-de-manzana/
+  retrievedAt: 2026-12-24

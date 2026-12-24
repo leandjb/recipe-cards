@@ -1,0 +1,36 @@
+---
+import Checkbox from '../ui/Checkbox.astro';
+import { copy } from '../../lib/copy/es-co';
+import { formatIngredient } from '../../lib/format/ingredient';
+
+interface Ingredient {
+  readonly id: string;
+  readonly quantity?: number | undefined;
+  readonly unit: 'g' | 'ml' | 'unit' | 'pinch' | 'to-taste';
+  readonly name: string;
+  readonly preparation?: string | undefined;
+  readonly household?: string | undefined;
+}
+
+interface Props {
+  ingredients: readonly Ingredient[];
+  slug?: string;
+}
+
+const { ingredients, slug = '' } = Astro.props;
+---
+
+<section class="ingredient-checklist">
+  <h2>{copy.recipe.ingredientTitle}</h2>
+  <div>
+    {ingredients.map((ingredient) => (
+      <Checkbox
+        name={`ingredient-${slug}-${ingredient.id}`}
+        data-ingredient-id={ingredient.id}
+        value={ingredient.id}
+      >
+        {formatIngredient(ingredient, copy.format)}
+      </Checkbox>
+    ))}
+  </div>
+</section>

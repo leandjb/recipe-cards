@@ -1,0 +1,75 @@
+title: Puré de manzana con arándanos rojos
+summary: Manzana cocida con arándanos rojos y canela, machacada a su gusto.
+photo:
+  file: ./photo.jpg
+  alt: Cuenco de puré de manzana con arándanos rojos, de color rosado claro.
+  source: https://medlineplus.gov/images/recipe_cranberryapplesauce_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - boiled
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - dairy-free
+  - low-fat
+ingredients:
+  - id: manzana
+    quantity: 130
+    unit: g
+    name: manzana pelada, sin corazón y picada
+    household: 1 manzana mediana
+  - id: agua
+    quantity: 20
+    unit: ml
+    name: agua
+    household: 1 cucharada y media
+  - id: arandanos
+    quantity: 19
+    unit: g
+    name: arándanos rojos frescos o congelados
+    household: 2 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: canela y sal
+  - id: azucar
+    quantity: 6
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: limon
+    quantity: 2.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+    preparation: opcional
+steps:
+  - text: En una olla combine todos los ingredientes. Hierva y baje el fuego. Tape y cocine hasta que la manzana esté blanda.
+    minutes: 20
+    uses:
+      - manzana
+      - agua
+      - arandanos
+      - condimentos
+      - azucar
+      - limon
+  - text: Retire del fuego y deje enfriar un poco. Macháquelo con un tenedor hasta la consistencia que prefiera. Sirva caliente o frío.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pure-de-manzana-con-arandanos-rojos/
+  retrievedAt: 2026-12-24

@@ -3,21 +3,19 @@ schema: spec-driven
 # Project context (optional)
 # Add only constraints that should guide OpenSpec artifacts and workflows.
 # Include constraints an agent cannot infer by reading the code.
-# Keep general project documentation and discoverable codebase facts out.
-# Example:
-#   context: |
-#     Designs and tasks must cover Windows, macOS, and Linux
-#     Write all artifacts in Spanish
+context: |
+  Artifacts MUST be written in English and use RFC 2119 keywords (MUST, MUST NOT, SHOULD, SHOULD NOT, MAY).
+  Verification MUST be automated. Tasks MUST NOT contain human-verification steps.
+  Stack: Docker is the only host prerequisite; the application uses Astro, TypeScript and Vitest with pnpm and exact dependency versions.
+  Every project command runs in the container: docker compose run --rm app pnpm <script>.
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
-# Example:
-#   rules:
-#     proposal:
-#       - Keep proposals under 500 words
-#       - Always state what is out of scope
-#     tasks:
-#       - Break tasks into chunks of max 2 hours
+rules:
+  tasks:
+    - "Order tasks test-first: a red task that writes failing tests MUST precede the green task that makes them pass."
+    - "Unit tests MUST use Arrange-Act-Assert markers."
+    - "Tasks MUST NOT contain human-verification steps; each verification MUST be a command with an expected result."
 
 # Per-operation guidance (optional)
 # Add advisory guidance for how apply and archive work should be conducted.

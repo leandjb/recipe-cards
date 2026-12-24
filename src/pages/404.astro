@@ -1,0 +1,22 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import Button from '../components/ui/Button.astro';
+import { copy } from '../lib/copy/es-co';
+import { href } from '../lib/site/paths';
+---
+
+<PageLayout title={copy.notFound.title}>
+  <section class="not-found">
+    <h1>{copy.notFound.title}</h1>
+    <p>{copy.notFound.message}</p>
+    <Button variant="primary" href={href('/')}>
+      {copy.notFound.action}
+    </Button>
+  </section>
+</PageLayout>
+
+<style>
+  .not-found {
+    min-block-size: 50vh;
+  }
+</style>

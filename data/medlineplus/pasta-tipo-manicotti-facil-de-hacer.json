@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 20,
+  "description": "¡Esta receta de pasta estilo manicotti es más facil de lo que crees! Simplemente rellena las almejas de pasta con el relleno de queso antes de hornear. Agrega más relleno o cualquier salsa para pasta.",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_easymanicotti_fb.jpg",
+  "ingredients": [
+    "1 paquete (8 onzas) de pasta tipo manicotti (14 tubos)",
+    "1 huevo",
+    "1 paquete (15 onzas) de queso ricota o queso cottage bajo en grasa",
+    "6 onzas de queso mozzarella rallado (alrededor de 1 1/2 tazas)",
+    "1/2 taza de perejil fresco o 3 cucharadas de perejil seco",
+    "1/4 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1 cucharada de condimento italiano",
+    "1/2 cucharadita de ajo en polvo o 2 dientes de ajo picados",
+    "1 frasco (24 a 26 onzas) de salsa para pasta (3 tazas)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F.",
+    "Cocine la pasta siguiendo las instrucciones del paquete y escurra.",
+    "Mientras la pasta se está cocinando, bata el huevo en un tazón mediano. Agregue el queso ricota o el queso cottage, el queso mozzarella, el perejil, sal, pimienta, condimento italiano y el ajo en polvo. Mezcle bien.",
+    "Ponga un poquito de salsa para pasta en el fondo de un recipiente para hornear rectangular, para prevenir que se pegue la pasta.",
+    "Rellene los tubos con la mezcla de quesos (alrededor de 2 a 3 cucharaditas por tubo). Coloque los tubos en el recipiente para hornear. Vacíe el resto de la salsa encima de los tubos.",
+    "Hornee de 10 a 15 minutos o hasta que esté caliente y haga burbujas.",
+    "Remueva del horno y déjelo descansar durante 10 minutos antes de servir.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "527f9104d5e041f35a2aa9fd51147e4afbd0e8018e7e6aeb3a62d92dbe9c0b6b",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 14,
+  "slug": "pasta-tipo-manicotti-facil-de-hacer",
+  "title": "Pasta tipo Manicotti fácil de hacer",
+  "url": "https://medlineplus.gov/spanish/recetas/pasta-tipo-manicotti-facil-de-hacer/"
+}

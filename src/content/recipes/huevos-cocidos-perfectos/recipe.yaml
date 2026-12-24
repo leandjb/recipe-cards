@@ -1,0 +1,49 @@
+title: Huevos cocidos perfectos
+summary: Huevos duros con la yema justa, sin el anillo verde, con un truco de olla tapada.
+photo:
+  file: ./photo.jpg
+  alt: Huevo duro pelado y partido por la mitad, con la yema amarilla brillante.
+  source: https://medlineplus.gov/images/recipe_perfecthardcookedeggs_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - umami
+  - salty
+times:
+  prepMinutes: 5
+  cookMinutes: 20
+methods:
+  - boiled
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: huevo
+    quantity: 1
+    unit: unit
+    name: huevo grande
+  - id: agua
+    unit: to-taste
+    name: agua fría
+steps:
+  - text: Ponga el huevo en una olla pequeña y cúbralo con agua fría que lo pase dos dedos. Caliente a fuego alto hasta que hierva.
+    uses:
+      - huevo
+      - agua
+  - text: Retire la olla del fuego, tápela y deje el huevo en el agua caliente.
+    minutes: 12
+  - text: Escúrralo de una vez. Sírvalo tibio o enfríelo bajo el chorro de agua fría.
+    uses:
+      - huevo
+notes:
+  - type: grandma-secret
+    text: Un huevo mediano necesita 9 minutos tapado, y uno extra grande, 15.
+  - type: storage
+    text: Guárdelo en la nevera antes de dos horas. Pelado dura 2 días; con cáscara, una semana.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/huevos-cocidos-perfectos/
+  retrievedAt: 2026-12-24

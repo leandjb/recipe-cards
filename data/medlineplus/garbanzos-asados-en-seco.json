@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 25,
+  "cookMinutes": 30,
+  "description": "Estos garbanzos asados tienen una textura crujiente y un sabor picante. ¡Son un refrigerio saludable, hecho en casa que puedes hornear y condimentar al gusto!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_dryroastedgarbanzobeans_fb.jpg",
+  "ingredients": [
+    "2 latas (15 onzas cada una) de garbanzos, escurridos y enjuagados",
+    "1/2 cucharadita de sal",
+    "1/2 cucharadita de pimienta",
+    "1 cucharada de ajo en polvo o 4 dientes de ajo",
+    "1 cucharadita de cebolla en polvo",
+    "1 cucharadita de hojuelas de perejil secas",
+    "2 cucharaditas de eneldo seco",
+    "Aceite para cocinar en aerosol"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 400 °F.",
+    "Seque los garbanzos con toallas de papel para que no 'truenen' en el horno.",
+    "En un tazón pequeño, mezcle la sal, pimienta, ajo y cebolla en polvo, perejil y eneldo.",
+    "Engrase ligeramente una bandeja para hornear con borde. Coloque los garbanzos en la bandeja y espárzalos en una sola capa.",
+    "Rocíe ligeramente aceite en aerosol encima de los garbanzos. Espolvoree la mezcla de condimentos en los garbanzos. Agite la bandeja para que se distribuyan los condimentos y asegúrese de que los garbanzos estén en una sola capa.",
+    "Coloque la bandeja en la rejilla más baja del horno. Cocine hasta que los garbanzos estén crujientes y dorados, cerca de 30 o 40 minutos. Agite ligeramente y rote la bandeja cada 10 a 15 minutos para evitar que se quemen los garbanzos. Deje que se enfríe antes de servir.",
+    "Guarde las sobras en un contenedor hermético por hasta 2 semanas."
+  ],
+  "mealTypes": [
+    "snack"
+  ],
+  "photoSha256": "3f6b6b6fa4749c7cb80b8347ec281775ea6adbef854692a7adc5d83bd9a08bb9",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "garbanzos-asados-en-seco",
+  "title": "Garbanzos asados en seco",
+  "url": "https://medlineplus.gov/spanish/recetas/garbanzos-asados-en-seco/"
+}

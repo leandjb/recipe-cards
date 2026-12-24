@@ -1,0 +1,114 @@
+title: Barras de higo fabulosas
+summary: Una barrita de avena con relleno de higos, nueces y naranja, hecha en un molde pequeño.
+photo:
+  file: ./photo.jpg
+  alt: Barra de avena dorada partida por la mitad, con un relleno oscuro de higos y nueces.
+  source: https://medlineplus.gov/images/recipe_fabulousfigbars_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - sweet
+  - fruity
+  - toasted
+times:
+  prepMinutes: 45
+  cookMinutes: 30
+methods:
+  - oven-baked
+mealTypes:
+  - snack
+  - dessert
+diets:
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: higos
+    quantity: 19
+    unit: g
+    name: higos secos
+    household: 3 higos
+    preparation: picados
+  - id: nueces
+    quantity: 2.5
+    unit: g
+    name: nueces
+    household: 1 cucharadita
+    preparation: picadas
+  - id: azucar
+    quantity: 3
+    unit: g
+    name: azúcar
+    household: 1 cucharadita rasa
+  - id: jugo-naranja
+    quantity: 2.5
+    unit: ml
+    name: jugo de naranja
+    household: media cucharadita
+  - id: agua
+    quantity: 1.5
+    unit: ml
+    name: agua caliente
+    household: unas gotas
+  - id: margarina
+    quantity: 4.5
+    unit: g
+    name: margarina o mantequilla blanda
+    household: 1 cucharadita
+  - id: azucar-morena
+    quantity: 9
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: huevo
+    quantity: 2
+    unit: ml
+    name: huevo batido
+    household: media cucharadita
+  - id: harina
+    quantity: 8
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+  - id: bicarbonato
+    unit: pinch
+    name: bicarbonato de sodio
+  - id: avena
+    quantity: 4.5
+    unit: g
+    name: avena en hojuelas
+    household: 2 cucharaditas
+steps:
+  - text: Precaliente el horno a 180 °C. Unte con unas gotas de aceite un molde pequeño, como el de un ponqué individual.
+  - text: Mezcle los higos, las nueces, el azúcar, el jugo de naranja y el agua caliente. Déjelos a un lado.
+    uses:
+      - higos
+      - nueces
+      - azucar
+      - jugo-naranja
+      - agua
+  - text: Bata la margarina con el azúcar morena hasta que quede cremosa. Agregue el huevo y mezcle hasta que quede suave.
+    uses:
+      - margarina
+      - azucar-morena
+      - huevo
+  - text: Mezcle la harina con el bicarbonato y agréguela. Incorpore la avena hasta formar una masa suave.
+    uses:
+      - harina
+      - bicarbonato
+      - avena
+  - text: Guarde un tercio de la masa. Presione el resto en el fondo del molde con los dedos enharinados.
+  - text: Extienda los higos encima y desmorone la masa guardada por encima, dejando ver el relleno.
+    uses:
+      - higos
+  - text: Hornee hasta que esté dorada. Déjela enfriar en el molde antes de sacarla.
+    minutes: 20
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guárdela en un recipiente bien tapado.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/barras-de-higo-fabulosas/
+  retrievedAt: 2026-12-24

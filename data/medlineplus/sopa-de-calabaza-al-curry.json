@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 15,
+  "cookMinutes": 30,
+  "description": "Esta sopa de calabaza al curry es fácil de preparar y utiliza algunos ingredientes simples que puede tener en su despensa. ¡Puede cambiar la calabaza en caja por la cocida o la calabaza de invierno!",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_curriedpumpkinsoup_fb.jpg",
+  "ingredients": [
+    "1/2 libra de hongos (champiñones) frescos, cortados en tajadas",
+    "1/2 taza de cebolla picada",
+    "2 cucharadas de margarina",
+    "2 cucharadas de harina",
+    "1 cucharadita de curry en polvo",
+    "3 tazas de caldo de vegetales (ver notas)",
+    "1 lata (15 onzas) de calabaza tipo 'pumpkin' sólida empacada",
+    "1 lata (12 onzas) de leche evaporada",
+    "1 cucharada de miel",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1/4 cucharadita de nuez moscada",
+    "Cebollines (chives) frescas o deshidratadas (opcionales)"
+  ],
+  "instructions": [
+    "En una sartén de 4 cuartos o más, sofría los hongos y la cebolla en margarina hasta que estén blandos. Revuélvalos con la harina y el curry hasta que estén bien mezclados. Añada gradualmente el caldo.",
+    "Ponga a hervir; cocine y mezcle por 2 minutos o hasta que espese.",
+    "Añada la calabaza tipo 'pumpkin', la leche, la miel, la sal, la pimienta y la nuez moscada. Caliente todo bien.",
+    "Adorne con cebollines, si lo desea.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "soup"
+  ],
+  "photoSha256": "e2b9d990810fce730e79ff28a72696745532c645b4fb4a7402ca263282029e7f",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "sopa-de-calabaza-al-curry",
+  "title": "Sopa de calabaza al curry",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-de-calabaza-al-curry/"
+}

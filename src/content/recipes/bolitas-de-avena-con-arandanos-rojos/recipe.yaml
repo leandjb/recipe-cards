@@ -1,0 +1,72 @@
+title: Bolitas de avena con arándanos rojos
+summary: Bolitas sin horno de avena, mantequilla de maní, almendras y arándanos rojos.
+photo:
+  file: ./photo.jpg
+  alt: Tres bolitas de avena con trocitos de almendra y arándanos rojos sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_cranberryoatmealballs_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - toasted
+  - fruity
+times:
+  prepMinutes: 45
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - dessert
+diets:
+  - dairy-free
+ingredients:
+  - id: avena
+    quantity: 15
+    unit: g
+    name: avena instantánea
+    household: 2 cucharadas y media
+  - id: almendras
+    quantity: 8
+    unit: g
+    name: almendras
+    household: 1 cucharada
+    preparation: picadas
+  - id: mantequilla-mani
+    quantity: 14
+    unit: g
+    name: mantequilla de maní baja en grasa
+    household: 1 cucharada
+  - id: miel
+    quantity: 10
+    unit: ml
+    name: miel de abejas
+    household: 2 cucharaditas
+  - id: arandanos
+    quantity: 7
+    unit: g
+    name: arándanos rojos secos
+    household: 1 cucharada
+steps:
+  - text: Mezcle bien todos los ingredientes en un tazón.
+    uses:
+      - avena
+      - almendras
+      - mantequilla-mani
+      - miel
+      - arandanos
+  - text: Forme tres bolitas del tamaño de una nuez y póngalas en un plato.
+  - text: Déjelas en la nevera para que se pongan firmes.
+    minutes: 30
+notes:
+  - type: grandma-secret
+    text: Con las manos un poquito húmedas, las bolitas salen redondas y no se pegan.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guárdelas en un recipiente tapado en la nevera.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/bolitas-de-avena-con-arandanos-rojos/
+  retrievedAt: 2026-12-24

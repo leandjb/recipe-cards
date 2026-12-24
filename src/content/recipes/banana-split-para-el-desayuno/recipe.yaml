@@ -1,0 +1,73 @@
+title: Banana split para el desayuno
+summary: Un banana split de desayuno con yogur, granola y piña, sin helado.
+photo:
+  file: ./photo.jpg
+  alt: Banano partido a lo largo en un tazón, cubierto con yogur, granola y trocitos de piña.
+  source: https://medlineplus.gov/images/recipe_breakfastbananasplit_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+diets:
+  - low-fat
+ingredients:
+  - id: banano
+    quantity: 0.5
+    unit: unit
+    name: banano pequeño
+    preparation: partido a lo largo
+  - id: granola
+    quantity: 30
+    unit: g
+    name: granola o cereal de avena
+    household: un cuarto de taza
+  - id: yogur
+    quantity: 61
+    unit: g
+    name: yogur de vainilla o fresa bajo en grasa
+    household: un cuarto de taza
+  - id: miel
+    quantity: 1
+    unit: ml
+    name: miel
+    household: un chorrito
+  - id: pina
+    quantity: 41
+    unit: g
+    name: piña
+    household: un cuarto de taza
+    preparation: en trocitos
+steps:
+  - text: Pele el banano, pártalo a lo largo y ponga la mitad en un tazón.
+    uses:
+      - banano
+  - text: Espolvoree casi toda la granola sobre el banano y guarde un poquito para decorar.
+    uses:
+      - granola
+  - text: Ponga el yogur encima y rocíe la miel.
+    uses:
+      - yogur
+      - miel
+  - text: Decore con el resto de la granola y la piña. Sírvalo de una vez.
+    uses:
+      - granola
+      - pina
+notes:
+  - type: important
+    text: No les dé miel a los niños menores de un año.
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/banana-split-para-el-desayuno/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,38 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": null,
+  "cookMinutes": 50,
+  "description": "Un postre de fruta ácida que es perfecto en una noche fría de invierno.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_wintercrisp_fb.jpg",
+  "ingredients": [
+    "1/2 taza de azúcar",
+    "3 cucharadas de harina para todo uso",
+    "1 cucharadita de cáscara de limón rallada",
+    "3/4 cucharadita de jugo de limón",
+    "5 tazas de manzanas sin pelar cortadas en rodajas",
+    "1 taza de arándanos",
+    "2/3 taza de avena en hojuelas",
+    "1/3 taza de azúcar morena presionada",
+    "1/4 taza de harina de trigo integral",
+    "2 cucharaditas de canela molida",
+    "1 cucharada de margarina suave derretida"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 375 °F.",
+    "Para el relleno: En un tazón mediano, combine la harina, azúcar y la cáscara de limón. Mezcle bien. Agregue el jugo de limón, las manzanas y los arándanos. Revuelva y vierta la mezcla en un molde para hornear de 6 tazas.",
+    "Para la cobertura: En un tazón pequeño, mezcle la avena, azúcar morena, harina de trigo integral y la canela. Añada la margarina derretida y revuelva.",
+    "Espolvoree la cobertura sobre el relleno. Hornee entre 40 y 50 minutos, o hasta que el relleno esté burbujeante y la parte superior esté dorada. Sirva caliente o a temperatura ambiente"
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "90775e5ae113782079d12f632925b3ad5ee98a1ec9c4a6ad3dbcf78fa295a92a",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "postre-crujiente-de-invierno",
+  "title": "Postre crujiente de invierno",
+  "url": "https://medlineplus.gov/spanish/recetas/postre-crujiente-de-invierno/"
+}

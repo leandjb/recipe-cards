@@ -1,0 +1,93 @@
+title: Crema espesa de fríjoles negros
+summary: Una crema para untar de fríjoles negros con pimentón, tomate y comino.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de crema espesa de fríjoles negros con trocitos de tomate y pimentón.
+  source: https://medlineplus.gov/images/recipe_quickblackbeandip_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - sour
+  - umami
+  - spiced
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: frijoles
+    quantity: 11
+    unit: g
+    name: fríjoles negros de lata
+    household: 1 cucharada
+    preparation: enjuagados y escurridos
+  - id: cebolla
+    quantity: 3.5
+    unit: g
+    name: cebolla
+    household: 1 cucharadita
+    preparation: picada
+  - id: pimenton
+    quantity: 4
+    unit: g
+    name: pimentón
+    household: 1 cucharadita
+    preparation: picado
+  - id: tomate
+    quantity: 5
+    unit: g
+    name: tomate
+    household: 1 cucharadita
+    preparation: picado
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: comino
+    unit: pinch
+    name: comino
+  - id: chile
+    unit: pinch
+    name: ají en polvo
+  - id: vinagre
+    quantity: 0.5
+    unit: ml
+    name: vinagre de manzana
+    household: unas gotas
+  - id: condimentos
+    unit: to-taste
+    name: sal
+    preparation: y pimienta
+steps:
+  - text: Aplaste bien los fríjoles con un tenedor, o use la licuadora para que quede suave.
+    uses:
+      - frijoles
+  - text: Agregue los demás ingredientes y revuelva. Si queda muy espesa, agregue unas gotas de agua.
+    uses:
+      - cebolla
+      - pimenton
+      - tomate
+      - ajo
+      - comino
+      - chile
+      - vinagre
+  - text: Sazone con sal y pimienta al gusto.
+    uses:
+      - condimentos
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/crema-espesa-de-frijoles-negros/
+  retrievedAt: 2026-12-24

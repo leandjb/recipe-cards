@@ -1,0 +1,79 @@
+title: Pasta caprese
+summary: Espagueti integral con tomate, albahaca, mozzarella y aceitunas negras.
+photo:
+  file: ./photo.jpg
+  alt: Espagueti integral mezclado con cubos de tomate, mozzarella, hojas de albahaca y aceitunas.
+  source: https://medlineplus.gov/images/recipe_pastacaprese_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 6
+methods:
+  - boiled
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+ingredients:
+  - id: espagueti
+    quantity: 57
+    unit: g
+    name: espagueti fino de trigo integral
+    household: un puñado grande
+  - id: aceite
+    quantity: 3.5
+    unit: ml
+    name: aceite de oliva
+    household: media cucharadita
+  - id: agua-pasta
+    quantity: 60
+    unit: ml
+    name: agua de cocción de la pasta
+    household: un cuarto de taza
+  - id: tomate
+    quantity: 1
+    unit: unit
+    name: tomate grande sin el centro y en cubos
+  - id: albahaca
+    quantity: 2.5
+    unit: g
+    name: albahaca fresca picada
+    household: 1 cucharada
+  - id: mozzarella
+    quantity: 21
+    unit: g
+    name: queso mozzarella semidescremado en cubos
+    household: 4 cubitos
+  - id: aceitunas
+    quantity: 2
+    unit: unit
+    name: aceitunas negras sin semilla en tiras
+steps:
+  - text: Hierva agua en una olla y cocine el espagueti el tiempo más corto que indique el paquete. La pasta integral se deshace si se pasa de cocción.
+    minutes: 6
+    uses:
+      - espagueti
+  - text: Guarde un cuarto de taza del agua de cocción y escurra el espagueti.
+    uses:
+      - agua-pasta
+  - text: Vuelva el espagueti a la olla. Mézclelo con el aceite de oliva y el agua guardada.
+    uses:
+      - aceite
+  - text: Agregue el tomate, la albahaca, la mozzarella y las aceitunas. Revuelva con suavidad y sirva enseguida.
+    uses:
+      - tomate
+      - albahaca
+      - mozzarella
+      - aceitunas
+notes: []
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/pasta-caprese/
+  retrievedAt: 2026-12-24

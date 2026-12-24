@@ -1,0 +1,104 @@
+title: Ensalada de repollo con fruta y nueces
+summary: Repollo en tiras finas con manzana, fruta seca y nueces tostadas, en vinagreta dulce.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de repollo morado y verde con manzana picada, uvas pasas y nueces.
+  source: https://medlineplus.gov/images/recipe_fruitandnutslaw_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - toasted
+times:
+  prepMinutes: 20
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - snack
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: repollo
+    quantity: 85
+    unit: g
+    name: repollo morado y verde
+    household: dos tercios de taza
+    preparation: en tiras finas
+  - id: fruta-seca
+    quantity: 9
+    unit: g
+    name: uvas pasas o arándanos secos
+    household: 1 cucharada
+  - id: zanahoria
+    quantity: 7.5
+    unit: g
+    name: zanahoria
+    household: 1 cucharada
+    preparation: rallada
+  - id: vinagre
+    quantity: 10
+    unit: ml
+    name: vinagre
+    household: 2 cucharaditas
+  - id: azucar
+    quantity: 3
+    unit: g
+    name: azúcar
+    household: 1 cucharadita rasa
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: manzana
+    quantity: 35
+    unit: g
+    name: manzana
+    household: un cuarto de taza
+    preparation: picada fina
+  - id: nueces
+    quantity: 4
+    unit: g
+    name: nueces tostadas
+    household: 1 cucharadita y media
+    preparation: picadas
+steps:
+  - text: En un tazón, mezcle el repollo, la fruta seca y la zanahoria.
+    uses:
+      - repollo
+      - fruta-seca
+      - zanahoria
+  - text: En una taza, mezcle el vinagre, el azúcar, el aceite, la sal y la pimienta. Viértalo sobre el repollo.
+    uses:
+      - vinagre
+      - azucar
+      - aceite
+      - sal
+      - pimienta
+  - text: Justo antes de servir, agregue la manzana y las nueces, y mezcle bien.
+    uses:
+      - manzana
+      - nueces
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-repollo-con-frutas-y-nueces/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 24,
+  "cookMinutes": 10,
+  "description": "Esta receta de tostadas francesas con puré de manzana es una versión saludable del clásico del desayuno. El puré de manzana sin azúcar le da una textura húmeda y masticable que encantará a los niños. ¡Delicioso!",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_applesaucefrenchtoast_fb.jpg",
+  "ingredients": [
+    "2 huevos",
+    "1/2 taza de leche 1% o descremada",
+    "1 cucharadita de canela en polvo",
+    "2 cucharaditas de azúcar",
+    "1/2 cucharadita de vainilla",
+    "1/4 taza de puré de manzana sin azúcar",
+    "6 rebanadas de pan integral"
+  ],
+  "instructions": [
+    "En un tazón grande, mezcle los huevos, la leche, la canela, el azúcar, la vainilla y el puré de manzana. Revuelva bien.",
+    "Remoje el pan, una rebanada a la vez, hasta que esté ligeramente saturado.",
+    "Unte la sartén o parrilla ligeramente con aceite líquido o en espray. Cocine a fuego medio hasta que se dore por ambos lados.",
+    "Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "0a738e2c91386184ced7d78b767fa8ec0067cbe406665a94a7f6400e6cbdd26f",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "tostada-francesa-con-pure-de-manzana",
+  "title": "Tostadas a la francesa con puré de manzana",
+  "url": "https://medlineplus.gov/spanish/recetas/tostada-francesa-con-pure-de-manzana/"
+}

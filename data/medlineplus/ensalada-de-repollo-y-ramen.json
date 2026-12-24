@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 14,
+  "cookMinutes": 0,
+  "description": "Esta receta de ensalada de repollo y ramen combina la frescura crujiente de las verduras con pasta y un aderezo delicioso y picante. Agregue la proteína que quiera y ¡disfrute!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_ramencabbagesalad_fb.jpg",
+  "ingredients": [
+    "5 tazas de repollo rallado",
+    "2 tazas de brócoli picado (o flores de brócoli)",
+    "1 taza de zanahoria rallada",
+    "1/2 taza de cebolla verde picada",
+    "1 paquete de fideos ramen sabor pollo, aplastados o quebrados. Utilice el paquete de sazonador como aderezo",
+    "1 paquete de sazonador ramen",
+    "3 cucharadas de vinagre (cualquier tipo)",
+    "1 cucharada de azúcar",
+    "2 cucharadas de aceite vegetal"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un tazón grande, combine el repollo, brócoli, cebolla verde y los fideos de ramen crudos.",
+    "En un tazón pequeño o frasco con tapa, mezcle o agite los ingredientes del aderezo.",
+    "Vierta el aderezo en la ensalada y revuelva para mezclar. Refrigere hasta que sirva.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "3ebd7530844af7097aae198d544bb5c63a41dd60704ece15cffa8e7b5c8b19a5",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "ensalada-de-repollo-y-ramen",
+  "title": "Ensalada de repollo y ramen",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-repollo-y-ramen/"
+}

@@ -1,0 +1,97 @@
+title: Tilapia al horno con tomates
+summary: Filete de tilapia horneado bajo una mezcla de tomate, aceitunas y tomillo.
+photo:
+  file: ./photo.jpg
+  alt: Filete de tilapia cubierto con tomate picado, aceitunas negras y perejil en un molde.
+  source: https://medlineplus.gov/images/recipe_bakedtilapiawithtomatoes_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - herbal
+  - citrusy
+times:
+  prepMinutes: 10
+  cookMinutes: 25
+methods:
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: aceite
+    unit: to-taste
+    name: aceite vegetal en aerosol
+  - id: tilapia
+    quantity: 110
+    unit: g
+    name: filete de tilapia
+    household: 1 filete
+  - id: tomate
+    quantity: 1
+    unit: unit
+    name: tomate mediano pelado y picado
+  - id: oliva
+    quantity: 7.5
+    unit: ml
+    name: aceite de oliva
+    household: 1 cucharadita y media
+  - id: condimentos
+    unit: pinch
+    name: tomillo y ají en hojuelas
+  - id: aceitunas
+    quantity: 10
+    unit: g
+    name: aceitunas negras sin semilla en pedacitos
+    household: 3 aceitunas
+  - id: ajo
+    quantity: 0.5
+    unit: unit
+    name: diente de ajo picado finamente
+  - id: cebolla
+    quantity: 20
+    unit: g
+    name: cebolla roja en cuadritos
+    household: 2 cucharadas
+  - id: limon
+    quantity: 3.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: adorno
+    unit: to-taste
+    name: perejil y rodajas de limón
+    preparation: para adornar
+steps:
+  - text: Caliente el horno a 200 °C. Engrase un molde con aceite en aerosol y ponga el filete.
+    uses:
+      - aceite
+      - tilapia
+  - text: Mezcle en un tazón el tomate, el aceite de oliva, los condimentos, las aceitunas, el ajo, la cebolla y el jugo de limón.
+    uses:
+      - tomate
+      - oliva
+      - condimentos
+      - aceitunas
+      - ajo
+      - cebolla
+      - limon
+  - text: Reparta la mezcla de tomate sobre el filete.
+  - text: Hornee sin tapar hasta que el pescado se corte fácilmente con un tenedor.
+    minutes: 18
+    note:
+      type: food-safety
+      text: El pescado está listo cuando por dentro llega a 63 °C.
+  - text: Adorne con hojas de perejil y rodajas de limón.
+    uses:
+      - adorno
+notes: []
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/tilapia-al-horno-con-tomates/
+  retrievedAt: 2026-12-24

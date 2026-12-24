@@ -1,0 +1,31 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 27,
+  "cookMinutes": 15,
+  "description": "Esta receta de trigo bulgur es genial como acompañamiento, pero también puede agregarse a ensaladas, tazones de granos o platillos horneados.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_stovetopbulgur_fb.jpg",
+  "ingredients": [
+    "1 taza de trigo bulgur",
+    "2 tazas de agua"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén, combine el trigo bulgur y el agua. Haga que hierva. Tape el sartén, reduzca la temperatura y deje que se cocine a fuego lento hasta que esté tierno, alrededor de 12 minutos.",
+    "Escurra el exceso de líquido, esponje con un tenedor y sirva como lo desee.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "8e37486e0cb91e7e1edc4037cf08a060be60e97e51610ccdffe70346d2198f9f",
+  "prepMinutes": 0,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "trigo-bulgur-en-la-estufa",
+  "title": "Trigo bulgur en la estufa",
+  "url": "https://medlineplus.gov/spanish/recetas/trigo-bulgur-en-la-estufa/"
+}

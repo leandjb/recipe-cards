@@ -1,0 +1,53 @@
+title: Agua de sandía
+summary: Un refresco de sandía y naranja, sin azúcar añadida, listo en cinco minutos.
+photo:
+  file: ./photo.jpg
+  alt: Vaso alto con agua de sandía de color rosado intenso y un poco de espuma arriba.
+  source: https://medlineplus.gov/images/recipe_watermeloncooler_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - citrusy
+  - cooling
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+  - dairy-free
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: sandia
+    quantity: 150
+    unit: g
+    name: sandía sin semillas
+    household: 1 taza
+    preparation: en cubos
+  - id: jugo-naranja
+    quantity: 40
+    unit: ml
+    name: jugo de naranja
+    household: 2 cucharadas y media
+steps:
+  - text: Ponga la sandía y el jugo de naranja en la licuadora y tápela bien.
+    uses:
+      - sandia
+      - jugo-naranja
+  - text: Licúe hasta que no queden trozos. Sírvala de una vez.
+notes:
+  - type: grandma-secret
+    text: Si la sandía está bien fría, no necesita hielo y el sabor no se agua.
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/agua-de-sandia/
+  retrievedAt: 2026-12-24

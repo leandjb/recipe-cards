@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 24,
+  "cookMinutes": 30,
+  "description": "El jugo de limón fresco y el cebollín brinda un rico sabor a estos burritos de pollo y salsa de frijoles negros. ¡El queso Pepper Jack le da algo de picor!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_chickenandblackbeansalsaburritos_fb.jpg",
+  "ingredients": [
+    "1 lata (15 onzas) de frijoles negros, escurridos y enjuagados",
+    "2 cebollines picados",
+    "1 cucharada de jugo de limón",
+    "1/4 cucharadita de comino molido",
+    "1/2 cucharadita de sal",
+    "4 pechugas de pollo, sin hueso y sin piel",
+    "1/4 cucharadita de ají en polvo",
+    "1/4 cucharadita de pimienta negra molida",
+    "1 taza de queso rallado (pruebe cheddar, Pepper Jack o mezcla de quesos mexicanos)",
+    "4 tortillas de harina de 9 pulgadas"
+  ],
+  "instructions": [
+    "Caliente el horno a 350 °F.",
+    "Mezcle los frijoles, los cebollines, el jugo de limón, el comino, y 1/4 de cucharadita de sal en un recipiente pequeño y hondo.",
+    "Frote las pechugas de pollo con el chile en polvo, la pimienta y el resto del 1/4 cucharadita de sal.",
+    "Cocine el pollo en una sartén a fuego medio alto (350 °F en una sartén eléctrica) por 5 minutos. Dele vuelta y cocine hasta que esté listo, entre 4 y 5 minutos más.",
+    "Deje que el pollo se enfríe. Corte en tiras o trozos.",
+    "Divida el queso en partes iguales entre las tortillas. Encima del queso ponga cantidades iguales de pollo y de la mezcla de salsa de frijoles negros.",
+    "Enrolle los burritos y envuelva cada uno en papel de aluminio.",
+    "Hornee los burritos hasta que el queso se derrita, cerca de 15 minutos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "efc63262ef4f849796fa4fbe77c0813098080e8c5046a2d09b071c1e28cd8f01",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "burritos-de-pollo-y-salsa-de-frijoles-negros",
+  "title": "Burritos de pollo y salsa de frijoles negros",
+  "url": "https://medlineplus.gov/spanish/recetas/burritos-de-pollo-y-salsa-de-frijoles-negros/"
+}

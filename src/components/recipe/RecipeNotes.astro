@@ -1,0 +1,31 @@
+---
+import Note from '../ui/Note.astro';
+
+interface RecipeNote {
+  readonly type: string;
+  readonly text: string;
+}
+
+interface Props {
+  notes?: readonly RecipeNote[] | undefined;
+}
+
+const { notes = [] } = Astro.props;
+---
+
+{notes.length > 0 && (
+  <section class="recipe-notes">
+    {notes.map((note) => (
+      <Note type={note.type}>
+        <p>{note.text}</p>
+      </Note>
+    ))}
+  </section>
+)}
+
+<style>
+  .recipe-notes {
+    display: grid;
+    gap: var(--space-m);
+  }
+</style>

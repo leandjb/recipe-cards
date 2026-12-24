@@ -1,0 +1,41 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 31,
+  "cookMinutes": 45,
+  "description": "Carne magra (sin grasa), vegetales y arroz se mezclan en esta cazuela rápida y fácil.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_quickbeefcasserole_fb.jpg",
+  "ingredients": [
+    "1/2 libra de carne molida de res, baja en grasa",
+    "1 taza de cebolla, picada",
+    "1 taza de apio, picado",
+    "1 taza de pimiento verde, sin semillas y cortado en cuadraditos",
+    "3 1/2 tazas de tomates, cortados en cubitos",
+    "1/4 cucharadita de sal",
+    "1/2 cucharadita de pimienta negra",
+    "1/4 cucharadita de pimentón (páprika)",
+    "1 taza de arvejas (chicharos) congelados",
+    "2 zanahorias pequeñas, cortadas en cubitos",
+    "1 taza de arroz crudo",
+    "1 1/2 tazas de agua"
+  ],
+  "instructions": [
+    "Ponga la carne molida a dorar en un sartén. Cuando esté lista, escurra la grasa.",
+    "Drene la grasa extra inclinando la sartén sobre una taza descartable ubicada en el fregadero. Use la tapa de la sartén para evitar que la carne se caiga. Luego de que la grasa se haya hecho sólida, deseche la taza a la basura.",
+    "Agregue el resto de los ingredientes y mezcle bien.",
+    "Cubra el sartén y cocine a fuego mediano hasta que hierva.",
+    "Reduzca el fuego al mínimo y deje cocinar 35 minutos más. Sirva caliente."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "93c4f0b9e4e783e5be439295a366bb2809983f96725499c785c086994ecf14ab",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "cazuela-de-carne-en-un-dos-por-tres",
+  "title": "Cazuela de carne en un dos por tres",
+  "url": "https://medlineplus.gov/spanish/recetas/cazuela-de-carne-en-un-dos-por-tres/"
+}

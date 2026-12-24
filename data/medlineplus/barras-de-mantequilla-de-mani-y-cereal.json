@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 30,
+  "cookMinutes": 5,
+  "description": "Con solo cinco ingredientes, estas barras de mantequilla de maní y cereal son fáciles de preparar y perfectas para loncheras, bocadillos para llevar o como parte de un desayuno bien balanceado.",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_peanutbuttercerealbars_fb.jpg",
+  "ingredients": [
+    "1/2 taza de miel",
+    "1 taza de mantequilla de maní (crema de cacahuate)",
+    "2 tazas de cereal de arroz tostado",
+    "2 tazas de avena instantánea sin cocinar",
+    "1 taza de pasas u otra fruta seca"
+  ],
+  "instructions": [
+    "En una cacerola caliente la miel hasta que hierva.",
+    "Reduzca el fuego y cocine a fuego lento. Revuelva añadiendo la mantequilla de maní.",
+    "Añada el cereal seco, la avena y las pasas. Mezcle bien. Retire de la estufa.",
+    "Unte ligeramente un molde para hornear de 8 pulgadas con aceite líquido o en spray. Presione la mezcla dentro de un molde para hornear de 8 x 8 pulgadas. Cuando se enfríe, corte para que resulte en unas 16 barras.",
+    "Guarde en un recipiente sellado hasta por una semana."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "snack"
+  ],
+  "photoSha256": "3686dad671e6e341725ca59d9e69fe6c549c12d577d4d6a3f0a3a0e71afefb93",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "barras-de-mantequilla-de-mani-y-cereal",
+  "title": "Barras de mantequilla de maní y cereal",
+  "url": "https://medlineplus.gov/spanish/recetas/barras-de-mantequilla-de-mani-y-cereal/"
+}

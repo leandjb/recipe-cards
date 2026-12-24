@@ -1,0 +1,46 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 29,
+  "cookMinutes": 45,
+  "description": "Esta receta de pan de plátano y avena es una versión sabrosa de un favorito para el desayuno con avena y harina integral para obtener fibra y proteínas.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bananaoatmealbread_fb.jpg",
+  "ingredients": [
+    "1 taza de avena (rápida o tradicional enrolada)",
+    "1/4 taza de yogurt sin grasa o bajo en grasa",
+    "2 huevos",
+    "1/3 taza de aceite vegetal",
+    "1/2 taza de azúcar",
+    "1 taza de plátano maduro machacado",
+    "1 1/2 taza de harina integral",
+    "2 cucharaditas de polvo para hornear",
+    "1 cucharadita de bicarbonato de sodio",
+    "1/4 cucharadita de sal"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F. Engrase ligeramente los lados y el fondo de un molde para hornear pan de 8 a 9 pulgadas.",
+    "En un tazón mediano, mezcle la avena, leche, huevos, aceite, azúcar y el plátano machacado. Deje reposar la mezcla por lo menos 10 minutos.",
+    "En un tazón grande, revuelva la harina, el polvo para hornear, el bicarbonato de sodio y la sal.",
+    "Agregue la mezcla de avena a la mezcla de harina y revuelva con cuidado para combinarlas. Tenga cuidado de no mezclar demasiado.",
+    "Vierta la mezcla en el molde para hornear pan y distribuya uniformemente.",
+    "Hornee un pan de 9 pulgadas por 45 minutos o un pan de 8 pulgadas por 50 minutos o hasta que inserte un palillo de madera en el centro del pan y éste salga limpio. Si tiene termómetro para alimentos, el centro del pan debe estar a 190 °F.",
+    "Remueva del horno y deje que se enfríe en el molde por 10 minutos.",
+    "Remueva el pan del molde y deje que se enfríe completamente en una rejilla. Corte en rebanadas para servir.",
+    "Envuelva para guardar por varios días o congele para guardar hasta un mes."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "bread"
+  ],
+  "photoSha256": "519fdb5989e3f95264775077d9e61274b8d275cbf7a0195409b6fedfde834873",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "pan-de-platano-y-avena",
+  "title": "Pan de plátano y avena",
+  "url": "https://medlineplus.gov/spanish/recetas/pan-de-platano-y-avena/"
+}

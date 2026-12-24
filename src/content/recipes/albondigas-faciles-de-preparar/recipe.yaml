@@ -1,0 +1,108 @@
+title: Albóndigas fáciles de preparar
+summary: Albóndigas de carne con arroz, horneadas en una salsa cremosa de tomate.
+photo:
+  file: ./photo.jpg
+  alt: Tres albóndigas horneadas cubiertas con salsa de tomate en un recipiente pequeño.
+  source: https://medlineplus.gov/images/recipe_easymeatballs_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+times:
+  prepMinutes: 10
+  cookMinutes: 60
+methods:
+  - oven-baked
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: carne
+    quantity: 57
+    unit: g
+    name: carne molida magra
+    household: 3 albóndigas medianas
+  - id: arroz
+    quantity: 12
+    unit: g
+    name: arroz blanco o integral sin cocinar
+    household: 1 cucharada
+  - id: leche-mezcla
+    quantity: 20
+    unit: ml
+    name: leche descremada
+    household: 1 cucharada y media
+  - id: huevo
+    quantity: 10
+    unit: ml
+    name: huevo batido
+    household: 2 cucharaditas
+  - id: cebolla
+    quantity: 10
+    unit: g
+    name: cebolla
+    household: 1 cucharada
+    preparation: picada
+  - id: zanahoria
+    quantity: 7
+    unit: g
+    name: zanahoria
+    household: 1 cucharada
+    preparation: rallada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: sopa
+    quantity: 37
+    unit: g
+    name: sopa condensada de tomate sin gluten
+    household: 2 cucharadas y media
+  - id: leche-salsa
+    quantity: 22
+    unit: ml
+    name: leche descremada
+    household: 1 cucharada y media
+steps:
+  - text: Precaliente el horno a 180 °C. Unte un recipiente pequeño para hornear con unas gotas de aceite.
+  - text: Mezcle la carne, el arroz, la leche, el huevo, la cebolla, la zanahoria, la sal y la pimienta.
+    uses:
+      - carne
+      - arroz
+      - leche-mezcla
+      - huevo
+      - cebolla
+      - zanahoria
+      - sal
+      - pimienta
+  - text: Forme tres albóndigas con una cuchara y póngalas en el recipiente.
+    uses:
+      - carne
+  - text: Mezcle la sopa con la leche para hacer la salsa y viértala sobre las albóndigas.
+    uses:
+      - sopa
+      - leche-salsa
+  - text: Tape bien el recipiente con papel aluminio y hornee hasta que el arroz esté blando.
+    minutes: 45
+    note:
+      type: food-safety
+      text: La carne molida está lista cuando por dentro llega a 71 °C.
+notes:
+  - type: important
+    text: Las sopas condensadas suelen tener harina de trigo. Revise que la etiqueta diga sin gluten.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes y después de tocar carne cruda y huevo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/albondigas-faciles-de-preparar/
+  retrievedAt: 2026-12-24

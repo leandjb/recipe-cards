@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 15,
+  "cookMinutes": 0,
+  "description": "La ensalada de brócoli y mucho más es una mezcla cremosa y crujiente de sabores salados y dulces. Es una excelente manera de utilizar sobras de pavo y otras proteínas.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_broccoliandeverythingsalad_fb.jpg",
+  "ingredients": [
+    "3 tazas de brócoli crudo, picado",
+    "1 zanahoria mediana en rodajas",
+    "2 tallos de apio en rebanadas delgadas",
+    "1/2 taza de pasas",
+    "1/4 taza de cebolla picada",
+    "1 taza de jamón, pollo o pavo cocido",
+    "1/4 taza de mayonesa baja en grasa",
+    "1/2 taza de yogurt natural bajo en grasa",
+    "1 cucharada de azúcar",
+    "1 cucharadita de vinagre"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En un tazón grande mezcle el brócoli, la zanahoria, el apio, las pasas, las cebollas y la carne.",
+    "En otro tazón mezcle la mayonesa, el yogurt, el azúcar y el vinagre.",
+    "Agregue mezcla de la mayonesa a la ensalada y mezcle bien.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "b55316c49d40938290f947ba6b807e9977bc64cd45cba6b3d418691c6190ccf6",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "ensalada-de-brocoli-y-mucho-mas",
+  "title": "Ensalada de brócoli y mucho más",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-brocoli-y-mucho-mas/"
+}

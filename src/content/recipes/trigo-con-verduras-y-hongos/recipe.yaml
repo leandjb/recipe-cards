@@ -1,0 +1,86 @@
+title: Trigo con verduras y hongos
+summary: Bulgur cocido en caldo con champiñones, cebolla y espinaca.
+photo:
+  file: ./photo.jpg
+  alt: Plato de bulgur con champiñones dorados, cebolla y hojas de espinaca.
+  source: https://medlineplus.gov/images/recipe_mushroombulgurpilaf_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+  - low-carb
+ingredients:
+  - id: cebolla
+    quantity: 27
+    unit: g
+    name: cebolla picada
+    household: 3 cucharadas
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: champinones
+    quantity: 35
+    unit: g
+    name: champiñones en rodajas
+    household: media taza
+  - id: bulgur
+    quantity: 18
+    unit: g
+    name: trigo bulgur
+    household: 2 cucharadas
+  - id: caldo
+    quantity: 60
+    unit: ml
+    name: caldo de verduras bajo en sodio
+    household: un cuarto de taza
+  - id: condimentos
+    unit: pinch
+    name: ajo en polvo y pimienta
+  - id: espinaca
+    quantity: 10
+    unit: g
+    name: espinaca fresca picada
+    household: un puñado
+steps:
+  - text: En una sartén a fuego medio sofría la cebolla en el aceite hasta que ablande.
+    minutes: 4
+    uses:
+      - cebolla
+      - aceite
+  - text: Agregue los champiñones y sofría hasta que empiecen a dorarse. Añada el bulgur y revuelva hasta que se dore.
+    minutes: 5
+    uses:
+      - champinones
+      - bulgur
+  - text: Agregue el caldo, el ajo en polvo y la pimienta. Tape y baje el fuego. Cocine hasta que el bulgur esté suave y se absorba el líquido.
+    minutes: 18
+    uses:
+      - caldo
+      - condimentos
+  - text: Quite del fuego. Mezcle con la espinaca y sirva.
+    uses:
+      - espinaca
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/trigo-con-verduras-y-hongos/
+  retrievedAt: 2026-12-24

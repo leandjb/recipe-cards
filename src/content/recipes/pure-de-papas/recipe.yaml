@@ -1,0 +1,71 @@
+title: Puré de papas
+summary: Puré de papa suave con ajo, caldo y un poco de yogur.
+photo:
+  file: ./photo.jpg
+  alt: Plato de puré de papa blanco y cremoso, con un toque de pimienta.
+  source: https://medlineplus.gov/images/recipe_mashedpotatoes_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - earthy
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 20
+methods:
+  - boiled
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: papas
+    quantity: 97
+    unit: g
+    name: papa pelada
+    household: 1 papa pequeña
+  - id: caldo
+    quantity: 17
+    unit: ml
+    name: caldo bajo en sodio
+    household: 1 cucharada
+  - id: yogur
+    quantity: 4
+    unit: g
+    name: yogur natural
+    household: 1 cucharadita
+  - id: condimentos
+    unit: pinch
+    name: ajo en polvo, sal y pimienta
+  - id: margarina
+    quantity: 2
+    unit: g
+    name: margarina o mantequilla
+    household: media cucharadita
+    preparation: opcional
+steps:
+  - text: Cubra la papa con agua fría en una olla.
+    uses:
+      - papas
+  - text: Hierva y cocine a fuego lento hasta que la papa esté tierna.
+    minutes: 15
+  - text: Escúrrala y tritúrela. Agregue el caldo, el yogur, los condimentos y la margarina.
+    uses:
+      - caldo
+      - yogur
+      - condimentos
+      - margarina
+  - text: Sirva caliente.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pure-de-papas/
+  retrievedAt: 2026-12-24

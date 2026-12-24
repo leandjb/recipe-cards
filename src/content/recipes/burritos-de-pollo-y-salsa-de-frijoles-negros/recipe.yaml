@@ -1,0 +1,111 @@
+title: Burritos de pollo y salsa de fríjoles negros
+summary: Un burrito horneado de pollo sazonado, queso derretido y fríjoles con limón.
+photo:
+  file: ./photo.jpg
+  alt: Burrito dorado envuelto en papel aluminio abierto, con pollo, fríjoles y queso derretido.
+  source: https://medlineplus.gov/images/recipe_chickenandblackbeansalsaburritos_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - sour
+  - spiced
+  - dairy
+times:
+  prepMinutes: 20
+  cookMinutes: 30
+methods:
+  - sauteed
+  - oven-baked
+mealTypes:
+  - lunch
+  - dinner
+diets: []
+ingredients:
+  - id: frijoles
+    quantity: 32
+    unit: g
+    name: fríjoles negros de lata
+    household: 3 cucharadas
+    preparation: escurridos y enjuagados
+  - id: cebollin
+    quantity: 3
+    unit: g
+    name: cebollín
+    household: 1 cucharadita
+    preparation: picado
+  - id: limon
+    quantity: 2
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: comino
+    unit: pinch
+    name: comino molido
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pollo
+    quantity: 85
+    unit: g
+    name: pechuga de pollo sin hueso y sin piel
+    household: media pechuga
+  - id: aji
+    unit: pinch
+    name: ají en polvo
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra molida
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso rallado
+    household: 2 cucharadas
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de harina pequeña
+steps:
+  - text: Precaliente el horno a 180 °C.
+  - text: Mezcle los fríjoles, el cebollín, el limón, el comino y la mitad de la sal en un tazón pequeño.
+    uses:
+      - frijoles
+      - cebollin
+      - limon
+      - comino
+      - sal
+  - text: Frote el pollo con el ají, la pimienta y el resto de la sal.
+    uses:
+      - pollo
+      - aji
+      - pimienta
+      - sal
+  - text: Cocine el pollo en un sartén a fuego medio alto. Voltéelo a los cinco minutos y cocine hasta que esté listo.
+    minutes: 10
+    uses:
+      - pollo
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Deje enfriar el pollo y córtelo en tiras.
+    uses:
+      - pollo
+  - text: Ponga el queso sobre la tortilla, luego el pollo y los fríjoles. Enróllela y envuélvala en papel aluminio.
+    uses:
+      - queso
+      - tortilla
+      - pollo
+      - frijoles
+  - text: Hornee hasta que el queso se derrita.
+    minutes: 15
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar el pollo crudo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/burritos-de-pollo-y-salsa-de-frijoles-negros/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,89 @@
+title: Pasta ramen con carne de res
+summary: Fideos instantáneos con carne molida, verduras, jengibre y ajo en una sola sartén.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con fideos ramen, carne molida dorada y verduras mixtas, servidos calientes.
+  source: https://medlineplus.gov/images/recipe_garlicgingerramenwithbeef_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - dinner
+diets:
+  - dairy-free
+ingredients:
+  - id: carne
+    quantity: 38
+    unit: g
+    name: carne molida de res baja en grasa
+    household: 3 cucharadas
+  - id: agua
+    quantity: 80
+    unit: ml
+    name: agua
+    household: un tercio de taza
+  - id: ramen
+    quantity: 28
+    unit: g
+    name: pasta ramen instantánea partida en trozos
+    household: un tercio de paquete
+  - id: sazon
+    unit: pinch
+    name: sazón del paquete de ramen
+  - id: verduras
+    quantity: 76
+    unit: g
+    name: verduras congeladas estilo asiático
+    household: media taza
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla larga en rodajas finas
+  - id: jengibre
+    quantity: 1
+    unit: g
+    name: jengibre fresco picado
+    household: un trozo pequeño
+  - id: ajo
+    quantity: 0.25
+    unit: unit
+    name: diente de ajo picado muy fino
+steps:
+  - text: Dore la carne en una sartén a fuego medio alto hasta que no quede rosada por dentro. Escurra la grasa.
+    minutes: 5
+    uses:
+      - carne
+    note:
+      type: food-safety
+      text: La carne molida está lista cuando por dentro llega a 71 °C.
+  - text: Añada el agua y la sazón del paquete. Mezcle bien.
+    uses:
+      - agua
+      - sazon
+  - text: Agregue las verduras, la cebolla, el jengibre y el ajo. Cocine a fuego alto hasta que hierva.
+    uses:
+      - verduras
+      - cebolla
+      - jengibre
+      - ajo
+  - text: Añada la pasta, baje el fuego y deje reposar hasta que las verduras estén tiernas. Revuelva de vez en cuando.
+    minutes: 4
+    uses:
+      - ramen
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pasta-ramen-con-carne-de-res/
+  retrievedAt: 2026-12-24

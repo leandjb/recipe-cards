@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 0,
+  "description": "Este batido energético de piña verde es una refrescante mezcla de piña, plátano, espinaca y yogur. ¡Una forma deliciosa de agregar más verduras de hoja verde a su dieta!",
+  "diets": [
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_greenpineapplepowersmoothie_fb.jpg",
+  "ingredients": [
+    "1 taza de jugo de naranja",
+    "1/2 taza de jugo de piña",
+    "1/2 taza de yogur de sabor natural o de vainilla, descremado",
+    "1 plátano, pelado y en tajadas",
+    "2 tazas de hojas de espinacas frescas",
+    "2 tazas hielo picado"
+  ],
+  "instructions": [
+    "Combine todos los ingredientes en una licuadora.",
+    "Mezcle bien hasta que quede suave.",
+    "Sirva inmediatamente.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "drink"
+  ],
+  "photoSha256": "831935dcff69a5a565db0a8f505e4cc05a7633427bae544d59fb6e9d2d3d0012",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "batido-energetico-de-pina-verde",
+  "title": "Batido energético de piña verde",
+  "url": "https://medlineplus.gov/spanish/recetas/batido-energetico-de-pina-verde/"
+}

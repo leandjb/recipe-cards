@@ -1,0 +1,120 @@
+title: Ensalada de quinua
+summary: Quinua fría con zanahoria, apio, pimentón y cebollín, en una vinagreta de arroz.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de quinua con zanahoria, pimentón rojo y apio picados en un tazón.
+  source: https://medlineplus.gov/images/recipe_quinoasalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sour
+  - salty
+  - earthy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - lunch
+  - salad
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: quinua
+    quantity: 19
+    unit: g
+    name: quinua seca
+    household: 2 cucharadas
+  - id: liquido
+    quantity: 53
+    unit: ml
+    name: agua o caldo de verduras bajo en sodio
+    household: un cuarto de taza escaso
+  - id: zanahoria
+    quantity: 16
+    unit: g
+    name: zanahoria
+    household: 2 cucharadas
+    preparation: picada
+  - id: apio
+    quantity: 13
+    unit: g
+    name: apio
+    household: 1 cucharada y media
+    preparation: picado
+  - id: pimenton
+    quantity: 18
+    unit: g
+    name: pimentón rojo
+    household: 2 cucharadas
+    preparation: picado
+  - id: cebollin
+    quantity: 5
+    unit: g
+    name: cebollín
+    household: 2 cucharaditas
+    preparation: en rodajas
+  - id: perejil
+    unit: to-taste
+    name: perejil
+    preparation: picado fino
+  - id: vinagre
+    quantity: 13
+    unit: ml
+    name: vinagre de arroz
+    household: 2 cucharaditas y media
+  - id: agua
+    quantity: 3
+    unit: ml
+    name: agua
+    household: media cucharadita
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+steps:
+  - text: Enjuague la quinua en un colador fino bajo el chorro de agua durante un minuto.
+    uses:
+      - quinua
+  - text: Lleve la quinua con el agua a hervir en una olla pequeña. Baje el fuego, tape y cocine a fuego lento.
+    minutes: 15
+    uses:
+      - quinua
+      - liquido
+  - text: Déjela enfriar en la nevera. Mientras tanto, ponga las verduras en un tazón.
+    uses:
+      - zanahoria
+      - apio
+      - pimenton
+      - cebollin
+      - perejil
+  - text: Mezcle el vinagre, el agua, el aceite y el ajo, y viértalo sobre las verduras.
+    uses:
+      - vinagre
+      - agua
+      - aceite
+      - ajo
+  - text: Agregue la quinua y revuelva con suavidad.
+    uses:
+      - quinua
+notes:
+  - type: grandma-secret
+    text: Enjuague bien la quinua. Así se le quita el sabor amargo de la cáscara.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-quinoa/
+  retrievedAt: 2026-12-24

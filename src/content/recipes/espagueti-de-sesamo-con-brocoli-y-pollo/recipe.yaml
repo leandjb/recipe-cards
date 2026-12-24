@@ -1,0 +1,105 @@
+title: Espagueti de sésamo con brócoli y pollo
+summary: Espagueti integral con pollo y brócoli en salsa agridulce de soya, con ajonjolí tostado.
+photo:
+  file: ./photo.jpg
+  alt: Espagueti integral con trozos de pollo, brócoli y semillas de ajonjolí en un plato.
+  source: https://medlineplus.gov/images/recipe_sesamenoodlebroccolichicken_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - sweet
+  - sour
+  - umami
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - boiled
+  - sauteed
+mealTypes:
+  - dinner
+diets:
+  - dairy-free
+ingredients:
+  - id: espagueti
+    quantity: 28
+    unit: g
+    name: espagueti integral
+    household: un puñado pequeño
+  - id: azucar
+    quantity: 3
+    unit: g
+    name: azúcar
+    household: 1 cucharadita rasa
+  - id: salsa-soya
+    quantity: 5.5
+    unit: ml
+    name: salsa de soya
+    household: 1 cucharadita
+  - id: vinagre
+    quantity: 4
+    unit: ml
+    name: vinagre de arroz
+    household: 1 cucharadita
+  - id: aceite
+    quantity: 7.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharada
+  - id: ajo
+    quantity: 2
+    unit: g
+    name: ajo
+    household: medio diente
+    preparation: picado muy fino
+  - id: brocoli
+    quantity: 17
+    unit: g
+    name: brócoli fresco o congelado
+    household: 2 cucharadas
+  - id: pollo
+    quantity: 26
+    unit: g
+    name: pechuga de pollo cocida
+    household: 3 cucharadas
+    preparation: en cubitos
+  - id: ajonjoli
+    quantity: 1
+    unit: g
+    name: semillas de ajonjolí
+    household: un cuarto de cucharadita
+steps:
+  - text: Cocine el espagueti como indica el paquete y escúrralo.
+    minutes: 10
+    uses:
+      - espagueti
+  - text: Mientras tanto, tueste el ajonjolí en una olla pequeña a fuego medio, revolviendo hasta que tome color café claro.
+    uses:
+      - ajonjoli
+  - text: Mezcle el azúcar, la salsa de soya y el vinagre en una taza.
+    uses:
+      - azucar
+      - salsa-soya
+      - vinagre
+  - text: Caliente el aceite en un sartén a fuego medio. Cocine el ajo y el brócoli hasta que estén tiernos.
+    uses:
+      - aceite
+      - ajo
+      - brocoli
+  - text: Agregue el pollo y caliéntelo bien.
+    uses:
+      - pollo
+  - text: Agregue el espagueti y la salsa, y mezcle. Espolvoree el ajonjolí.
+    uses:
+      - espagueti
+      - ajonjoli
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/espagueti-de-sesamo-con-brocoli-y-pollo/
+  retrievedAt: 2026-12-24

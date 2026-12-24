@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 15,
+  "description": "Esta receta fácil de salteado de repollo combina verduras frescas y llenas de sabor que se combinan muy bien. Es un acompañamiento vegano sano que es alto en Vitamina C.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_cabbagestirfry_fb.jpg",
+  "ingredients": [
+    "2 cucharaditas de aceite vegetal",
+    "1 taza de apio cortado en pedazos",
+    "1 taza de cebolla picada",
+    "3 tazas de repollo rallado o picado",
+    "1/2 taza de pimiento verde picado",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1 tomate mediano picado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Caliente el aceite en un sartén grande sobre fuego medio alto (350 °F en una parrilla eléctrica).",
+    "Agregue el apio y la cebolla. Cocine de 4 a 7 minutos hasta que estén tiernos.",
+    "Agregue el repollo, pimiento verde, sal y pimienta. Cocine de 5 a 10 minutos, revuelva seguido para que el repollo suelte el agua.",
+    "Agregue el tomate justo antes de servir.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "fdb5a217b9e5bf81ecbe9b5ca1d95aef257fd17932f71d6ecbd2e7fff2c1d15a",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "salteado-de-repollo",
+  "title": "Salteado de repollo",
+  "url": "https://medlineplus.gov/spanish/recetas/salteado-de-repollo/"
+}

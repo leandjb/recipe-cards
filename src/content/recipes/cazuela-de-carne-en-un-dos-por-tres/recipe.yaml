@@ -1,0 +1,114 @@
+title: Cazuela de carne en un dos por tres
+summary: Arroz con carne molida y verduras, cocinado todo junto en un solo sartén.
+photo:
+  file: ./photo.jpg
+  alt: Arroz con carne molida, arveja, zanahoria y tomate en un sartén humeante.
+  source: https://medlineplus.gov/images/recipe_quickbeefcasserole_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+ingredients:
+  - id: carne
+    quantity: 28
+    unit: g
+    name: carne molida de res baja en grasa
+    household: 2 cucharadas
+  - id: cebolla
+    quantity: 20
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: apio
+    quantity: 12
+    unit: g
+    name: apio
+    household: 1 cucharada y media
+    preparation: picado
+  - id: pimenton
+    quantity: 19
+    unit: g
+    name: pimentón verde
+    household: 2 cucharadas
+    preparation: en cuadritos
+  - id: tomate
+    quantity: 79
+    unit: g
+    name: tomate
+    household: un tercio de taza
+    preparation: en cubitos
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra
+  - id: paprika
+    unit: pinch
+    name: páprika
+  - id: arveja
+    quantity: 18
+    unit: g
+    name: arveja congelada
+    household: 2 cucharadas
+  - id: zanahoria
+    quantity: 12
+    unit: g
+    name: zanahoria
+    household: 1 cucharada y media
+    preparation: en cubitos
+  - id: arroz
+    quantity: 23
+    unit: g
+    name: arroz crudo
+    household: 2 cucharadas
+  - id: agua
+    quantity: 45
+    unit: ml
+    name: agua
+    household: 3 cucharadas
+steps:
+  - text: Dore la carne en un sartén y escurra la grasa en una taza desechable.
+    uses:
+      - carne
+  - text: Agregue el resto de los ingredientes y mezcle bien.
+    uses:
+      - cebolla
+      - apio
+      - pimenton
+      - tomate
+      - sal
+      - pimienta
+      - paprika
+      - arveja
+      - zanahoria
+      - arroz
+      - agua
+  - text: Tape el sartén y cocine a fuego medio hasta que hierva.
+  - text: Baje el fuego al mínimo y cocine hasta que el arroz esté blando. Sírvalo caliente.
+    minutes: 35
+notes:
+  - type: grandma-secret
+    text: No bote la grasa por el lavaplatos. Déjela endurecer en la taza y échela a la basura.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/cazuela-de-carne-en-un-dos-por-tres/
+  retrievedAt: 2026-12-24

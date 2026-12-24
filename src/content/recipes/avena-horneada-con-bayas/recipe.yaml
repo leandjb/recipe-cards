@@ -1,0 +1,115 @@
+title: Avena horneada con bayas
+summary: Avena horneada con canela, vainilla y frutos rojos, como un pastel para el desayuno.
+photo:
+  file: ./photo.jpg
+  alt: Porción de avena horneada dorada por encima, con frambuesas y moras asomando.
+  source: https://medlineplus.gov/images/recipe_bakedberryoatmeal_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - spiced
+  - toasted
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 15
+    text: Hornee el recipiente en la freidora de aire a 170 °C hasta que dore por encima.
+mealTypes:
+  - breakfast
+diets:
+  - low-fat
+ingredients:
+  - id: avena
+    quantity: 30
+    unit: g
+    name: avena en hojuelas
+    household: un tercio de taza
+  - id: polvo-hornear
+    quantity: 0.5
+    unit: g
+    name: polvo de hornear
+    household: una pizca generosa
+  - id: canela
+    unit: pinch
+    name: canela en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: huevo
+    quantity: 17
+    unit: ml
+    name: huevo batido
+    household: 1 cucharada generosa
+  - id: azucar
+    quantity: 18
+    unit: g
+    name: azúcar morena
+    household: 1 cucharada y media
+  - id: vainilla
+    quantity: 1
+    unit: ml
+    name: esencia de vainilla
+    household: un cuarto de cucharadita
+  - id: leche
+    quantity: 80
+    unit: ml
+    name: leche descremada
+    household: un tercio de taza
+  - id: mantequilla
+    quantity: 3
+    unit: g
+    name: margarina o mantequilla
+    household: media cucharadita
+    preparation: derretida
+  - id: bayas
+    quantity: 50
+    unit: g
+    name: frambuesas o moras
+    household: un tercio de taza
+  - id: nueces
+    quantity: 5
+    unit: g
+    name: nueces
+    household: 1 cucharadita
+    preparation: picadas
+steps:
+  - text: Precaliente el horno a 190 °C.
+  - text: En un tazón, mezcle la avena, el polvo de hornear, la canela y la sal.
+    uses:
+      - avena
+      - polvo-hornear
+      - canela
+      - sal
+  - text: En otro tazón, bata el huevo con el azúcar, la vainilla, la leche y la mantequilla derretida.
+    uses:
+      - huevo
+      - azucar
+      - vainilla
+      - leche
+      - mantequilla
+  - text: Vierta lo líquido sobre lo seco y mezcle bien. Agregue las bayas con cuidado.
+    uses:
+      - bayas
+  - text: Pase la mezcla a un recipiente individual para hornear y espolvoree las nueces.
+    uses:
+      - nueces
+  - text: Hornee hasta que esté dorada por encima.
+    minutes: 20
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/avena-horneada-con-bayas/
+  retrievedAt: 2026-12-24

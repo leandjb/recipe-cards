@@ -1,0 +1,18 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 10,
+  "cookMinutes": 45,
+  "description": "Pollo en salsa de mole.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_chickenmole_fb.jpg",
+  "ingredients": ["1 pollo entero, en presas", "2 cucharadas de cacao en polvo"],
+  "instructions": ["Cocine el pollo.", "Agregue el cacao."],
+  "mealTypes": ["dinner"],
+  "photoSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-23",
+  "servings": 4,
+  "slug": "pollo-con-mole",
+  "title": "Pollo con mole",
+  "url": "https://medlineplus.gov/spanish/recetas/pollo-con-mole/"
+}

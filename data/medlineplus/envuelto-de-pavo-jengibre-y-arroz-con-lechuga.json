@@ -1,0 +1,47 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 15,
+  "description": "Estos envueltos de pavo, jengibre y arroz enrollados con lechuga combinan una salsa llena de sabor con carne, arroz y verduras crujientes para un aperitivo perfecto o una cena rápida.",
+  "diets": [
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_turkeygingerricelettucewraps_fb.jpg",
+  "ingredients": [
+    "3 cucharadas de salsa de soya baja en sodio",
+    "1 cucharada de azúcar, granulada o morena",
+    "2 cucharaditas de aceite de ajonjolí",
+    "1 cucharadita de salsa picante",
+    "3/4 libra de pavo molido (15% de grasa o menos)",
+    "2 tallos de apio, en rodajas",
+    "2 zanahorias medianas, ralladas",
+    "1 cucharada de jengibre fresco o 3/4 de cucharadita de jengibre molido",
+    "1/4 cucharadita de ajo en polvo o un diente de ajo finamente picado",
+    "1 lata (8 onzas) de castañas de agua, escurridas y picadas",
+    "2 tazas de arroz integral cocido",
+    "8 hojas de lechuga grande"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un tazón pequeño, mezcle la salsa de soya, el azúcar, aceite de ajonjolí y la salsa picante.",
+    "En un sartén grande, sofría el pavo, apio y la zanahoria hasta que el pavo comience a dorarse, 10 minutos. Desmenuce el pavo en trozos mientras se cocina.",
+    "Agregue el jengibre y el ajo. Cocine por 2 minutos.",
+    "Incorpore la mezcla de salsa de soya y las castañas de agua. Cocine 2 minutos más.",
+    "Incorpore el arroz cocido. Caliente bien.",
+    "Sirva en las hojas de lechuga.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner",
+    "snack"
+  ],
+  "photoSha256": "eca4268ec19a226b994ef8b8edbc57cc50a69396cf45936a1f77f136611e4ed9",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "envuelto-de-pavo-jengibre-y-arroz-con-lechuga",
+  "title": "Envuelto de pavo, jengibre y arroz con lechuga",
+  "url": "https://medlineplus.gov/spanish/recetas/envuelto-de-pavo-jengibre-y-arroz-con-lechuga/"
+}

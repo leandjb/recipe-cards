@@ -1,0 +1,72 @@
+title: Calabaza espagueti
+summary: Calabaza espagueti cocida hasta que su pulpa se deshace en hebras, como pasta.
+photo:
+  file: ./photo.jpg
+  alt: Media calabaza espagueti cocida con su pulpa amarilla separada en hebras con un tenedor.
+  source: https://medlineplus.gov/images/recipe_spaghettisquash_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - earthy
+times:
+  prepMinutes: 5
+  cookMinutes: 45
+methods:
+  - microwaved
+alternatives:
+  - replaces: microwaved
+    method: oven-baked
+    minutes: 40
+    text: Hornee el aro bocabajo a 190 °C hasta que la pulpa se deje pinchar con un tenedor.
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: calabaza
+    quantity: 175
+    unit: g
+    name: calabaza espagueti
+    household: un aro de un dedo de grueso
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: unas gotas
+  - id: condimentos
+    unit: to-taste
+    name: sal
+    preparation: con pimienta o sus hierbas favoritas
+steps:
+  - text: Corte un aro de la calabaza. Si está muy dura, caliéntela entera en el microondas un par de minutos para ablandarla.
+    uses:
+      - calabaza
+  - text: Saque las semillas y las fibras con una cuchara.
+    uses:
+      - calabaza
+  - text: Ponga el aro en un plato para microondas con una cucharada de agua y cocine a temperatura alta hasta que la pulpa se deje pinchar.
+    minutes: 5
+  - text: Déjela enfriar hasta que pueda tocarla. Raspe la pulpa con un tenedor para sacar las hebras.
+    uses:
+      - calabaza
+  - text: Sazone con el aceite y los condimentos.
+    uses:
+      - aceite
+      - condimentos
+notes:
+  - type: grandma-secret
+    text: Sírvala como si fuera espagueti, con salsa de tomate y un poquito de queso.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/calabaza-espagueti/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,77 @@
+title: Pasta tipo manicotti fácil de hacer
+summary: Un tubo de pasta relleno de queso ricota y mozzarella, horneado con salsa de tomate.
+photo:
+  file: ./photo.jpg
+  alt: Tubo de pasta manicotti relleno de queso, cubierto con salsa roja burbujeante.
+  source: https://medlineplus.gov/images/recipe_easymanicotti_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - herbal
+  - dairy
+times:
+  prepMinutes: 20
+  cookMinutes: 20
+methods:
+  - boiled
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+  - low-carb
+ingredients:
+  - id: pasta
+    quantity: 1
+    unit: unit
+    name: tubo de pasta manicotti
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: ricota
+    quantity: 30
+    unit: g
+    name: queso ricota o queso cottage bajo en grasa
+    household: 2 cucharadas
+  - id: mozzarella
+    quantity: 12
+    unit: g
+    name: queso mozzarella rallado
+    household: 2 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: perejil, sal, pimienta, condimento italiano y ajo en polvo
+  - id: salsa
+    quantity: 51
+    unit: ml
+    name: salsa de tomate para pasta
+    household: 3 cucharadas
+steps:
+  - text: Caliente el horno a 180 °C. Cocine el tubo de pasta según el paquete y escúrralo.
+    uses:
+      - pasta
+  - text: Bata el huevo y use una cucharada. Mézclela con el ricota, la mozzarella y los condimentos.
+    uses:
+      - huevo
+      - ricota
+      - mozzarella
+      - condimentos
+  - text: Ponga un poco de salsa en el fondo de un recipiente para hornear, para que la pasta no se pegue.
+    uses:
+      - salsa
+  - text: Rellene el tubo con 2 o 3 cucharaditas de la mezcla de quesos y póngalo en el recipiente. Cúbralo con el resto de la salsa.
+  - text: Hornee hasta que esté caliente y la salsa haga burbujas. Déjelo reposar 10 minutos antes de servir.
+    minutes: 15
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pasta-tipo-manicotti-facil-de-hacer/
+  retrievedAt: 2026-12-24

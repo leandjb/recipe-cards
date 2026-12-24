@@ -1,0 +1,88 @@
+title: Muffin integral de arándanos azules
+summary: Un muffin integral con arándanos azules y puré de manzana, endulzado con poca azúcar.
+photo:
+  file: ./photo.jpg
+  alt: Muffin dorado con arándanos azules visibles, servido en su molde de papel.
+  source: https://medlineplus.gov/images/recipe_wholewheatblueberrymuffins_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+  - bread
+diets: []
+ingredients:
+  - id: harina-integral
+    quantity: 15
+    unit: g
+    name: harina integral
+    household: 2 cucharadas
+  - id: azucar
+    quantity: 13
+    unit: g
+    name: azúcar
+    household: 1 cucharada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: polvo-hornear
+    unit: pinch
+    name: polvo de hornear
+  - id: aceite
+    quantity: 6.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita y media
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo ligeramente batido
+  - id: leche
+    quantity: 6.5
+    unit: ml
+    name: leche descremada
+    household: 1 cucharadita y media
+  - id: pure-manzana
+    quantity: 10
+    unit: g
+    name: puré de manzana sin azúcar
+    household: 2 cucharaditas
+  - id: arandanos
+    quantity: 25
+    unit: g
+    name: arándanos azules frescos o congelados
+    household: 2 cucharadas
+steps:
+  - text: Caliente el horno a 200 °C. Engrase ligeramente un molde para muffin.
+    uses: []
+  - text: Mezcle la harina, el azúcar, la sal y el polvo de hornear en un recipiente.
+    uses:
+      - harina-integral
+      - azucar
+      - sal
+      - polvo-hornear
+  - text: En otro recipiente mezcle el aceite, una cucharada del huevo batido, la leche y el puré de manzana. Revuelva hasta que quede suave.
+    uses:
+      - aceite
+      - huevo
+      - leche
+      - pure-manzana
+  - text: Vierta los líquidos sobre la harina hasta humedecerla. Agregue los arándanos con cuidado.
+    uses:
+      - arandanos
+  - text: Llene el molde hasta tres cuartas partes. Hornee hasta que esté dorado y un palillo salga limpio.
+    minutes: 20
+notes: []
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/muffin-integral-de-arandanos-azules/
+  retrievedAt: 2026-12-24

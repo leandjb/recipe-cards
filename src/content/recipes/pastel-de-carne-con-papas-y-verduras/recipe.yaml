@@ -1,0 +1,97 @@
+title: Pastel de carne con papas y verduras
+summary: Carne molida con verduras, cubierta con puré de papa y queso, y horneada.
+photo:
+  file: ./photo.jpg
+  alt: Pastel dorado de puré de papa con queso sobre carne molida y verduras en un molde.
+  source: https://medlineplus.gov/images/recipe_superheroshepherdspie_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 60
+methods:
+  - boiled
+  - sauteed
+  - oven-baked
+mealTypes:
+  - dinner
+diets: []
+ingredients:
+  - id: papa
+    quantity: 0.25
+    unit: unit
+    name: papa grande pelada y picada
+  - id: queso
+    quantity: 5.5
+    unit: g
+    name: queso cheddar rallado
+    household: 1 cucharada
+  - id: leche
+    quantity: 12
+    unit: ml
+    name: leche descremada
+    household: 1 cucharada
+  - id: condimentos
+    unit: pinch
+    name: sal, pimienta y cebolla en polvo
+  - id: carne
+    quantity: 45
+    unit: g
+    name: carne molida de res magra
+    household: 3 cucharadas
+  - id: harina
+    quantity: 2.5
+    unit: g
+    name: harina de trigo
+    household: media cucharadita
+  - id: verduras
+    quantity: 48
+    unit: g
+    name: verduras mixtas congeladas
+    household: un tercio de taza
+  - id: caldo
+    quantity: 24
+    unit: ml
+    name: caldo bajo en sodio
+    household: 1 cucharada y media
+steps:
+  - text: Cubra la papa con agua en una olla y déjela hervir. Baje el fuego, tape y cocine hasta que esté blanda.
+    minutes: 15
+    uses:
+      - papa
+  - text: Escurra la papa y macháquela. Añada la leche, el queso y la mitad de los condimentos. Déjela a un lado.
+    uses:
+      - leche
+      - queso
+  - text: Caliente el horno a 190 °C. Dore la carne en una sartén con la cebolla en polvo.
+    uses:
+      - carne
+    note:
+      type: food-safety
+      text: La carne molida está lista cuando por dentro llega a 71 °C.
+  - text: Agregue la harina y cocine un minuto, revolviendo sin parar.
+    minutes: 1
+    uses:
+      - harina
+  - text: Añada las verduras, el caldo y el resto de los condimentos. Cocine hasta que burbujee.
+    minutes: 5
+    uses:
+      - verduras
+      - caldo
+      - condimentos
+  - text: Pase la mezcla a un molde y extienda el puré de papa encima. Hornee hasta que hierva y esté caliente.
+    minutes: 25
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pastel-de-carne-con-papas-y-verduras/
+  retrievedAt: 2026-12-24

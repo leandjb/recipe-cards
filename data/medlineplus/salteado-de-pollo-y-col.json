@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 20,
+  "description": "Este salteado rápido de pollo y col es bajo en grasa y sabroso. El repollo verde es rico en vitamina C y el jengibre agrega una dulzura picante que le encantará a su familia.",
+  "diets": [
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_chickencabbagestirfry_fb.jpg",
+  "ingredients": [
+    "3 mitades de pechugas de pollo cortadas en tiras",
+    "1 cucharadita de aceite",
+    "3 tazas del repollo verde, rallado (la mitad del repollo)",
+    "1 cucharada de maicena",
+    "1/2 cucharadita de jengibre molido",
+    "1/4 cucharadita de ajo en polvo o 1 diente de ajo picado muy fino",
+    "1/2 taza de agua",
+    "1 cucharada de salsa de soya baja en sodio"
+  ],
+  "instructions": [
+    "Lávese las manos con jabón y agua.",
+    "Caliente el aceite en una sartén grande a fuego medio alto (350 °F en un sartén eléctrico).",
+    "Añada las tiras de pollo y ponga a saltear, revolviendo hasta que esté cocido.",
+    "Añada el repollo y ponga a saltear hasta que esté tierno pero un poco crujiente, por unos 2 minutos.",
+    "En un tazón pequeño, mezcle la maicena y los condimentos; añada el agua y la salsa de soya y mezcle hasta que quede sin grumos.",
+    "Añada la salsa a la mezcla de pollo con repollo. Revuelva.",
+    "Combine las fresas congeladas, el yogur y el azúcar en una licuadora o procesadora de alCocine hasta que la salsa esté espesa y el pollo esté cubierto, cerca de 1 minuto.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "b4454508dc8bc49da21832f96f5571dce44ca925a3b6914e9cb0e41af6742e23",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "salteado-de-pollo-y-col",
+  "title": "Salteado de pollo y col",
+  "url": "https://medlineplus.gov/spanish/recetas/salteado-de-pollo-y-col/"
+}

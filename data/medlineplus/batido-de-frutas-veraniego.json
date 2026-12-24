@@ -1,0 +1,32 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 24,
+  "cookMinutes": 0,
+  "description": "Sacíe su sed con esta rica bebida light.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_summerbreezesmoothie_fb.jpg",
+  "ingredients": [
+    "1 taza de yogur natural descremado",
+    "6 fresas medianas",
+    "1 taza de piña enlatada en jugo, molida",
+    "1 plátano mediano",
+    "1 cucharadita de extracto de vainilla",
+    "4 cubitos de hielo"
+  ],
+  "instructions": [
+    "Agregue todos los ingredientes y bata hasta que queden con una consistencia de puré.",
+    "Sirva en vasos fríos."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "68c671822d72298347682c94eca383054582f90d286563485651e8bd8c45431f",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 3,
+  "slug": "batido-de-frutas-veraniego",
+  "title": "Batido de frutas veraniego",
+  "url": "https://medlineplus.gov/spanish/recetas/batido-de-frutas-veraniego/"
+}

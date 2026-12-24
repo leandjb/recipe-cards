@@ -1,0 +1,6 @@
+.note {
+  color: #333;
+  background: rgb(0 0 0 / 10%);
+  border-color: rgba(0, 0, 0, 0.5);
+  outline-color: hsl(10 50% 50%);
+}

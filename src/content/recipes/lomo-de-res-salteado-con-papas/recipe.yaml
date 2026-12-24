@@ -1,0 +1,108 @@
+title: Lomo de res salteado con papas
+summary: Lomo de res salteado con cebolla, tomate y ajo, servido con papas cocidas.
+photo:
+  file: ./photo.jpg
+  alt: Tiras de carne salteadas con cebolla y tomate junto a cubitos de papa cocida.
+  source: https://medlineplus.gov/images/recipe_stirfriedbeefandpotatoes_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+times:
+  prepMinutes: 45
+  cookMinutes: 25
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+  - dairy-free
+origin:
+  country: Perú
+  region: Lima
+  wikipedia: https://es.wikipedia.org/wiki/Departamento_de_Lima
+ingredients:
+  - id: lomo
+    quantity: 113
+    unit: g
+    name: lomo de res magro
+    household: un trozo del tamaño de la palma
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: ajo
+    quantity: 1
+    unit: g
+    name: ajo
+    household: un cuarto de diente
+    preparation: picado
+  - id: vinagre
+    quantity: 1
+    unit: ml
+    name: vinagre
+    household: un cuarto de cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra molida
+  - id: cebolla
+    quantity: 50
+    unit: g
+    name: cebolla
+    household: un tercio de cebolla grande
+    preparation: en rodajas
+  - id: tomate
+    quantity: 30
+    unit: g
+    name: tomate
+    household: 2 rodajas
+  - id: papas
+    quantity: 75
+    unit: g
+    name: papa
+    household: media taza
+    preparation: en cubitos
+steps:
+  - text: Cocine las papas en agua hirviendo hasta que estén blandas y escúrralas.
+    minutes: 15
+    uses:
+      - papas
+  - text: Quítele la grasa al lomo y córtelo en tiras pequeñas y delgadas.
+    uses:
+      - lomo
+  - text: Caliente el aceite en un sartén y saltee el ajo hasta que dore.
+    uses:
+      - aceite
+      - ajo
+  - text: Agregue la carne, el vinagre, la sal y la pimienta. Revuelva hasta que la carne dore.
+    minutes: 6
+    uses:
+      - lomo
+      - vinagre
+      - sal
+      - pimienta
+  - text: Agregue la cebolla y el tomate, y cocine hasta que la cebolla se vea transparente.
+    uses:
+      - cebolla
+      - tomate
+  - text: Sírvalo con las papas.
+    uses:
+      - papas
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/lomo-de-res-salteado-con-papas/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,72 @@
+title: Sidra caliente de naranja y manzana
+summary: Jugo de manzana con naranja, clavos y canela, calentado a fuego lento.
+photo:
+  file: ./photo.jpg
+  alt: Taza humeante de sidra caliente con una rodaja de naranja y una rama de canela.
+  source: https://medlineplus.gov/images/recipe_hotappleorangecider_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - citrusy
+  - spiced
+  - fruity
+times:
+  prepMinutes: 5
+  cookMinutes: 120
+methods:
+  - boiled
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+  - dairy-free
+  - low-sodium
+ingredients:
+  - id: manzana
+    quantity: 160
+    unit: ml
+    name: jugo de manzana 100 % natural
+    household: dos tercios de taza
+  - id: agua
+    quantity: 80
+    unit: ml
+    name: agua
+    household: un tercio de taza
+  - id: naranja
+    quantity: 0.25
+    unit: unit
+    name: naranja cortada por la mitad
+  - id: clavos
+    quantity: 1
+    unit: unit
+    name: clavo de olor entero
+  - id: pimienta
+    unit: pinch
+    name: pimienta de Jamaica
+  - id: canela
+    quantity: 0.5
+    unit: unit
+    name: rama de canela
+steps:
+  - text: En una olla ponga el agua, el jugo de manzana, la naranja y los condimentos.
+    uses:
+      - agua
+      - manzana
+      - naranja
+      - clavos
+      - pimienta
+      - canela
+  - text: Caliente hasta que hierva. Baje el fuego y deje que burbujee despacio.
+    minutes: 120
+  - text: Sirva caliente y disfrute.
+notes:
+  - type: important
+    text: Rinde mejor en una olla grande. Prepare varias porciones a la vez.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sidra-caliente-de-naranja-y-manzana/
+  retrievedAt: 2026-12-24

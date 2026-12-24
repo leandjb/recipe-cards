@@ -58,7 +58,7 @@ None.
   - `src/tools/importer/`, `src/tools/recipes/check.ts`
   - `src/content.config.ts`
 - **New content:** `data/medlineplus/*.json` (about 238 snapshots), `src/content/recipes/*/recipe.yaml` and `photo.jpg` (about 238 each, roughly 10 MB of photos).
-- **Dependencies (exact versions):** `node-html-parser`.
+- **Dependencies (exact versions):** `node-html-parser`; `zod`, pinned to the version Astro bundles, for schema types in `src/lib/recipe/`.
 - **Scripts:** `import:medlineplus`, `recipes:check`.
 - **Documentation:** `AGENTS.md`, new skill `.agents/skills/adapt-medlineplus-recipe/`.
 - **Legal:** recipes are attributed to MedlinePlus and their original author. The photo licensing risk is documented in the design.

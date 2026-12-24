@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 33,
+  "cookMinutes": 15,
+  "description": "La mejor manera de describir esta receta de cazuela de atún en la estufa es rápida y deliciosa. Puede sustituir otra verdura en lugar de los chícharos o utilizar pasta integral.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_stovetoptunacasserole_fb.jpg",
+  "ingredients": [
+    "8 onzas de pasta de huevo (4 1/2 tazas de pasta seca)",
+    "2 tazas de chícharos congelados",
+    "1 lata (5 onzas) de atún en agua, escurrida",
+    "1 lata (10.5 onzas) de sopa de pollo cremosa condensada",
+    "1/3 taza de leche baja en grasa o del 1%",
+    "1 cucharada de mostaza preparada",
+    "1 cucharadita de consomé de pollo en polvo",
+    "1/2 cucharadita de cebolla en polvo",
+    "1/8 cucharadita de pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Cocine la pasta utilizando las instrucciones que vienen en el paquete. Agregue los chícharos los últimos 3 minutos. Escurra.",
+    "Mientras se cocina la pasta, mezcle los ingredientes restantes en un tazón. Agregue la pasta y mezcle bien.",
+    "Cocine a fuego lento y revuelva seguido, hasta que se caliente bien. Sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "9db40a4960cc776b503d5c12736d3c8877a7563025b48b6289fbb0965b640df2",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "cazuela-de-atun-en-la-estufa",
+  "title": "Cazuela de atún en la estufa",
+  "url": "https://medlineplus.gov/spanish/recetas/cazuela-de-atun-en-la-estufa/"
+}

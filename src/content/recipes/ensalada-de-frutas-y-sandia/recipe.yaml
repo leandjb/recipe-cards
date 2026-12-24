@@ -1,0 +1,87 @@
+title: Ensalada de frutas y sandía
+summary: Sandía, fresas y arándanos con un aliño de limón y miel.
+photo:
+  file: ./photo.jpg
+  alt: Tazón con cubos de sandía, fresas en rodajas y arándanos azules brillantes.
+  source: https://medlineplus.gov/images/recipe_watermelonandfruitsalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+times:
+  prepMinutes: 20
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - lunch
+  - dinner
+  - snack
+  - salad
+  - dessert
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: sandia
+    quantity: 19
+    unit: g
+    name: sandía
+    household: 2 cucharadas
+    preparation: en cubitos
+  - id: fresas
+    quantity: 41
+    unit: g
+    name: fresas
+    household: un cuarto de taza
+    preparation: en rodajas
+  - id: arandanos
+    quantity: 19
+    unit: g
+    name: arándanos azules
+    household: 2 cucharadas
+  - id: fruta
+    quantity: 9.5
+    unit: g
+    name: manzana o pera
+    household: 1 cucharada
+    preparation: en cubitos
+  - id: limon
+    quantity: 1
+    unit: ml
+    name: jugo de limón
+    household: unas gotas
+  - id: miel
+    quantity: 1
+    unit: ml
+    name: miel o azúcar morena
+    household: unas gotas
+steps:
+  - text: Mezcle la fruta con cuidado en un tazón.
+    uses:
+      - sandia
+      - fresas
+      - arandanos
+      - fruta
+  - text: En una taza, mezcle el limón con la miel. Viértalo sobre la fruta y revuelva suave.
+    uses:
+      - limon
+      - miel
+notes:
+  - type: important
+    text: No les dé miel a los niños menores de un año. Para ellos, use azúcar morena.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-frutas-y-sandia/
+  retrievedAt: 2026-12-24

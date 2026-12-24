@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 32,
+  "cookMinutes": 10,
+  "description": "¡Esta granola rápida de sartén es muy fácil de preparar! Al tostar la avena y otros ingredientes se obtienen aromas y sabores cálidos y deliciosos que le encantarán a toda la familia.",
+  "diets": [
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_skilletgranola_fb.jpg",
+  "ingredients": [
+    "1/3 taza de aceite vegetal",
+    "3 cucharadas de miel o azúcar morena",
+    "1/4 taza de leche en polvo",
+    "1 cucharadita de vainilla",
+    "4 tazas de avena enrolada tradicional",
+    "1/2 taza de semillas de girasol",
+    "1 taza de pasas"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Caliente el aceite y la miel en un sartén por un minuto sobre fuego medio (300 °F en una parrilla eléctrica). Agregue la leche en polvo y la vainilla.",
+    "Revuelva añadiendo la avena y las semillas de girasol, mezcle hasta que estén cubiertos de aceite y miel. Caliente sobre fuego medio. Revuelva hasta que la avena esté ligeramente dorada.",
+    "Quite del fuego. Revuelva añadiendo las pasas.",
+    "Deje que la mezcla se enfríe. Almacene en un contenedor cerrado herméticamente (de vidrio o plástico)."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "64982136cc4157dd7369cf8f494a8b487a42707af054a1d18dc23a5966b40231",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 15,
+  "slug": "granola-al-sarten",
+  "title": "Granola al sartén",
+  "url": "https://medlineplus.gov/spanish/recetas/granola-al-sarten/"
+}

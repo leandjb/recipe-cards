@@ -1,0 +1,70 @@
+title: Chips de canela al horno
+summary: Triángulos de tortilla integral horneados con azúcar y canela, crocantes al enfriar.
+photo:
+  file: ./photo.jpg
+  alt: Triángulos dorados de tortilla espolvoreados con azúcar y canela sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_bakedcinnamontortillachips_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - spiced
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 5
+    text: Dore los trocitos en la freidora de aire a 170 °C, vigilando que no se quemen.
+mealTypes:
+  - snack
+  - dessert
+diets: []
+ingredients:
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de harina integral
+  - id: mantequilla
+    quantity: 2.5
+    unit: g
+    name: mantequilla o margarina derretida
+    household: media cucharadita
+  - id: canela
+    quantity: 1
+    unit: g
+    name: canela en polvo
+    household: media cucharadita
+  - id: azucar
+    quantity: 2
+    unit: g
+    name: azúcar
+    household: media cucharadita
+steps:
+  - text: Precaliente el horno a 180 °C.
+  - text: Pinte la tortilla con la mantequilla derretida. Mezcle la canela con el azúcar y espolvoréela encima.
+    uses:
+      - tortilla
+      - mantequilla
+      - canela
+      - azucar
+  - text: Corte la tortilla en triángulos y póngalos en una sola capa sobre una bandeja.
+    uses:
+      - tortilla
+  - text: Hornee hasta que los bordes estén secos y crocantes. Vigílelos para que no se quemen.
+    minutes: 10
+  - text: Déjelos enfriar antes de despegarlos. Se ponen más crocantes al enfriarse.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde los que sobren en una bolsa o un recipiente bien cerrado.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/chips-de-canela-al-horno/
+  retrievedAt: 2026-12-24

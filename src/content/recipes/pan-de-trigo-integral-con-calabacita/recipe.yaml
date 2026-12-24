@@ -1,0 +1,100 @@
+title: Pan de trigo integral con calabacín
+summary: Pan individual de harina integral con calabacín rallado, canela y nueces.
+photo:
+  file: ./photo.jpg
+  alt: Rebanada de pan integral con calabacín rallado visible y nueces picadas.
+  source: https://medlineplus.gov/images/recipe_wholewheatzucchinibread_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - spiced
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+  - snack
+  - dessert
+  - bread
+diets:
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: harina
+    quantity: 11
+    unit: g
+    name: harina de trigo integral o blanca
+    household: 1 cucharada colmada
+  - id: leudantes
+    unit: pinch
+    name: polvo de hornear y bicarbonato de sodio
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: especias
+    unit: pinch
+    name: canela y nuez moscada
+  - id: aceite
+    quantity: 7.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita y media
+  - id: azucar
+    quantity: 6
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+  - id: calabacin
+    quantity: 12
+    unit: g
+    name: calabacín rallado y escurrido
+    household: 1 cucharada colmada
+  - id: nueces
+    quantity: 4
+    unit: g
+    name: nueces picadas
+    household: 2 cucharaditas
+    preparation: opcional
+steps:
+  - text: Caliente el horno a 180 °C. Engrase ligeramente un molde individual.
+  - text: Mezcle la harina, los polvos de hornear, la sal y las especias en un tazón.
+    uses:
+      - harina
+      - leudantes
+      - sal
+      - especias
+  - text: En otro tazón mezcle el aceite, el azúcar, una cucharada del huevo batido, la vainilla y el calabacín.
+    uses:
+      - aceite
+      - azucar
+      - huevo
+      - vainilla
+      - calabacin
+  - text: Agregue los ingredientes húmedos a los secos y revuelva solo hasta humedecer. Añada las nueces.
+    uses:
+      - nueces
+  - text: Vierta la masa en el molde y hornee hasta que un palillo salga limpio. Déjelo enfriar 10 minutos antes de sacarlo.
+    minutes: 30
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Envuelva el pan y guárdelo varios días, o congélelo hasta un mes.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pan-de-trigo-integral-con-calabacita/
+  retrievedAt: 2026-12-24

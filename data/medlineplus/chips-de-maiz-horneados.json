@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 14,
+  "cookMinutes": 10,
+  "description": "¡Prepare sus propios chips de tortilla horneados caseros! Son mucho mejor que las papas fritas compradas en la tienda porque tienen menos sal y aceite. Sirva con salsa o guacamole.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedtortillachips_fb.jpg",
+  "ingredients": [
+    "2 tortillas de maíz integrales (6 a 8 pulgadas)",
+    "1/8 cucharadita de sal (opcional)",
+    "1/4 cucharada de aceite (opcional) o aceite para cocinar en aerosol (opcional)",
+    "1/8 cucharadita de condimento (pruebe ajo en polvo, cebolla en polvo, comino, chile en polvo o una mezcla) (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno entre 375 y 450 °F.",
+    "Elija una opción: Natural: Espolvoree con sal u otros condimentos, si lo desea. Aceite para cocinar en aerosol: Rocíe ligeramente con aceite para cocinar en aerosol. Espolvoree sal u otros condimentos, si lo desea. Aceite: Cepille el aceite en cada lado de cada tortilla. Espolvoree con sal u otros condimentos, si lo desea.",
+    "Corte cada tortilla en 8 trozos. Colóquelos en una sola capa en una charola para hornear.",
+    "Hornee de 5 a 10 minutos, dependiendo de la temperatura del horno. Preste atención para evitar que se quemen."
+  ],
+  "mealTypes": [
+    "snack",
+    "side"
+  ],
+  "photoSha256": "7f251d954f8fc6646d488cab9a731ba346f9dab19d74750403580c5ee15e4f58",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "chips-de-maiz-horneados",
+  "title": "Chips de maíz horneados",
+  "url": "https://medlineplus.gov/spanish/recetas/chips-de-maiz-horneados/"
+}

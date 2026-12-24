@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 30,
+  "cookMinutes": 20,
+  "description": "Si está buscando algo simple y delicioso para cenar, esta receta de enchiladas con queso fácil de preparar es perfecta. Sencilla, llena de sabor y, además, saludable. ¡Pruébela!",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_easycheesyenchiladas_fb.jpg",
+  "ingredients": [
+    "2 latas (15 onzas) de frijoles pintos, escurridos y enjuagados",
+    "1/2 taza de salsa",
+    "1 1/2 taza de maíz cocido (fresco o congelado o una lata de 15 onzas escurrida)",
+    "1/2 taza de chile verde picado (una lata de 4 onzas)",
+    "2 dientes de ajo, muy finamente picados, o 1/2 cucharadita de ajo en polvo",
+    "1 1/2 taza de queso rallado",
+    "8 tortillas de harina de trigo integral (10 pulgadas) o 12 tortillas de maíz (6 pulgadas)",
+    "1 lata (15 onzas) de salsa para enchiladas"
+  ],
+  "instructions": [
+    "Precaliente el horno a 350 °F. Engrase ligeramente con aceite líquido o en espray una bandeja de hornear de 9 x 13 pulgadas.",
+    "Mezcle los frijoles, la salsa, los chiles, el ajo y la mitad del queso en un recipiente hondo.",
+    "Caliente cada tortilla en una sartén y déjelas en un plato.",
+    "Con una cuchara ponga cerca de 1/2 taza de la mezcla de frijoles en cada tortilla.",
+    "Enrolle la tortilla y póngala con el borde hacia abajo en la bandeja para hornear.",
+    "Vierta la salsa de enchilada sobre las tortillas y cúbralas con el queso que le sobró.",
+    "Hornee de 15 a 20 minutos, o hasta que estén calientes.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "d2ff0679c30971e1aabd50ed55c038f386fdc27b96e20ba7d88bf1b4210440e9",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "enchiladas-faciles-con-queso",
+  "title": "Enchiladas fáciles con queso",
+  "url": "https://medlineplus.gov/spanish/recetas/enchiladas-faciles-con-queso/"
+}

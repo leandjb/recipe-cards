@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 31,
+  "cookMinutes": 0,
+  "description": "Las fresas, granola, arándanos y el yogur se colocan en capas para un parfait sano y refrescante de fruta que puede disfrutarse como desayuno, refrigerio o postre.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_berryblastoff_fb.jpg",
+  "ingredients": [
+    "1 taza de fresas",
+    "1 taza de granola baja en grasa",
+    "1 taza de arándanos u otra fruta",
+    "1 taza de yogur natural bajo en grasa"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Divida las fresas en 4 vasos",
+    "Espolvoree 1/4 de taza de granola sobre las fresas en cada vaso.",
+    "Divida los arándanos y colóquelos encima de la granola",
+    "Con una cuchara, coloque un 1/4 de taza de yogur sobre los arándanos",
+    "Disfrute inmediatamente",
+    "Refrigere las sobras en las siguientes 2 horas"
+  ],
+  "mealTypes": [
+    "breakfast",
+    "snack"
+  ],
+  "photoSha256": "26ebd9130e2b8d566229e1f1038306a11b184d406b005df23f7d4f10f80ee9c9",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "parfait-de-arandanos",
+  "title": "Parfait de arándanos",
+  "url": "https://medlineplus.gov/spanish/recetas/parfait-de-arandanos/"
+}

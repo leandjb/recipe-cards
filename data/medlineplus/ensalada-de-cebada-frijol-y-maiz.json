@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 45,
+  "description": "¿Busca una ensalada saludable a base de granos para sus comidas semanales? Esta ensalada de cebada, frijoles y maíz es una guarnición abundante con bastante color y sabor.",
+  "diets": [
+    "vegetarian",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_barleybeanandcornsalad_fb.jpg",
+  "ingredients": [
+    "2 tazas de cebada cocida (al final de esta receta encontrará las instrucciones para cocinar la cebada)",
+    "1 lata (15 onzas) de frijoles 'kidney' (rojos), escurridos y enjuagados",
+    "1 taza de maíz (enlatado y escurrido, congelado o recién cocinado)",
+    "1 pimiento dulce rojo grande, sin semillas y finamente picado",
+    "1/2 taza de apio cortado",
+    "1/4 taza de cebollín cortado",
+    "1 diente de ajo, finamente picado o 1/4 cucharadita de ajo en polvo",
+    "1/4 taza de jugo fresco de limón verde o amarillo",
+    "2 cucharadas de aceite",
+    "Sal y pimienta al gusto",
+    "Cilantro o ramas de perejil fresco, para adornar (si lo desea)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En un recipiente grande, mezcle la cebada con los demás ingredientes, excepto el cilantro o el perejil",
+    "Cubra la mezcla y déjela enfriar por varias horas o durante la noche, para que los sabores se mezclen.",
+    "Si lo desea, adorne con cilantro o las ramas de perejil, y sirva.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "6bae55473d1f3d732259cdf12522b396867cdc6981fddf669fefcc70b6b91803",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "ensalada-de-cebada-frijol-y-maiz",
+  "title": "Ensalada de cebada, frijol y maíz",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-cebada-frijol-y-maiz/"
+}

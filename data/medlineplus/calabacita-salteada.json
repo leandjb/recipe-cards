@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 3,
+  "cookMinutes": 10,
+  "description": "Esta receta de calabacita salteada es rápida y fácil, y le entrega sabor a cualquier comida. Use aceite vegetal para hacer de esta calabaza de verano una guarnición baja en grasa y sin lácteos.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_sauteedzucchini_fb.jpg",
+  "ingredients": [
+    "2 calabacitas mediana",
+    "2 cucharaditas de aceite vegetal",
+    "1 diente de ajo (finamente picado o 1/4 de cucharadita de ajo en polvo)",
+    "1/8 cucharadita de sal y pimienta",
+    "1/4 cucharadita de orégano (opcional)"
+  ],
+  "instructions": [
+    "Lave la calabacita y córtela en pedazos redondos o tiras de 1/4 de pulgada de grosor.",
+    "En una sartén mediana, caliente el aceite sobre fuego medio alto (350 °F en una sartén eléctrica).",
+    "Añada el ajo y la calabacita, luego espolvoree sal, pimienta y orégano, si lo desea. Cocine, revolviendo ocasionalmente hasta que la calabacita quede blanda, por unos 5 a 7 minutos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "d094000859078fe6cf95fa165495e2cfd8391234f0f4c957bf04c847f1e13436",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "calabacita-salteada",
+  "title": "Calabacita salteada",
+  "url": "https://medlineplus.gov/spanish/recetas/calabacita-salteada/"
+}

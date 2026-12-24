@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 25,
+  "cookMinutes": 40,
+  "description": "Esta receta de verduras y carne a la sartén es una comida completa con un rico sabor mexicano. Las verduras, carne molida (o frijoles) y arroz hacen de este plato una cena saludable y fácil de limpiar.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_mexicanvegetableandbeefskilletmeal_fb.jpg",
+  "ingredients": [
+    "1/2 libra de carne molida de res baja en grasa (15% de grasa)",
+    "3/4 taza de cebolla picada (3/4 cebolla mediana)",
+    "1 taza de arroz blanco, crudo",
+    "1 lata de tomate, picado (o unos 2 tomates medianos frescos)",
+    "1 1/2 taza de vegetales frescos, congelados o enlatados, picados (pruebe uno o más pimientos morrones verde, brócolis, maíz y coliflor)",
+    "1 3/4 taza de agua",
+    "1 1/2 cucharadita de chile en polvo",
+    "1 cucharada de orégano",
+    "1 cucharadita de sal",
+    "1/2 taza de queso rallado (unas 2 onzas)"
+  ],
+  "instructions": [
+    "Dore la carne en una sartén grande sobre fuego medio-alto (350 °F en una sartén eléctrica). Escurra la grasa.",
+    "Agregue la cebolla, revolviendo de 3 a 5 minutos hasta que los vegetales estén tiernos.",
+    "Añada el tomate, los vegetales, el arroz, el agua y los condimentos. Mezcle y póngalo a hervir.",
+    "Reduzca a calor medio-bajo, cubra y deje a fuego lento por 20 minutos. Añada más agua si es necesario.",
+    "Agregue el queso y sirva.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "dc3c2db087ef62f3ea215042acb57e3b735b016b12e6de76b153ce05f7be7026",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "vegetales-con-carne-a-la-sarten-al-estilo-mexicano",
+  "title": "Vegetales con carne a la sartén al estilo mexicano",
+  "url": "https://medlineplus.gov/spanish/recetas/vegetales-con-carne-a-la-sarten-al-estilo-mexicano/"
+}

@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 15,
+  "cookMinutes": 15,
+  "description": "Las remolachas son una buena fuente de riboflavina (vitamina B2), la que ayuda a producir glóbulos rojos saludables. ¡Pruebe esta receta de remolacha tropical hoy!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_tropicalbeets_fb.jpg",
+  "ingredients": [
+    "2 cucharadas de azúcar morena",
+    "1 cucharada de maicena",
+    "1/4 cucharadita de sal",
+    "1 lata (8.75 onzas) de piña en trozos 100% en almíbar",
+    "1 cucharada de margarina o mantequilla",
+    "1 lata (15 onzas) de remolachas (betabeles) en rodajas, escurrido o 6 remolachas (de 2 pulgadas de diámetro) frescas cocidas y cortadas en rodajas"
+  ],
+  "instructions": [
+    "En una cacerola pequeña mezcle el azúcar, maicena y la sal. Añada los trozos de piña con el almíbar.",
+    "Cocine a fuego medio hasta que la mezcla hierva y se espese, revolviendo ocasionalmente.",
+    "Añada la margarina o mantequilla y las remolachas. Cocine por unos 5 minutos hasta que queden completamente cocidos. Sirva caliente o frío.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "589647449730e28399fdd3d5fae17ee967c8c42dd0697fd8f6e04d6c6c812852",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "remolachas-tropicales",
+  "title": "Remolachas tropicales",
+  "url": "https://medlineplus.gov/spanish/recetas/remolachas-tropicales/"
+}

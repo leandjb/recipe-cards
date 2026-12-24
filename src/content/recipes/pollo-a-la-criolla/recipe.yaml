@@ -1,0 +1,94 @@
+title: Pollo a la criolla
+summary: Pollo guisado en tomate, pimentón, apio y cebolla, con albahaca y perejil.
+photo:
+  file: ./photo.jpg
+  alt: Trozos de pechuga de pollo en salsa roja con pimentón, apio y cebolla en una sartén.
+  source: https://medlineplus.gov/images/recipe_chickencreole_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - spicy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: pollo
+    quantity: 45
+    unit: g
+    name: pechuga de pollo sin hueso y sin piel
+    household: 2 trozos pequeños
+  - id: tomate
+    quantity: 41
+    unit: g
+    name: tomate en trozos con su jugo
+    household: 3 cucharadas
+  - id: salsa
+    quantity: 24
+    unit: ml
+    name: salsa de chile
+    household: 1 cucharada y media
+  - id: pimenton
+    quantity: 0.25
+    unit: unit
+    name: pimentón verde picado
+  - id: apio
+    quantity: 0.25
+    unit: unit
+    name: tallo de apio picado
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla pequeña picada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: hierbas
+    unit: pinch
+    name: albahaca seca, perejil seco y pimienta cayena
+steps:
+  - text: Caliente una sartén a fuego medio alto con el aceite. Agregue el pollo y cocínelo hasta que no esté rosado al cortarlo.
+    minutes: 6
+    uses:
+      - aceite
+      - pollo
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Baje el fuego a medio. Agregue el tomate con su jugo y el resto de los ingredientes.
+    uses:
+      - tomate
+      - salsa
+      - pimenton
+      - apio
+      - cebolla
+      - ajo
+      - hierbas
+  - text: Deje que hierva y baje a fuego lento. Tape y cocine. Sirva caliente.
+    minutes: 12
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pollo-a-la-criolla/
+  retrievedAt: 2026-12-24

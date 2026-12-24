@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 15,
+  "cookMinutes": 0,
+  "description": "Esta ensalada vegana baja en grasa es fácil de hacer y ¡no tiene mucho vinagre! Combine cuatro latas de cualquier tipo de frijoles con sus verduras favoritas de temporada.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_beansalad_fb.jpg",
+  "ingredients": [
+    "1/4 taza de vinagre",
+    "1/4 taza de azúcar",
+    "2 cucharadas de aceite vegetal",
+    "1/4 de taza de sal y pimienta (opcional)",
+    "4 tazas (15 onzas cada una) de ejotes, escurridos y enjuagados (pruebe una mezcla de cualquier tipo)",
+    "2 tazas de verduras picadas (pruebe una mezcla, como cebolla, zanahoria, apio, chile morrón)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En un tazón, mezcle el vinagre, azúcar y aceite. Agregue sal y pimienta, si lo desea.",
+    "Agregue los ejotes y verduras y mezcle suavemente para cubrir. Tape y refrigere hasta que esté por servir. Para que tenga más sabor, prepare con un día de anticipación.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "9997ddea027da37d53f007eb4891f9ebcfe06ac185ef867bd8eb764d717698a7",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 13,
+  "slug": "ensalada-de-ejotes",
+  "title": "Ensalada de ejotes",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-ejotes/"
+}

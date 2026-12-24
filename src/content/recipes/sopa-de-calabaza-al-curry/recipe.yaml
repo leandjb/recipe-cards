@@ -1,0 +1,103 @@
+title: Sopa de calabaza al curry
+summary: Sopa cremosa de calabaza con champiñones, curry y nuez moscada.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa de calabaza color naranja, con cebollín picado encima.
+  source: https://medlineplus.gov/images/recipe_curriedpumpkinsoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - spiced
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - soup
+diets:
+  - vegetarian
+  - low-carb
+ingredients:
+  - id: champinones
+    quantity: 28
+    unit: g
+    name: champiñones frescos en tajadas
+    household: un cuarto de taza
+  - id: cebolla
+    quantity: 10
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: margarina
+    quantity: 3.5
+    unit: g
+    name: margarina
+    household: media cucharadita
+  - id: harina
+    quantity: 2
+    unit: g
+    name: harina de trigo
+    household: media cucharadita
+  - id: curry
+    unit: pinch
+    name: curry en polvo
+  - id: caldo
+    quantity: 90
+    unit: ml
+    name: caldo de verduras
+    household: un tercio de taza
+  - id: calabaza
+    quantity: 53
+    unit: g
+    name: calabaza cocida o enlatada
+    household: un cuarto de taza
+  - id: leche
+    quantity: 44
+    unit: ml
+    name: leche evaporada
+    household: 3 cucharadas
+  - id: miel
+    quantity: 2
+    unit: ml
+    name: miel
+    household: media cucharadita
+  - id: condimentos
+    unit: pinch
+    name: sal, pimienta y nuez moscada
+  - id: cebollin
+    unit: to-taste
+    name: cebollín fresco o deshidratado
+    preparation: opcional
+steps:
+  - text: En una olla sofría los champiñones y la cebolla en la margarina hasta que estén blandos. Revuelva con la harina y el curry. Añada el caldo poco a poco.
+    minutes: 5
+    uses:
+      - champinones
+      - cebolla
+      - margarina
+      - harina
+      - curry
+      - caldo
+  - text: Deje que hierva, cocine y mezcle hasta que espese.
+    minutes: 2
+  - text: Añada la calabaza, la leche, la miel y los condimentos. Caliente bien. Adorne con cebollín si quiere.
+    uses:
+      - calabaza
+      - leche
+      - miel
+      - condimentos
+      - cebollin
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-calabaza-al-curry/
+  retrievedAt: 2026-12-24

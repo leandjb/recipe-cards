@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 20,
+  "description": "¿Quiere preparar su plato mexicano vegetariano favorito en casa? Pruebe estas enchiladas de espinacas y frijoles negros. ¡Receta de salsa para enchiladas incluida!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_spinachandblackbeanenchiladas_fb.jpg",
+  "ingredients": [
+    "1 paquete (10 onzas) de espinacas congeladas (descongeladas)",
+    "1 lata (15 onzas) de frijoles negros, escurridos y enjuagados",
+    "1 1/2 taza de maíz (congelado y descongelado o enlatado y escurrido)",
+    "3 cebollines cortados en rebanadas finas",
+    "1/3 taza de cilantro picado",
+    "2 tazas de queso mozzarella rallado",
+    "1 lata (28 onzas) de salsa para enchiladas (aproximadamente 3 tazas)",
+    "8 tortillas de harina integrales (7-8 pulgadas de diámetro)"
+  ],
+  "instructions": [
+    "Precaliente el horno a 375 °F.",
+    "Escurra todo el exceso de humedad de las espinacas descongeladas.",
+    "En un tazón grande, mezcle las espinacas, los frijoles, el maíz, las cebollas verdes, el cilantro y 1 1/2 tazas de queso.",
+    "Rocíe ligeramente una bandeja para hornear de 9x13 pulgadas y agregue una pequeña cantidad de salsa de enchilada para cubrir el fondo del recipiente.",
+    "Rellene las tortillas con la mezcla de espinacas. Enrolle la tortilla y colóquela con el borde hacia abajo en la bandeja para hornear.",
+    "Vierta la salsa restante sobre las enchiladas y esparza 1/2 taza de queso restante encima.",
+    "Cocine en el horno por 20 minutos, o hasta que las enchiladas estén completamente cocidas y observe burbujas en el queso. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "eddec4177a386319b484d7f43643cb167dae2fde5edbb76b2863d7470fc7426b",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "enchiladas-de-espinacas-y-frijoles-negros",
+  "title": "Enchiladas de espinacas y frijoles negros",
+  "url": "https://medlineplus.gov/spanish/recetas/enchiladas-de-espinacas-y-frijoles-negros/"
+}

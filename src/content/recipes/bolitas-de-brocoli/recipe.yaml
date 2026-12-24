@@ -1,0 +1,97 @@
+title: Bolitas de brócoli
+summary: Bolitas horneadas de brócoli con queso cheddar, crocantes por fuera.
+photo:
+  file: ./photo.jpg
+  alt: Bolitas doradas de brócoli y queso sobre una bandeja, con el queso burbujeando.
+  source: https://medlineplus.gov/images/recipe_broccopoppers_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+  - toasted
+times:
+  prepMinutes: 20
+  cookMinutes: 15
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 10
+    text: Cocine las bolitas en la freidora de aire a 180 °C hasta que estén doradas.
+mealTypes:
+  - snack
+  - side
+diets:
+  - vegetarian
+  - low-fat
+  - low-carb
+ingredients:
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso cheddar
+    household: 2 cucharadas
+    preparation: rallado
+  - id: huevo
+    quantity: 25
+    unit: ml
+    name: huevo batido
+    household: 1 cucharada y media
+  - id: miga
+    quantity: 14
+    unit: g
+    name: miga de pan seco
+    household: 2 cucharadas
+  - id: harina
+    quantity: 2
+    unit: g
+    name: harina de trigo
+    household: media cucharadita
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: brocoli
+    quantity: 85
+    unit: g
+    name: brócoli descongelado y seco
+    household: media taza
+    preparation: picado muy fino
+steps:
+  - text: Precaliente el horno a 190 °C. Engrase un poquito una bandeja para hornear.
+  - text: En un tazón, mezcle el queso, el huevo, la miga de pan, la harina, el ajo, la sal y la pimienta.
+    uses:
+      - queso
+      - huevo
+      - miga
+      - harina
+      - ajo
+      - sal
+      - pimienta
+  - text: Agregue el brócoli y revuelva hasta que todo quede parejo.
+    uses:
+      - brocoli
+  - text: Forme bolitas de una cucharada y póngalas en la bandeja, separadas entre sí.
+  - text: Hornéelas hasta que estén doradas y el queso burbujee.
+    minutes: 15
+  - text: Déjelas reposar un par de minutos antes de despegarlas de la bandeja.
+notes:
+  - type: grandma-secret
+    text: Seque muy bien el brócoli con un trapo limpio. Si queda mojado, las bolitas se desarman.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/bolitas-de-brocoli/
+  retrievedAt: 2026-12-24

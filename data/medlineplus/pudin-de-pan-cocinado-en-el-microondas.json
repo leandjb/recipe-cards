@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 31,
+  "cookMinutes": 10,
+  "description": "¿Puedes hacer pudín de pan en el microondas? ¡Sí! Prueba esta receta fácil y rápida para un postre delicioso que encantará a todos. ¡Se convertirá en un clásico!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_breadpuddinginthemicrowave_fb.jpg",
+  "ingredients": [
+    "1 cucharada de mantequilla o margarina",
+    "3 rebanadas de pan integral",
+    "1/2 taza de azúcar morena",
+    "1/2 taza de pasas",
+    "3 huevos, ligeramente batidos",
+    "1 1/4 taza de leche sin grasa o del 1%",
+    "1 cucharadita de canela",
+    "1/4 cucharadita de sal",
+    "1 cucharadita de vainilla"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Unte mantequilla en el pan y córtelo en cubitos.",
+    "Combine los cubitos de pan con el azúcar moreno y las pasas en un recipiente para microondas de un cuarto. Coloque a un lado.",
+    "En un tazón para microondas o una taza para medir, mezcle los huevos, la leche, la canela, sal y vainilla.",
+    "Caliente en el microondas a temperatura alta de 2 a 3 minutos hasta que esté caliente, pero no hirviendo.",
+    "Vierta la mezcla de pan y mezcle ligeramente.",
+    "Caliente en el microondas el tazón descubierto a temperatura media (50%) durante 5 a 8 minutos, o hasta que los bordes estén firmes y el centro esté casi completamente cocido.",
+    "Deje reposar el pudín por 10 minutos antes de servir.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "603f11bc56b978c07fccb41c08984b50d00e3d3712bc4636149b3ff34e1385a1",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "pudin-de-pan-cocinado-en-el-microondas",
+  "title": "Pudín de pan cocinado en microondas",
+  "url": "https://medlineplus.gov/spanish/recetas/pudin-de-pan-cocinado-en-el-microondas/"
+}

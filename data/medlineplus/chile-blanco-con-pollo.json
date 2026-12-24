@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 32,
+  "cookMinutes": 30,
+  "description": "Para algo diferente, pruebe esta receta de chile blanco con pollo. Los frijoles, pechuga de pollo y caldo cremoso hacen de esta receta una gran alternativa al chile tradicional.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_whitechickenchili_fb.jpg",
+  "ingredients": [
+    "1 cucharada de aceite",
+    "1 libra de pechugas de pollo, deshuesadas y sin pellejo cortados del tamaño de un bocado",
+    "1 cebolla mediana picada",
+    "1 1/2 cucharadita de ajo en polvo o 6 dientes de ajo",
+    "2 latas (15-1/2 onzas) de frijoles blancos",
+    "2 tazas (14-1/2 onzas) de consomé de pollo",
+    "2 latas (4 onzas cada una) de chiles verdes no picosos, bien picados",
+    "1 cucharadita de comino molido",
+    "1 cucharadita de hojas de orégano secas",
+    "1/2 cucharadita de pimienta",
+    "1/4 cucharadita de chile rojo o tipo 'cayena'",
+    "1 taza (8 onzas) de crema agria",
+    "1/2 taza de leche descremada o baja en grasa"
+  ],
+  "instructions": [
+    "Caliente el aceite en una cacerola grande; sofría el pollo, la cebolla y el ajo hasta que el pollo quede blanco.",
+    "Añada los frijoles, el caldo, los chiles y los condimentos.",
+    "Caliente hasta que hierva. Baje el fuego y cocine a fuego lento, sin tapar, por 30 minutos.",
+    "Retire del fuego y agregue la crema agria y la leche.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "2b781e623a3e98fbbaff679da00c0563b4220efcc054c0d61f08bcea1b721432",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "chile-blanco-con-pollo",
+  "title": "Chile blanco con pollo",
+  "url": "https://medlineplus.gov/spanish/recetas/chile-blanco-con-pollo/"
+}

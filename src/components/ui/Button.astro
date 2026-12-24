@@ -1,0 +1,98 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import Icon from './Icon.astro';
+
+type Props = Omit<HTMLAttributes<'button'>, 'type'> & {
+  variant?: 'primary' | 'secondary';
+  // A destination renders a link; without it the component renders a native button.
+  href?: string | undefined;
+  type?: 'button' | 'submit';
+  disabled?: boolean;
+  // Decorative icon name from src/assets/icons/, shown before the label.
+  icon?: string | undefined;
+};
+
+const {
+  variant = 'secondary',
+  href,
+  type = 'button',
+  disabled = false,
+  icon,
+  class: className,
+  ...attributes
+} = Astro.props;
+
+const label = Astro.slots.has('default') ? (await Astro.slots.render('default')).trim() : '';
+if (label === '') {
+  throw new Error('Button needs a visible text label in its default slot');
+}
+
+const classes = ['button', `button--${variant}`, className];
+---
+
+{href === undefined ? (
+  <button class:list={classes} type={type} disabled={disabled} {...attributes}>
+    {icon !== undefined && <Icon name={icon} />}
+    <span class="button__label" set:html={label} />
+  </button>
+) : (
+  <a
+    class:list={classes}
+    href={disabled ? undefined : href}
+    aria-disabled={disabled ? 'true' : undefined}
+    {...(attributes as HTMLAttributes<'a'>)}
+  >
+    {icon !== undefined && <Icon name={icon} />}
+    <span class="button__label" set:html={label} />
+  </a>
+)}
+
+<style>
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+    min-block-size: var(--size-touch-min);
+    min-inline-size: var(--size-touch-min);
+    padding: var(--space-xs) var(--space-l);
+    font: inherit;
+    font-weight: var(--font-weight-bold);
+    line-height: var(--font-line-height-heading);
+    text-align: center;
+    text-decoration: none;
+    border: var(--size-border-width) solid transparent;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    transition: background-color var(--motion-duration);
+  }
+
+  .button--primary {
+    min-block-size: var(--size-control-primary);
+    color: var(--color-on-accent);
+    background-color: var(--color-accent);
+  }
+
+  .button--primary:hover,
+  .button--primary:focus-visible {
+    text-decoration: underline;
+  }
+
+  .button--secondary {
+    color: var(--color-text);
+    background-color: var(--color-page);
+    border-color: var(--color-border);
+  }
+
+  .button--secondary:hover,
+  .button--secondary:focus-visible {
+    background-color: var(--color-surface);
+  }
+
+  .button:disabled,
+  .button[aria-disabled='true'] {
+    cursor: not-allowed;
+    opacity: 0.55;
+    text-decoration: none;
+  }
+</style>

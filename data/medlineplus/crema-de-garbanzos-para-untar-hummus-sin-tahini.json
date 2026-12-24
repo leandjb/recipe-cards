@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 0,
+  "description": "¡Es fácil hacer crema de garbanzos para untar en casa! En solo 5 minutos puede preparar esta receta con ingredientes comunes como alternativa al hummus tradicional. ¡No necesita tahini!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_hummusnotahini_fb.jpg",
+  "ingredients": [
+    "1 lata (15 onzas) de garbanzos, enjuagados y escurridos",
+    "2 cucharadas de jugo de limón (fresco o envasado)",
+    "2 cucharaditas de aceite vegetal",
+    "1/2 taza de yogur sin grasa sin sabor",
+    "1 diente de ajo o 1/4 de cucharadita de ajo en polvo",
+    "1/4 cucharadita de pimienta",
+    "1/2 cucharadita de comino molido"
+  ],
+  "instructions": [
+    "Ponga todos los ingredientes en una licuadora.",
+    "Mezcle hasta conseguir la consistencia deseada (más tiempo para una salsa suave, menos tiempo para una salsa gruesa).",
+    "Si la crema de garbanzos para untar está demasiado espesa, añada 2 cucharaditas de agua.",
+    "Refrigere las sobras dentro de las siguientes 2 horas.",
+    "Otra forma de hacer la crema de garbanzos para untar:",
+    "Ponga los garbanzos en un plato grande. Aplástelos bien con un tenedor hasta que tengan la consistencia deseada.",
+    "Mezcle con los otros ingredientes en un tazón pequeño.",
+    "Si la crema de garbanzos para untar está demasiado espesa, añada 2 cucharaditas de agua.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "sauce"
+  ],
+  "photoSha256": "b1d8a837a479d8ac5f89732fe282aef05175d34d73141df166db4d0e8f029629",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "crema-de-garbanzos-para-untar-hummus-sin-tahini",
+  "title": "Crema de garbanzos para untar (Hummus sin tahini)",
+  "url": "https://medlineplus.gov/spanish/recetas/crema-de-garbanzos-para-untar-hummus-sin-tahini/"
+}

@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 31,
+  "cookMinutes": 15,
+  "description": "Mezcle una variedad de verduras con carne molida en una sartén para hacer esta pasta de ramen con carne de res. ¡Una comida rápida, fácil y sin lácteos en una sola olla!",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_garlicgingerramenwithbeef_fb.jpg",
+  "ingredients": [
+    "1/2 libra de carne molida de res, baja en grasa (15% de grasa)",
+    "2 tazas de agua",
+    "2 paquetes (3 onzas cada uno) de pasta estilo ramen instantánea sabor a salsa de soja, partida en pequeños trozos",
+    "16 onzas de vegetales al estilo asiático congelados, u otras verduras congeladas",
+    "2 cebollines cortados finamente",
+    "1 cucharada de jengibre fresco finamente picado o 1/4 de cucharadita de jengibre en polvo",
+    "2 dientes de ajo picado muy finamente o 1/2 cucharadita de ajo en polvo"
+  ],
+  "instructions": [
+    "En una sartén grande dore la carne y cocine a fuego medio alto (350 °F en una sartén eléctrica) hasta que el interior de la carne ya no esté de color rosado. Escurra la grasa.",
+    "Añada 2 tazas de agua y un solo paquete de sazón de la pasta 'ramen' a la carne. Mezcle bien.",
+    "Agregue los vegetales congelados, cebollines, el jengibre y el ajo y ponga a cocinar a fuego alto hasta que hierva.",
+    "Añada la pasta, baje el calor a fuego lento y deje reposar de 3 a 5 minutos hasta que los vegetales estén tiernos, revolviendo ocasionalmente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "bf90eea9f961a8c17da246332efbcb4239bc28576ae6d28be11ff7d794cd464e",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "pasta-ramen-con-carne-de-res",
+  "title": "Pasta ramen con carne de res",
+  "url": "https://medlineplus.gov/spanish/recetas/pasta-ramen-con-carne-de-res/"
+}

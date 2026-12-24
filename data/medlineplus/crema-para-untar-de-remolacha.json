@@ -1,0 +1,33 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 3,
+  "cookMinutes": 0,
+  "description": "Pruebe esta salsa de remolacha (betarraga) fresca con pita o palitos de verduras. El color rojo brillante de la remolacha animará cualquier mesa.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_beetdip_fb.jpg",
+  "ingredients": [
+    "2 latas (14 onzas cada una) de remolachas (betabeles o betarragas), escurridas o 12 (2 pulgadas ronda) cocidas frescas",
+    "1/4 taza de jugo de limón",
+    "2 dientes de ajo finamente picados o 1/2 cucharadita de ajo en polvo",
+    "2 cucharaditas de comino",
+    "1/4 cucharadita de sal y pimienta",
+    "2 cucharaditas de tahini de sésamo (opcional)"
+  ],
+  "instructions": [
+    "En una licuadora o procesadora de alimentos, mezcle los betabeles, jugo de limón, ajo, comino, sal, pimienta y tahini, si desea. Licue hasta que quede sin grumos. Para una consistencia menos espesa, añada 1 a 2 cucharadas de agua o jugo de betarraga.",
+    "Cubra y guarde en un recipiente tapado en el refrigerador hasta servirla.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "sauce"
+  ],
+  "photoSha256": "6f576a1ab141e2b9d9887b242704bf3af76bb74e66170bd42cbf6a4a98ea66ed",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "crema-para-untar-de-remolacha",
+  "title": "Crema para untar de remolacha",
+  "url": "https://medlineplus.gov/spanish/recetas/crema-para-untar-de-remolacha/"
+}

@@ -1,0 +1,84 @@
+title: Apio de campo y zanahorias al horno
+summary: Chirivía y zanahoria asadas hasta caramelizarse, con ajo y pimienta.
+photo:
+  file: ./photo.jpg
+  alt: Bastones de chirivía y zanahoria asados y dorados sobre una bandeja para hornear.
+  source: https://medlineplus.gov/images/recipe_roastedparsnipsandcarrots_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - earthy
+  - toasted
+times:
+  prepMinutes: 5
+  cookMinutes: 30
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 15
+    text: Ase las verduras en la freidora de aire a 190 °C y sacúdalas a la mitad del tiempo.
+mealTypes:
+  - snack
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: chirivia
+    quantity: 57
+    unit: g
+    name: chirivía pelada
+    household: 1 chirivía pequeña
+  - id: zanahoria
+    quantity: 57
+    unit: g
+    name: zanahoria pelada
+    household: 1 zanahoria mediana
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite de oliva o vegetal
+    household: media cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra
+steps:
+  - text: Precaliente el horno a 200 °C.
+  - text: Corte la chirivía y la zanahoria en bastones del mismo tamaño, para que se asen parejo.
+    uses:
+      - chirivia
+      - zanahoria
+  - text: Revuelva las verduras con el aceite, la sal, el ajo y la pimienta en un tazón.
+    uses:
+      - chirivia
+      - zanahoria
+      - aceite
+      - sal
+      - ajo
+      - pimienta
+  - text: Extiéndalas en una sola capa sobre una bandeja forrada con papel aluminio.
+  - text: Hornéelas hasta que estén doradas y caramelizadas. Revuélvalas a la mitad del tiempo.
+    minutes: 25
+notes:
+  - type: grandma-secret
+    text: No llene la bandeja. Si las verduras quedan apretadas, se cocinan al vapor y no se doran.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/apio-de-campo-y-zanahorias-al-horno/
+  retrievedAt: 2026-12-24

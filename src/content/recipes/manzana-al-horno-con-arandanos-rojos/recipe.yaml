@@ -1,0 +1,76 @@
+title: Manzana al horno con arándanos rojos
+summary: Una manzana rellena de arándanos rojos y azúcar morena, ablandada en el microondas.
+photo:
+  file: ./photo.jpg
+  alt: Manzana entera ablandada, con el centro relleno de arándanos rojos y canela.
+  source: https://medlineplus.gov/images/recipe_bakedappleandcranberries_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 5
+methods:
+  - microwaved
+alternatives:
+  - replaces: microwaved
+    method: oven-baked
+    minutes: 30
+    text: Hornee la manzana tapada con papel aluminio a 180 °C hasta que esté blanda.
+mealTypes:
+  - breakfast
+  - dessert
+diets:
+  - gluten-free
+  - low-sodium
+ingredients:
+  - id: manzana
+    quantity: 1
+    unit: unit
+    name: manzana
+  - id: canela
+    unit: to-taste
+    name: canela en polvo
+  - id: arandanos
+    quantity: 8
+    unit: g
+    name: arándanos rojos secos
+    household: 1 cucharada
+  - id: azucar
+    quantity: 4
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: margarina
+    quantity: 2.5
+    unit: g
+    name: margarina
+    household: media cucharadita
+steps:
+  - text: Lave la manzana y sáquele el corazón por arriba, sin atravesar el fondo. Pele un poquito de cáscara alrededor del hueco.
+    uses:
+      - manzana
+  - text: Póngala en un plato para microondas y espolvoree canela por encima y dentro del hueco.
+    uses:
+      - canela
+  - text: Rellene el centro con los arándanos y cúbralos con el azúcar y la margarina.
+    uses:
+      - arandanos
+      - azucar
+      - margarina
+  - text: Tápela sin apretar con papel encerado y cocínela a temperatura alta hasta que se deje pinchar con un tenedor. Déjela enfriar un poco.
+    minutes: 3
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/manzana-al-horno-con-arandanos-rojos/
+  retrievedAt: 2026-12-24

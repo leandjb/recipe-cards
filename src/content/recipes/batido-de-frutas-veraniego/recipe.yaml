@@ -1,0 +1,71 @@
+title: Batido de frutas veraniego
+summary: Un batido de yogur con fresa, piña y banano, frío y espeso como un postre.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con batido rosado y espeso de fresa, piña y banano, con una fresa en el borde.
+  source: https://medlineplus.gov/images/recipe_summerbreezesmoothie_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - dairy
+  - cooling
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+ingredients:
+  - id: yogur
+    quantity: 82
+    unit: g
+    name: yogur natural descremado
+    household: un tercio de taza
+  - id: fresas
+    quantity: 2
+    unit: unit
+    name: fresas medianas
+  - id: pina
+    quantity: 82
+    unit: g
+    name: piña en su jugo
+    household: un tercio de taza
+    preparation: triturada
+  - id: banano
+    quantity: 39
+    unit: g
+    name: banano
+    household: un tercio de banano mediano
+  - id: vainilla
+    quantity: 1.5
+    unit: ml
+    name: esencia de vainilla
+    household: un cuarto de cucharadita
+  - id: hielo
+    quantity: 1
+    unit: unit
+    name: cubito de hielo
+steps:
+  - text: Ponga todo en la licuadora y licúe hasta que quede espeso y sin trozos.
+    uses:
+      - yogur
+      - fresas
+      - pina
+      - banano
+      - vainilla
+      - hielo
+  - text: Sírvalo en un vaso frío.
+notes:
+  - type: storage
+    text: Tómelo recién hecho. Si sobra, guárdelo en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/batido-de-frutas-veraniego/
+  retrievedAt: 2026-12-24

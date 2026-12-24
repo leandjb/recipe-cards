@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 22,
+  "cookMinutes": 0,
+  "description": "Esta receta de delicia cremosa de naranja tiene sólo 3 ingredientes. Es una bebida fría, refrescante y llena de vitamina C, calcio, y proteína. ¡No necesita licuadora!",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_orangedelight_fb.jpg",
+  "ingredients": [
+    "4 tazas de leche del 1% o sin grasa",
+    "6 onzas de jugo de naranja congelado (alrededor de 3/4 taza)",
+    "1 cucharada de vainilla"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Coloque todos los ingredientes en la licuadora y tape bien.",
+    "Licue por alrededor de 30 segundos o hasta que esté suave. Sirva y disfrute.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "snack",
+    "drink"
+  ],
+  "photoSha256": "adf84d24d880939180549c95c7d3cdb66e1578db7f7145265f114d4f063efe02",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "licuado-de-naranja",
+  "title": "Licuado de naranja",
+  "url": "https://medlineplus.gov/spanish/recetas/licuado-de-naranja/"
+}

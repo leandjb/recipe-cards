@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 13,
+  "cookMinutes": 10,
+  "description": "Los puerros y manzanas salteados son una combinación única y sabrosa. El vinagre y la miel son los complementos perfectos para una guarnición ácida y dulce.",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_sauteedleeksandapples_fb.jpg",
+  "ingredients": [
+    "1 puerro mediano, picado (unas 3 tazas)",
+    "2 cucharaditas de aceite vegetal",
+    "2 manzanas medianas picadas (sin el corazón)",
+    "1 cucharada de miel de abeja",
+    "1 cucharadita de vinagre",
+    "1/4 cucharadita de sal y pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Saltee los puerros en aceite en una sartén mediana sobre fuego medio, revolviendo ocasionalmente hasta que los puerros estén suaves (por unos 5 minutos).",
+    "Agregue las manzanas y continúe cocinando, revolviendo frecuentemente, hasta que las manzanas empiecen a suavizar (unos 3 minutos).",
+    "Sáquela del fuego. Añada la miel, el vinagre, la sal y pimienta. Revuelva suavemente para combinar todos los ingredientes. Sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "f44371c1b2e406274e4b4fe8b63ed2070ece61d2b96362c295e6fad51782f833",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "puerros-y-manzanas-salteados",
+  "title": "Puerros y manzanas salteados",
+  "url": "https://medlineplus.gov/spanish/recetas/puerros-y-manzanas-salteados/"
+}

@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 7,
+  "cookMinutes": 0,
+  "description": "Esta ensalada verde con arvejas usa un sabroso queso feta y un aderezo ligero. Use chícharos congelados o enlatados cuando los frescos no estén en temporada.",
+  "diets": [
+    "vegetarian",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_greensaladwithpeas_fb.jpg",
+  "ingredients": [
+    "1 taza de arvejas (chícharos) frescas, congeladas o enlatadas",
+    "6 tazas de hortalizas verdes, cortadas en trozos del tamaño de un bocado",
+    "1/2 taza de pepinos picados",
+    "1/2 taza de aderezo para ensalada, bajo en grasa",
+    "1/2 taza de queso feta, bajo en grasa"
+  ],
+  "instructions": [
+    "Descongele y escurra las arvejas (chícharos) congeladas o enlatadas.",
+    "Mezcle las arvejas, las hortalizas verdes y el pepino en una ensaladera grande.",
+    "Añada el aderezo justo antes de servir. Revuelva para mezclar bien. Esparza con el queso feta.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "side",
+    "salad"
+  ],
+  "photoSha256": "ae91fc52932456d654b2bd33f1285a6a45e7ce9dbccadb705c44ddc71ca5fc22",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "ensalada-verde-con-arvejas",
+  "title": "Ensalada verde con arvejas",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-verde-con-arvejas/"
+}

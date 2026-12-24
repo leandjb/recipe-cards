@@ -1,0 +1,33 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 6,
+  "cookMinutes": 15,
+  "description": "Esta receta fácil y rápida de pimientos con cebollas es un acompañamiento colorido, también es perfecto para agregar a un sándwich, quesadilla o mezclado con pasta o arroz.",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_sauteedpeppers_fb.jpg",
+  "ingredients": [
+    "2 pimientos, cortados en tiras largas (verdes, rojos o amarillos; pruebe una mezcla)",
+    "1 cebolla mediana, en rodajas o picada",
+    "1/4 cucharada de aceite vegetal",
+    "1/4 cucharadita de pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Caliente el aceite en un sartén sobre fuego medio. Agregue los pimientos y la cebolla y espolvoree la sal y la pimienta.",
+    "Revuelva por unos minutos mientras cocina, hasta que la cebolla esté transparente y los pimientos tiernos, alrededor de 8 a 10 minutos.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "e11aa42db202d95bb9829a3a0c2ebfa2524d12a0810a068f6ac602863f5a6aca",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "sofrito-de-pimientos",
+  "title": "Sofrito de pimientos",
+  "url": "https://medlineplus.gov/spanish/recetas/sofrito-de-pimientos/"
+}

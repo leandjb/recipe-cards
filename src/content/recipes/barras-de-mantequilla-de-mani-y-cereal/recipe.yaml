@@ -1,0 +1,71 @@
+title: Barras de mantequilla de maní y cereal
+summary: Una barrita sin horno de mantequilla de maní, miel, avena y uvas pasas.
+photo:
+  file: ./photo.jpg
+  alt: Barra cuadrada de cereal de arroz y avena unida con mantequilla de maní, con uvas pasas.
+  source: https://medlineplus.gov/images/recipe_peanutbuttercerealbars_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - toasted
+  - fruity
+times:
+  prepMinutes: 15
+  cookMinutes: 5
+methods:
+  - boiled
+mealTypes:
+  - breakfast
+  - snack
+diets:
+  - dairy-free
+ingredients:
+  - id: miel
+    quantity: 7.5
+    unit: ml
+    name: miel
+    household: media cucharada
+  - id: mantequilla-mani
+    quantity: 16
+    unit: g
+    name: mantequilla de maní
+    household: 1 cucharada
+  - id: cereal
+    quantity: 3.5
+    unit: g
+    name: cereal de arroz tostado
+    household: 2 cucharadas
+  - id: avena
+    quantity: 11
+    unit: g
+    name: avena instantánea sin cocinar
+    household: 2 cucharadas
+  - id: pasas
+    quantity: 9
+    unit: g
+    name: uvas pasas u otra fruta seca
+    household: 1 cucharada
+steps:
+  - text: Caliente la miel en una olla pequeña hasta que hierva.
+    uses:
+      - miel
+  - text: Baje a fuego lento y revuelva mientras agrega la mantequilla de maní.
+    uses:
+      - mantequilla-mani
+  - text: Agregue el cereal, la avena y las uvas pasas. Mezcle bien y retire del fuego.
+    uses:
+      - cereal
+      - avena
+      - pasas
+  - text: Presione la mezcla en un molde pequeño untado con unas gotas de aceite. Cuando se enfríe, desmóldela.
+notes:
+  - type: grandma-secret
+    text: Moje la cuchara en agua antes de presionar la mezcla. Así no se pega.
+  - type: storage
+    text: Guárdela en un recipiente bien tapado hasta por una semana.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/barras-de-mantequilla-de-mani-y-cereal/
+  retrievedAt: 2026-12-24

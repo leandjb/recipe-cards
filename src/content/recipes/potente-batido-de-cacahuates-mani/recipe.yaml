@@ -1,0 +1,58 @@
+title: Potente batido de maní
+summary: Batido espeso de maní, banano y leche en polvo, listo en minutos.
+photo:
+  file: ./photo.jpg
+  alt: Vaso alto con batido cremoso de banano y maní, de color beige claro.
+  source: https://medlineplus.gov/images/recipe_peanutpowersmoothie_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - dairy
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+ingredients:
+  - id: mani
+    quantity: 16
+    unit: g
+    name: mantequilla de maní
+    household: 1 cucharada
+  - id: banano
+    quantity: 100
+    unit: g
+    name: banano
+    household: 1 banano pequeño
+  - id: leche
+    quantity: 7.5
+    unit: g
+    name: leche descremada en polvo
+    household: 1 cucharada
+  - id: agua
+    quantity: 90
+    unit: ml
+    name: agua fría
+    household: un tercio de taza
+steps:
+  - text: Ponga todos los ingredientes en una licuadora. Licue a baja potencia hasta que esté bien batido. Sirva.
+    uses:
+      - mani
+      - banano
+      - leche
+      - agua
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/potente-batido-de-cacahuates-mani/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,104 @@
+title: Albóndigas horneadas
+summary: Albóndigas jugosas con zanahoria y avena, doradas en el horno y no en aceite.
+photo:
+  file: ./photo.jpg
+  alt: Tres albóndigas doradas sobre una bandeja para hornear, con trocitos de zanahoria.
+  source: https://medlineplus.gov/images/recipe_bakedmeatballs_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 15
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 10
+    text: Cocine las albóndigas en la freidora de aire a 180 °C y voltéelas a la mitad.
+mealTypes:
+  - dinner
+diets:
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: zanahoria
+    quantity: 8
+    unit: g
+    name: zanahoria
+    household: 1 cucharada
+    preparation: rallada fina
+  - id: huevo
+    quantity: 7
+    unit: ml
+    name: huevo batido
+    household: media cucharada
+  - id: avena
+    quantity: 6.5
+    unit: g
+    name: avena en hojuelas
+    household: 1 cucharada
+  - id: leche
+    quantity: 8.5
+    unit: ml
+    name: leche descremada
+    household: media cucharada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: cebolla
+    unit: pinch
+    name: cebolla en polvo
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+  - id: carne
+    quantity: 65
+    unit: g
+    name: carne molida magra
+    household: 3 albóndigas medianas
+steps:
+  - text: Precaliente el horno a 220 °C. Engrase un poquito una bandeja para hornear.
+  - text: En un tazón, revuelva la zanahoria, el huevo, la avena, la leche y los condimentos.
+    uses:
+      - zanahoria
+      - huevo
+      - avena
+      - leche
+      - sal
+      - pimienta
+      - ajo
+      - cebolla
+      - oregano
+  - text: Agregue la carne molida y mezcle con las manos hasta que todo quede parejo.
+    uses:
+      - carne
+  - text: Forme tres albóndigas y póngalas en la bandeja con espacio entre ellas.
+    uses:
+      - carne
+  - text: Hornéelas hasta que estén doradas por fuera.
+    minutes: 12
+    note:
+      type: food-safety
+      text: Las albóndigas están listas cuando por dentro llegan a 74 °C.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda y huevo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/albondigas-horneadas/
+  retrievedAt: 2026-12-24

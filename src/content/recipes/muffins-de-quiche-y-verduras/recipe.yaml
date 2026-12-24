@@ -1,0 +1,100 @@
+title: Muffins de quiche y verduras
+summary: Muffin salado de huevo, queso y verduras, ideal para el desayuno.
+photo:
+  file: ./photo.jpg
+  alt: Muffin de quiche dorado con trozos de brócoli, tomate y queso derretido.
+  source: https://medlineplus.gov/images/recipe_veggiequichemuffins_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 15
+    text: Cocine el muffin en la freidora de aire a 160 °C hasta que cuaje y dore.
+mealTypes:
+  - breakfast
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: queso
+    quantity: 7
+    unit: g
+    name: queso cheddar rallado
+    household: 2 cucharadas
+  - id: cebolla
+    quantity: 13
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada colmada
+  - id: brocoli
+    quantity: 7.5
+    unit: g
+    name: brócoli picado
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 15
+    unit: g
+    name: tomate picado
+    household: 1 cucharada
+  - id: leche
+    quantity: 40
+    unit: ml
+    name: leche descremada
+    household: 3 cucharadas
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: harina
+    quantity: 10
+    unit: g
+    name: harina para muffins
+    household: 1 cucharada colmada
+  - id: condimento
+    unit: pinch
+    name: condimento italiano
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Caliente el horno a 190 °C. Engrase ligeramente un molde para muffin.
+  - text: Ponga el queso, la cebolla, el brócoli y el tomate en el molde.
+    uses:
+      - queso
+      - cebolla
+      - brocoli
+      - tomate
+  - text: Bata el huevo y use una cucharada. Mezcle con la leche, la harina, el condimento, la sal y la pimienta hasta que quede suave. Viértalo sobre las verduras.
+    uses:
+      - leche
+      - huevo
+      - harina
+      - condimento
+      - sal
+      - pimienta
+  - text: Hornee hasta que dore y un cuchillo salga limpio del centro. Déjelo enfriar 5 minutos.
+    minutes: 35
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/muffins-de-quiche-y-verduras/
+  retrievedAt: 2026-12-24

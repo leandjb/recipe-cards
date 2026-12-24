@@ -1,0 +1,93 @@
+title: Sopa de col rizada y fríjoles blancos
+summary: Sopa de fríjoles blancos con tomate y col rizada, sazonada con hierbas italianas.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa con fríjoles blancos, tomate y hojas verdes de col rizada.
+  source: https://medlineplus.gov/images/recipe_kaleandwhitebeansoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 15
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - soup
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: cebolla
+    quantity: 32
+    unit: g
+    name: cebolla picada
+    household: 3 cucharadas
+  - id: ajo
+    quantity: 0.75
+    unit: unit
+    name: diente de ajo finamente picado
+  - id: mantequilla
+    quantity: 3
+    unit: g
+    name: mantequilla o margarina
+    household: media cucharadita
+  - id: caldo
+    quantity: 95
+    unit: ml
+    name: caldo de verduras bajo en sodio
+    household: 6 cucharadas
+  - id: frijoles
+    quantity: 52
+    unit: g
+    name: fríjoles blancos cocidos
+    household: 4 cucharadas
+  - id: tomate
+    quantity: 63
+    unit: g
+    name: tomate en trozos con su jugo
+    household: un cuarto de taza
+  - id: condimento
+    unit: pinch
+    name: condimento italiano
+  - id: col
+    quantity: 20
+    unit: g
+    name: col rizada picada
+    household: un puñado
+steps:
+  - text: En una olla a fuego medio alto saltee la cebolla y el ajo en la mantequilla hasta que ablanden.
+    minutes: 3
+    uses:
+      - cebolla
+      - ajo
+      - mantequilla
+  - text: Añada el caldo, los fríjoles y el tomate. Revuelva.
+    uses:
+      - caldo
+      - frijoles
+      - tomate
+  - text: Caliente hasta que hierva. Baje el fuego, tape y cocine a fuego lento.
+    minutes: 5
+  - text: Añada la col rizada y el condimento italiano. Cocine a fuego lento hasta que la col se suavice. Sirva caliente.
+    minutes: 4
+    uses:
+      - col
+      - condimento
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-col-rizada-y-frijoles-blancos/
+  retrievedAt: 2026-12-24

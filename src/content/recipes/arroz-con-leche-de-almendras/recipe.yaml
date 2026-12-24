@@ -1,0 +1,84 @@
+title: Arroz con leche de almendras
+summary: Arroz con leche cremoso hecho con leche de almendras, vainilla y canela.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de arroz con leche cremoso espolvoreado con canela y almendras tostadas.
+  source: https://medlineplus.gov/images/recipe_almondricepudding_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - spiced
+  - toasted
+times:
+  prepMinutes: 5
+  cookMinutes: 30
+methods:
+  - boiled
+mealTypes:
+  - dessert
+diets:
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: leche-almendras
+    quantity: 120
+    unit: ml
+    name: leche de almendras
+    household: media taza
+  - id: arroz
+    quantity: 31
+    unit: g
+    name: arroz blanco o integral sin cocinar
+    household: 2 cucharadas y media
+  - id: azucar
+    quantity: 8.5
+    unit: g
+    name: azúcar
+    household: 2 cucharaditas
+  - id: vainilla
+    quantity: 1
+    unit: ml
+    name: esencia de vainilla
+    household: un cuarto de cucharadita
+  - id: extracto-almendras
+    unit: to-taste
+    name: extracto de almendras
+    household: unas gotas
+  - id: canela
+    unit: to-taste
+    name: canela en polvo
+  - id: almendras
+    quantity: 6
+    unit: g
+    name: almendras tostadas
+    household: 1 cucharadita
+    preparation: picadas
+steps:
+  - text: Ponga la leche de almendras y el arroz en una olla pequeña y caliente hasta que hierva.
+    uses:
+      - leche-almendras
+      - arroz
+  - text: Baje el fuego, tape la olla y cocine a fuego lento hasta que el arroz esté suave.
+    minutes: 30
+  - text: Agregue el azúcar, la vainilla, el extracto de almendras y la canela. Revuelva y sirva caliente con las almendras encima.
+    uses:
+      - azucar
+      - vainilla
+      - extracto-almendras
+      - canela
+      - almendras
+notes:
+  - type: grandma-secret
+    text: En una olla pequeña el líquido se seca rápido. Si el arroz se pega, agregue un chorrito más de leche.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/arroz-con-leche-de-almendras/
+  retrievedAt: 2026-12-24

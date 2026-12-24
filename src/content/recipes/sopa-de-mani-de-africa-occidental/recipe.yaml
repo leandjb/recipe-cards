@@ -1,0 +1,94 @@
+title: Sopa de maní de África occidental
+summary: Sopa de pollo con tomate y mantequilla de maní, con curry y un toque picante.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa anaranjada y espesa con trozos de pollo y mantequilla de maní.
+  source: https://medlineplus.gov/images/recipe_westafricanpeanutsoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 20
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+  - soup
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: cebolla
+    quantity: 13
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: sesamo
+    quantity: 2
+    unit: ml
+    name: aceite de ajonjolí tostado
+    household: media cucharadita
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: pollo
+    quantity: 18
+    unit: g
+    name: pechuga de pollo cocida sin piel en trozos
+    household: 2 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: curry en polvo, pimienta y hojuelas de ají rojo
+  - id: caldo
+    quantity: 90
+    unit: ml
+    name: caldo de pollo sin grasa y bajo en sodio
+    household: 6 cucharadas
+  - id: pasta-tomate
+    quantity: 21
+    unit: g
+    name: pasta de tomate
+    household: 1 cucharada y media
+  - id: tomate
+    quantity: 100
+    unit: g
+    name: tomate guisado sin sal
+    household: 6 cucharadas
+  - id: mani
+    quantity: 12
+    unit: g
+    name: mantequilla de maní baja en grasa
+    household: 1 cucharada
+steps:
+  - text: En una olla sofría la cebolla en el aceite de ajonjolí hasta que esté transparente. Añada el ajo y el pollo y revuelva hasta que se caliente.
+    minutes: 4
+    uses:
+      - cebolla
+      - sesamo
+      - ajo
+      - pollo
+  - text: Añada los condimentos y sofríalos un minuto más.
+    minutes: 1
+    uses:
+      - condimentos
+  - text: Añada el caldo, la pasta de tomate, el tomate y la mantequilla de maní. Revuelva bien.
+    uses:
+      - caldo
+      - pasta-tomate
+      - tomate
+      - mani
+  - text: Caliente a fuego medio sin dejar que hierva. Sirva enseguida.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-mani-de-africa-occidental/
+  retrievedAt: 2026-12-24

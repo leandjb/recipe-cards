@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 27,
+  "cookMinutes": 25,
+  "description": "Esta receta de quinoa en la estufa tiene resultados esponjosos. Esta receta no tiene gluten y es vegetariana, pero también ofrece muchas opciones para agregar.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_stovetopquinoa_fb.jpg",
+  "ingredients": [
+    "1 taza de quinoa (si no está previamente enjuagada, enjuague bien utilizando un colador de malla fina).",
+    "2 tazas de agua",
+    "1/4 cucharadita de sal (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén, hierva el agua. Agregue la quinoa y la sal, si lo desea, y vuelva a hervir la mezcla.",
+    "Reduzca la temperatura a fuego lento, tape el sartén y deje que se cocine a fuego lento por 12 minutos.",
+    "Apague la estufa y déjelo reposar hasta que se absorba el agua y la quinoa tenga la textura que desea, alrededor de 5 a 10 minutos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "bbb66eac920a4ed386590a128b22e0e9e487db057d9d76da969dd117ae34237f",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "quinoa-en-la-estufa",
+  "title": "Quinoa en la estufa",
+  "url": "https://medlineplus.gov/spanish/recetas/quinoa-en-la-estufa/"
+}

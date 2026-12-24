@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 32,
+  "cookMinutes": 5,
+  "description": "Esta receta de botes de plátano es un postre tibio, refrescante, y sabroso que puede prepararse en minutos.",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bananaboats_fb.jpg",
+  "ingredients": [
+    "1 plátano con cáscara",
+    "1 cucharada de piña machacada",
+    "1 cucharadita de coco rallado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Sin quitarle la cáscara en el plátano, haga un corte profundo a lo largo en la cáscara y dentro del plátano. No lo corte completamente en dos pedazos.",
+    "Separe con cuidado donde hizo el corte para hacer un espacio dentro del plátano.",
+    "Rellene este espacio con piña machacada y agregue el coco rallado encima.",
+    "Envuelva el plátano en aluminio. Colóquelo en el asador o parrilla o sobre el carbón, si está de campamento.",
+    "Caliente hasta que esté tibio, alrededor de 5 minutos a fuego medio.",
+    "Quítelo del fuego con cuidado. Deje que se enfríe ligeramente y quite el aluminio. La cáscara puede estar negra, pero el interior estará tibio y delicioso.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "snack",
+    "dessert"
+  ],
+  "photoSha256": "42723b25d55e3e5200f1fe6e7bda6909a8ef6e3ff637bffe9726158be071f87f",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "botes-de-platanos",
+  "title": "Botes de plátanos",
+  "url": "https://medlineplus.gov/spanish/recetas/botes-de-platanos/"
+}

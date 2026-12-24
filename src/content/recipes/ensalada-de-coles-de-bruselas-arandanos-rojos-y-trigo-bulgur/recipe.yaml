@@ -1,0 +1,107 @@
+title: Ensalada de coles de Bruselas, arándanos rojos y trigo bulgur
+summary: Coles de Bruselas en tiras con trigo bulgur, arándanos rojos y nueces, en vinagreta de naranja.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de coles de Bruselas en tiras finas con trigo bulgur, arándanos rojos y nueces.
+  source: https://medlineplus.gov/images/recipe_brusselssproutscranberryandbulgursalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - bitter
+  - fruity
+  - toasted
+times:
+  prepMinutes: 45
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - vegetarian
+  - dairy-free
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: bulgur
+    quantity: 9.5
+    unit: g
+    name: trigo bulgur seco
+    household: 1 cucharada
+  - id: agua
+    quantity: 48
+    unit: ml
+    name: agua hirviendo
+    household: 3 cucharadas
+  - id: coles
+    quantity: 45
+    unit: g
+    name: coles de Bruselas
+    household: media taza
+  - id: arandanos
+    quantity: 12
+    unit: g
+    name: arándanos rojos secos
+    household: 1 cucharada y media
+  - id: nueces
+    quantity: 6
+    unit: g
+    name: nueces
+    household: 2 cucharaditas
+    preparation: picadas
+  - id: jugo-naranja
+    quantity: 12
+    unit: ml
+    name: jugo de naranja
+    household: 2 cucharaditas y media
+  - id: aceite
+    quantity: 6
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: vinagre
+    quantity: 6
+    unit: ml
+    name: vinagre
+    household: 1 cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Cubra el trigo bulgur con el agua hirviendo y déjelo reposar hasta que esté blando. Bote el agua que sobre.
+    minutes: 30
+    uses:
+      - bulgur
+      - agua
+  - text: Lave las coles, pártalas por la mitad y córtelas en tiras delgadas.
+    uses:
+      - coles
+  - text: Mezcle el trigo bulgur, las coles, los arándanos y las nueces en un tazón.
+    uses:
+      - bulgur
+      - coles
+      - arandanos
+      - nueces
+  - text: En un frasco con tapa, agite el jugo de naranja, el aceite, el vinagre, la sal y la pimienta. Viértalo sobre la ensalada.
+    uses:
+      - jugo-naranja
+      - aceite
+      - vinagre
+      - sal
+      - pimienta
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-coles-de-bruselas-arandanos-rojos-y-trigo-bulgur/
+  retrievedAt: 2026-12-24

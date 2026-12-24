@@ -1,0 +1,60 @@
+title: Sofrito de pimientos
+summary: Tiras de pimentón de colores con cebolla, salteadas en poco aceite.
+photo:
+  file: ./photo.jpg
+  alt: Tiras de pimentón rojo, verde y amarillo con cebolla, salteadas en una sartén.
+  source: https://medlineplus.gov/images/recipe_sauteedpeppers_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: pimenton
+    quantity: 0.25
+    unit: unit
+    name: pimentón en tiras largas
+    preparation: verde, rojo o amarillo
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla mediana en rodajas
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+steps:
+  - text: Caliente el aceite en una sartén a fuego medio. Agregue el pimentón y la cebolla, y espolvoree la sal y la pimienta.
+    uses:
+      - aceite
+      - pimenton
+      - cebolla
+      - condimentos
+  - text: Revuelva de vez en cuando hasta que la cebolla esté transparente y el pimentón tierno.
+    minutes: 9
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sofrito-de-pimientos/
+  retrievedAt: 2026-12-24

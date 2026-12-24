@@ -1,0 +1,47 @@
+---
+import '@fontsource-variable/fraunces';
+import '@fontsource-variable/atkinson-hyperlegible-next';
+import '../styles/global.css';
+import BrandHeader from '../components/brand/BrandHeader.astro';
+import SeoHead from '../components/brand/SeoHead.astro';
+import DesignTokens from '../components/ui/DesignTokens.astro';
+
+interface Props {
+  title?: string | undefined;
+  description?: string | undefined;
+  image?: string | undefined;
+  // Keeps internal pages, such as the style guide, out of search results.
+  noindex?: boolean;
+  ogType?: string;
+  showBrandHeader?: boolean;
+}
+
+const {
+  title,
+  description,
+  image,
+  noindex = false,
+  ogType = 'website',
+  showBrandHeader = true,
+} = Astro.props;
+---
+
+<html lang="es-CO">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <SeoHead
+      title={title}
+      description={description}
+      image={image}
+      canonicalPath={Astro.url.pathname}
+      ogType={ogType}
+    />
+    {noindex && <meta name="robots" content="noindex" />}
+    <DesignTokens />
+  </head>
+  <body>
+    {showBrandHeader && <BrandHeader />}
+    <slot />
+  </body>
+</html>

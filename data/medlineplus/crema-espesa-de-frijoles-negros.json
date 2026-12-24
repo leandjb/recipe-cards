@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 0,
+  "description": "¡Esta crema espesa de frijoles negros tiene tomates, pimientos y una pizca de chile en polvo y solo toma 10 minutos para prepararse! Puede servirla con vegetales frescos o chips de tortilla.",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_quickblackbeandip_fb.jpg",
+  "ingredients": [
+    "1 lata (15 onzas) de frijoles negros enjuagados y escurridos",
+    "1/2 taza cebolla cortada",
+    "1 pimiento morrón pequeño cortado",
+    "1 tomate mediano cortado",
+    "1 diente de ajo finamente picado o 1/4 cucharadita de ajo en polvo",
+    "1 cucharadita de comino",
+    "1 cucharadita de chile en polvo",
+    "1 cucharada de vinagre de sidra"
+  ],
+  "instructions": [
+    "Para una salsa o crema sin grumos, ponga todos los ingredientes en un procesador de comida o en la licuadora y procese hasta que quede sin grumos. Para una salsa o crema con grumos, aplaste bien los frijoles con un tenedor u otro utensilio para hacer puré de papa. Añada los demás ingredientes y revuelva. Si es necesario, agregue líquido para obtener la consistencia deseada.",
+    "Añada sal y pimienta al gusto.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "sauce"
+  ],
+  "photoSha256": "72a49b496f28def187de96915cfc1c91fdf3ead7fe62243d99785c24d034d0b1",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 24,
+  "slug": "crema-espesa-de-frijoles-negros",
+  "title": "Crema espesa de frijoles negros",
+  "url": "https://medlineplus.gov/spanish/recetas/crema-espesa-de-frijoles-negros/"
+}

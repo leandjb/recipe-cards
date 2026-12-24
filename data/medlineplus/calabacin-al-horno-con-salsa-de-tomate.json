@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 45,
+  "description": "Disfrute esta lasaña sin carbohidratos con esta receta de calabacín al horno con salsa de tomate. Ideal para usar sobras o como guarnición de último minuto.",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedzucchiniwithtomatosauce_fb.jpg",
+  "ingredients": [
+    "2 calabacitas medianas",
+    "1 lata (14.5 onzas) de tomate en trozos con su jugo",
+    "2 cucharaditas de ajo en polvo o 8 dientes de ajo",
+    "1/2 cucharadita de sal",
+    "1 cucharada de queso parmesano"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Precaliente el horno a 375 °F.",
+    "Corte el calabacín en rodajas de una 1/2 pulgada de grosor. Coloque las rodajas de calabacín en un molde para pastel y vierta los tomates y el jugo encima.",
+    "Rocíe el ajo en polvo, la sal y el queso sobre las calabacitas.",
+    "Hornee sin cubrir de 35 a 40 minutos.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "9fc433c7e59782d1897c1cb562626c7fe280303ed9e3902cad6a1ad45ba20cc8",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "calabacin-al-horno-con-salsa-de-tomate",
+  "title": "Calabacín al horno con salsa de tomate",
+  "url": "https://medlineplus.gov/spanish/recetas/calabacin-al-horno-con-salsa-de-tomate/"
+}

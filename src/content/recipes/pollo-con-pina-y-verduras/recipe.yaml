@@ -1,0 +1,128 @@
+title: Pollo con piña y verduras
+summary: Pollo salteado con piña, verduras y una salsa espesa de naranja y soya.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con trozos de pollo, piña, tomate y verduras en una salsa brillante.
+  source: https://medlineplus.gov/images/recipe_pineappleveggiechicken_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - sweet
+  - sour
+  - salty
+  - umami
+  - fruity
+times:
+  prepMinutes: 20
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: pollo
+    quantity: 68
+    unit: g
+    name: pechuga de pollo sin hueso y sin piel en trozos
+    household: 1 trozo mediano
+  - id: jengibre
+    quantity: 1
+    unit: g
+    name: jengibre fresco picado
+    household: un trozo pequeño
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: pina
+    quantity: 14
+    unit: g
+    name: piña en trozos con su jugo
+    household: 2 cucharadas
+  - id: caldo
+    quantity: 12
+    unit: ml
+    name: caldo de pollo
+    household: 1 cucharada
+  - id: vinagre
+    quantity: 3
+    unit: ml
+    name: vinagre
+    household: media cucharadita
+  - id: verduras
+    quantity: 40
+    unit: g
+    name: apio, pimentón, cebolla y champiñones en rebanadas
+    household: media taza
+  - id: naranja
+    quantity: 12
+    unit: ml
+    name: jugo de naranja
+    household: 1 cucharada
+  - id: soya
+    quantity: 3
+    unit: ml
+    name: salsa de soya
+    household: media cucharadita
+  - id: azucar
+    quantity: 1
+    unit: g
+    name: azúcar
+    household: un cuarto de cucharadita
+  - id: maicena
+    quantity: 2.5
+    unit: g
+    name: maicena
+    household: 1 cucharadita
+  - id: tomate
+    quantity: 0.25
+    unit: unit
+    name: tomate mediano en pedazos pequeños
+steps:
+  - text: Caliente el aceite en una sartén a fuego medio. Añada el pollo, el jengibre y el ajo. Cocine hasta que el pollo no esté rosado por dentro.
+    minutes: 5
+    uses:
+      - aceite
+      - pollo
+      - jengibre
+      - ajo
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Añada el jugo de la piña, el caldo y el vinagre. Tape y cocine a fuego lento.
+    minutes: 5
+    uses:
+      - caldo
+      - vinagre
+  - text: Añada las verduras. Tape y cocine.
+    minutes: 3
+    uses:
+      - verduras
+  - text: En un recipiente pequeño mezcle el jugo de naranja, la salsa de soya, el azúcar y la maicena. Revuelva hasta que no queden grumos.
+    uses:
+      - naranja
+      - soya
+      - azucar
+      - maicena
+  - text: Añádalo a la sartén y cocine revolviendo hasta que hierva y espese.
+  - text: Agregue el tomate y los trozos de piña.
+    uses:
+      - tomate
+      - pina
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pollo-con-pina-y-verduras/
+  retrievedAt: 2026-12-24

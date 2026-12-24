@@ -1,0 +1,95 @@
+title: Sopa de verduras primaveral
+summary: Sopa de espárragos, papa, arvejas y maíz en crema, con queso cheddar encima.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa cremosa con espárragos, arvejas y queso cheddar derretido.
+  source: https://medlineplus.gov/images/recipe_springflingvegetablechowder_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - earthy
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - soup
+diets:
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla pequeña picada
+  - id: esparragos
+    quantity: 31
+    unit: g
+    name: espárragos picados
+    household: 4 puntas
+  - id: papa
+    quantity: 0.25
+    unit: unit
+    name: papa grande pelada y en trozos
+  - id: caldo
+    quantity: 90
+    unit: ml
+    name: caldo de verduras bajo en sodio
+    household: 6 cucharadas
+  - id: maiz
+    quantity: 53
+    unit: g
+    name: maíz en crema enlatado
+    household: un cuarto de taza
+  - id: arvejas
+    quantity: 18
+    unit: g
+    name: arvejas congeladas o enlatadas
+    household: 2 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+  - id: queso
+    quantity: 7
+    unit: g
+    name: queso cheddar rallado
+    household: 1 cucharada
+steps:
+  - text: Caliente el aceite en una olla a fuego medio. Sofría la cebolla, los espárragos y la papa hasta que estén tiernos.
+    minutes: 10
+    uses:
+      - aceite
+      - cebolla
+      - esparragos
+      - papa
+  - text: Añada el caldo y el maíz en crema. Tape y caliente a fuego lento hasta que la papa esté tierna.
+    minutes: 10
+    uses:
+      - caldo
+      - maiz
+  - text: Añada las arvejas y caliente a fuego lento unos minutos más.
+    minutes: 3
+    uses:
+      - arvejas
+  - text: Sazone con sal y pimienta. Cubra con el queso y sirva caliente.
+    uses:
+      - condimentos
+      - queso
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-verduras-primaveral/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,117 @@
+title: Ensalada de confeti de lentejas
+summary: Lentejas con arroz integral y verduras picadas de colores, aliñadas con aderezo italiano.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de lentejas y arroz con tomate, pimentón, apio y rodajas de aceituna.
+  source: https://medlineplus.gov/images/recipe_lentilconfettisalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sour
+  - salty
+  - earthy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - boiled
+mealTypes:
+  - lunch
+  - dinner
+  - side
+  - salad
+diets:
+  - low-fat
+ingredients:
+  - id: lentejas
+    quantity: 16
+    unit: g
+    name: lentejas secas
+    household: 2 cucharadas
+  - id: agua
+    quantity: 60
+    unit: ml
+    name: agua
+    household: un cuarto de taza
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: arroz
+    quantity: 32
+    unit: g
+    name: arroz integral cocido
+    household: 3 cucharadas
+  - id: aderezo
+    quantity: 20
+    unit: ml
+    name: aderezo italiano
+    household: 1 cucharada y media
+  - id: tomate
+    quantity: 15
+    unit: g
+    name: tomate
+    household: 1 cucharada y media
+    preparation: picado
+  - id: pimenton
+    quantity: 6
+    unit: g
+    name: pimentón verde
+    household: 2 cucharaditas
+    preparation: picado
+  - id: cebolla
+    quantity: 5
+    unit: g
+    name: cebolla
+    household: 2 cucharaditas
+    preparation: picada
+  - id: apio
+    quantity: 2
+    unit: g
+    name: apio
+    household: 1 cucharadita
+    preparation: picado
+  - id: aceitunas
+    quantity: 1
+    unit: unit
+    name: aceituna verde rellena
+    preparation: en rodajas
+  - id: perejil
+    unit: to-taste
+    name: perejil fresco
+    preparation: picado
+steps:
+  - text: Lave y escurra las lentejas. Póngalas en una olla pequeña con el agua y la sal.
+    uses:
+      - lentejas
+      - agua
+      - sal
+  - text: Cuando hiervan, baje el fuego, tape y cocine hasta que estén tiernas pero enteras. Escúrralas de una vez.
+    minutes: 18
+  - text: Mezcle las lentejas con el arroz y el aderezo, y déjelas enfriar en la nevera.
+    uses:
+      - lentejas
+      - arroz
+      - aderezo
+  - text: Agregue el tomate, el pimentón, la cebolla, el apio y la aceituna. Mezcle bien.
+    uses:
+      - tomate
+      - pimenton
+      - cebolla
+      - apio
+      - aceitunas
+  - text: Decore con el perejil antes de servir.
+    uses:
+      - perejil
+notes:
+  - type: grandma-secret
+    text: No cocine las lentejas de más. Si se abren, la ensalada queda pastosa.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-confeti-de-lentejas/
+  retrievedAt: 2026-12-24

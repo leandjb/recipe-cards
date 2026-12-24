@@ -1,0 +1,43 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 19,
+  "cookMinutes": 20,
+  "description": "¿Tiene maíz, frijoles o pimientos? Estas quesadillas de vegetales con salsa de yogurt y cilantro pueden hacerse con lo que uno tiene en casa. Es una receta sabrosa y económica.",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_veggiequesadillasdip_fb.jpg",
+  "ingredients": [
+    "12 tortillas de maíz (6 pulgadas)",
+    "1 1/2 taza de queso tipo cheddar rallado",
+    "1 taza de elote en grano",
+    "1/2 taza de frijoles, pruebe negros o pintos",
+    "1/2 taza de cilantro picado",
+    "1 chile campana finamente picado",
+    "1 chile jalapeño finamente picado (opcional)",
+    "1 zanahoria rallada",
+    "2 tazas de yogur natural sin grasa",
+    "1/4 de taza de cilantro finamente picado",
+    "1/2 cucharadita de sal"
+  ],
+  "instructions": [
+    "Caliente una sartén grande a fuego bajo (250 °F en una sartén eléctrica).",
+    "En una mesa o una superficie de la cocina, extienda las 6 tortillas. Reparta el queso, el elote, los frijoles, el cilantro, la zanahoria rallada y los chiles entre todas las tortillas. Cubra cada tortilla con otra tortilla.",
+    "Ponga una tortilla en la sartén o asador seca y caliéntela hasta que el queso se haya derretido y la tortilla esté ligeramente dorada, más o menos por 3 minutos.",
+    "Dele vuelta y cocine por el otro lado hasta que esté dorado, más o menos por 1 minuto.",
+    "Mezcle juntos el yogur, el cilantro y la sal.",
+    "Corte cada quesadilla en 6 trozos y sirva inmediatamente con la salsa.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch"
+  ],
+  "photoSha256": "1b2ed468fa20974ac168b68e80c406a6436f37f50e9b9696e416d56d170e54c7",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "quesadillas-vegetarianas-con-salsa-de-yogur-y-cilantro",
+  "title": "Quesadillas vegetarianas con salsa de yogur y cilantro",
+  "url": "https://medlineplus.gov/spanish/recetas/quesadillas-vegetarianas-con-salsa-de-yogur-y-cilantro/"
+}

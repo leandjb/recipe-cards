@@ -1,0 +1,81 @@
+title: Pollo con pimiento dulce al horno
+summary: Pollo, pimentón y papitas horneados juntos en una bandeja, con hierbas italianas.
+photo:
+  file: ./photo.jpg
+  alt: Trozos de pollo, pimentón rojo y papas pequeñas dorados sobre una bandeja de hornear.
+  source: https://medlineplus.gov/images/recipe_chickenpepperbake_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - spiced
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 22
+    text: Cocine todo en la freidora de aire a 200 °C, moviendo a la mitad del tiempo.
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: pollo
+    quantity: 100
+    unit: g
+    name: pechuga de pollo sin hueso
+    household: 1 trozo mediano
+  - id: pimenton
+    quantity: 0.5
+    unit: unit
+    name: pimentón rojo o verde
+  - id: papas
+    quantity: 90
+    unit: g
+    name: papas pequeñas
+    household: 3 papas pequeñas
+  - id: aceite
+    quantity: 6
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita y media
+  - id: condimentos
+    unit: pinch
+    name: condimento cajún y hierbas italianas secas
+  - id: sal
+    unit: pinch
+    name: sal y pimienta
+steps:
+  - text: Caliente el horno a 220 °C. Corte el pollo, el pimentón y las papas en trozos del tamaño de un bocado.
+    uses:
+      - pollo
+      - pimenton
+      - papas
+  - text: Póngalos en un recipiente. Rocíe con el aceite, los condimentos, la sal y la pimienta. Revuelva para cubrir todo.
+    uses:
+      - aceite
+      - condimentos
+      - sal
+  - text: Pase todo a una bandeja de metal. Hornee hasta que las papas estén blandas y el pollo no esté rosado. Revuelva de vez en cuando.
+    minutes: 40
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pollo-con-pimiento-dulce-al-horno/
+  retrievedAt: 2026-12-24

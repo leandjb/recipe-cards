@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 20,
+  "description": "Esta receta para puré de papas es baja en grasa, además de sabrosa y esponjosa.",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_mashedpotatoes_fb.jpg",
+  "ingredients": [
+    "1 1/2 libras de papas, peladas y, si lo desea, en cubos (alrededor de 6 tazas)",
+    "1/2 taza de caldo bajo en sodio o leche",
+    "2 cucharadas de yogurt natural o crema",
+    "1/2 cucharadita de ajo en polvo",
+    "1/2 cucharadita de sal",
+    "1/2 cucharadita de pimienta",
+    "1 cucharada de margarina o mantequilla (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén mediano, cubra las papas con agua fría.",
+    "Hierva y cocine a fuego lento hasta que las papas estén tiernas, alrededor de 15 minutos.",
+    "Escurra y triture las papas, luego agregue el caldo o leche, el yogurt o crema, ajo en polvo, sal, pimienta y margarina o mantequilla, si lo desea.",
+    "Sirva caliente. Refrigere en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "94f54bf9d5eec244e2139fd3c6a19b18ac0298661ebb59d85a45155014c01dd6",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "pure-de-papas",
+  "title": "Puré de papas",
+  "url": "https://medlineplus.gov/spanish/recetas/pure-de-papas/"
+}

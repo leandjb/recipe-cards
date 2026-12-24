@@ -1,0 +1,50 @@
+---
+import { copy } from '../../lib/copy/es-co';
+import { difficultyLabelKey, difficultyLevels } from '../../lib/domain/difficulty';
+import Icon from './Icon.astro';
+
+interface Props {
+  // 1 (easiest) to 5 (hardest). Content values are checked at build time.
+  level: number;
+}
+
+const { level } = Astro.props;
+const word = copy.difficulty.levels[difficultyLabelKey(level)];
+const { heading, outOf } = copy.difficulty;
+const sentence = `${heading}: ${String(level)} ${outOf} ${String(difficultyLevels.length)}, ${word.toLocaleLowerCase('es-CO')}`;
+---
+
+<span class="rating">
+  <span class="rating__visual" aria-hidden="true">
+    <span class="rating__stars">
+      {difficultyLevels.map((star) =>
+        star <= level ? (
+          <Icon name="star-filled" class="rating__star rating__star--filled" />
+        ) : (
+          <Icon name="star-outline" class="rating__star" />
+        ),
+      )}
+    </span>
+    <span class="rating__word">{word}</span>
+  </span>
+  <span class="visually-hidden">{sentence}</span>
+</span>
+
+<style>
+  .rating,
+  .rating__visual {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-xs);
+  }
+
+  .rating__stars {
+    display: inline-flex;
+    color: var(--color-rating);
+  }
+
+  .rating__word {
+    font-weight: var(--font-weight-bold);
+  }
+</style>

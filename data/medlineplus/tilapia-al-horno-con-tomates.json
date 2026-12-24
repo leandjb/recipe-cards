@@ -1,0 +1,43 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 9,
+  "cookMinutes": 25,
+  "description": "Este plato es fácil de preparar, bajo en calorías y económico.",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedtilapiawithtomatoes_fb.jpg",
+  "ingredients": [
+    "aceite vegetal en spray",
+    "4 filetes de tilapia (tipo de pescado)",
+    "4 tomates medianos, pelados y picados",
+    "2 cucharadas de aceite de oliva",
+    "1 1/2 cucharaditas de tomillo",
+    "1/4 taza de aceitunas negras sin semilla, en pedacitos",
+    "1/4 cucharadita de pimienta roja",
+    "2 dientes de ajo, picados finamente",
+    "1/2 taza de cebolla roja, cortada en cuadritos",
+    "1 cucharada de jugo de limón verde",
+    "perejil y rodajas de limón para adornar"
+  ],
+  "instructions": [
+    "Precaliente el horno a unos 400 °F.",
+    "Engrase un recipiente para hornear con aceite vegetal en spray.",
+    "Coloque los filetes en el recipiente. Asegúrese que los filetes no queden unos encima de otros.",
+    "Mezcle los demás ingredientes en un tazón.",
+    "Vierta la mezcla de los tomates sobre los filetes repartiéndola en forma pareja.",
+    "Hornee sin cubrir de 15 a 20 minutos o hasta que el pescado se pueda cortar fácilmente con un tenedor.",
+    "Adorne con hojas de perejil y rodajas de limón verde."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "aa24894cedbaeda959b2968111009234f5086a9bc286a406d348e81946068153",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "tilapia-al-horno-con-tomates",
+  "title": "Tilapia al horno con tomates",
+  "url": "https://medlineplus.gov/spanish/recetas/tilapia-al-horno-con-tomates/"
+}

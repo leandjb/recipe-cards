@@ -1,0 +1,58 @@
+title: Batido de mango
+summary: Un batido espumoso de leche, mango y banano para refrescar la tarde.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con batido de mango de color amarillo pálido y espuma por encima.
+  source: https://medlineplus.gov/images/recipe_mangoshake_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - dairy
+  - cooling
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: leche
+    quantity: 120
+    unit: ml
+    name: leche descremada
+    household: media taza
+  - id: mango
+    quantity: 15
+    unit: ml
+    name: pulpa de mango congelada
+    household: 1 cucharada
+  - id: banano
+    quantity: 0.25
+    unit: unit
+    name: banano pequeño
+  - id: hielo
+    unit: to-taste
+    name: hielo
+steps:
+  - text: Ponga todo en la licuadora y licúe hasta que esté espumoso. Sírvalo de una vez.
+    uses:
+      - leche
+      - mango
+      - banano
+      - hielo
+notes:
+  - type: substitution
+    text: En vez de pulpa congelada, use un cuarto de mango maduro sin cáscara.
+  - type: storage
+    text: Tómelo recién hecho. Si sobra, guárdelo en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/batido-de-mango/
+  retrievedAt: 2026-12-24

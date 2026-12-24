@@ -1,0 +1,91 @@
+title: Quesadilla de flor de calabaza
+summary: Tortilla de maíz doblada con queso y flor de calabaza salteada.
+photo:
+  file: ./photo.jpg
+  alt: Quesadilla de maíz doblada con queso derretido y flor de calabaza, partida en triángulos.
+  source: https://medlineplus.gov/images/recipe_squashblossomquesadilla_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - earthy
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - sauteed
+  - griddled
+mealTypes:
+  - lunch
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: flores
+    quantity: 2
+    unit: unit
+    name: flores de calabaza
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 7
+    unit: g
+    name: cebolla finamente picada
+    household: 1 cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de maíz mediana
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso rallado o en rebanadas
+    household: 2 cucharadas
+  - id: cilantro
+    unit: to-taste
+    name: cilantro picado
+    preparation: opcional
+steps:
+  - text: Corte el tallo de las flores y enjuáguelas con cuidado en agua fría. Séquelas sobre una toalla y córtelas en pedacitos.
+    uses:
+      - flores
+  - text: Caliente el aceite en una sartén pequeña a fuego medio. Agregue la cebolla y la sal y cocine unos minutos. Añada el ajo y cocine 2 minutos más.
+    minutes: 5
+    uses:
+      - aceite
+      - cebolla
+      - sal
+      - ajo
+  - text: Agregue las flores y revuelva con cuidado hasta que se marchiten. Retire del fuego.
+    minutes: 2
+  - text: Caliente la tortilla en una sartén a fuego medio, 30 segundos por lado, hasta que le salgan burbujas.
+    minutes: 1
+    uses:
+      - tortilla
+  - text: Ponga el queso y la mezcla de flores sobre una mitad de la tortilla. Doble la otra mitad y presione con suavidad.
+    uses:
+      - queso
+  - text: Cocine hasta que el queso se derrita y la tortilla empiece a dorarse. Voltéela para dorar el otro lado. Sirva con cilantro.
+    minutes: 3
+    uses:
+      - cilantro
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/quesadilla-de-flor-de-calabaza/
+  retrievedAt: 2026-12-24

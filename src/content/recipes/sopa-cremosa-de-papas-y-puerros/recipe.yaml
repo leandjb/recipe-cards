@@ -1,0 +1,82 @@
+title: Sopa cremosa de papas y puerros
+summary: Sopa suave de papa y puerro con caldo de pollo y un poco de leche.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa cremosa de papa y puerro, de color crema claro.
+  source: https://medlineplus.gov/images/recipe_creamypotatoleeksoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - earthy
+  - dairy
+times:
+  prepMinutes: 30
+  cookMinutes: 30
+methods:
+  - boiled
+mealTypes:
+  - lunch
+  - soup
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: puerro
+    quantity: 34
+    unit: g
+    name: puerro en rodajas
+    household: un cuarto de taza
+  - id: papa
+    quantity: 50
+    unit: g
+    name: papa en cubos pequeños
+    household: media papa pequeña
+  - id: mantequilla
+    quantity: 3.5
+    unit: g
+    name: mantequilla o margarina
+    household: media cucharadita
+  - id: caldo
+    quantity: 135
+    unit: ml
+    name: caldo de pollo
+    household: media taza y una cucharada
+  - id: leche
+    quantity: 7.5
+    unit: ml
+    name: leche baja en grasa
+    household: media cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra
+steps:
+  - text: Quite la raíz y las hojas verdes del puerro. Pártalo a lo largo, enjuáguelo bien y córtelo en rebanadas delgadas. Limpie bien la papa y córtela en cubos pequeños.
+    uses:
+      - puerro
+      - papa
+  - text: Derrita la mantequilla en una olla a fuego medio. Añada el ajo y el puerro y cocine hasta que ablanden.
+    minutes: 4
+    uses:
+      - mantequilla
+      - ajo
+  - text: Agregue la papa y suficiente caldo para cubrirla. Tape y cocine a fuego lento hasta que esté suave. Aplástela con un tenedor hasta que quede bien suave.
+    minutes: 15
+    uses:
+      - caldo
+  - text: Añada el caldo que quede, la leche y la pimienta. Cocine a fuego lento.
+    minutes: 5
+    uses:
+      - leche
+      - pimienta
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-cremosa-de-papas-y-puerros/
+  retrievedAt: 2026-12-24

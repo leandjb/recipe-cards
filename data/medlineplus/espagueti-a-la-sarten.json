@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 30,
+  "cookMinutes": 30,
+  "description": "Esta receta de espagueti es un plato muy fácil de preparar y está listo rápidamente, además de que es delicioso.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_onepanspaghetti_fb.jpg",
+  "ingredients": [
+    "1/2 libra de carne molida magra (15% de grasa)",
+    "1 cebolla mediana, picada",
+    "3 1/2 tazas de agua",
+    "1 lata (15 onzas) de salsa de tomate",
+    "2 cucharaditas de orégano seco",
+    "1/2 cucharadita de azúcar",
+    "1/2 cucharadita de ajo en polvo o 2 dientes de ajo",
+    "1/2 cucharadita de romero",
+    "1/4 cucharadita de pimienta",
+    "2 tazas (12 onzas) de espaguetis, rotos",
+    "1 taza (4 onzas) queso parmesano rallado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Dore la carne y la cebollas en un sartén grande a fuego medio alto (300 °F en una parrilla eléctrica). Escurra la grasa*.",
+    "Añada el agua, la salsa de tomate y los condimentos. Deje que hierva.",
+    "Añada el espagueti, cubra el sartén y cocine a fuego lento de 10 a 15 minutos, revolviendo con frecuencia para que no se pegue.",
+    "Cuando el espagueti esté blando, cúbralo con el queso rallado.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "699f1b14a6eb7c8833f40542f32789657d391d80ef2ab5f53fe827ff5999ae3d",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "espagueti-a-la-sarten",
+  "title": "Espagueti a la sartén",
+  "url": "https://medlineplus.gov/spanish/recetas/espagueti-a-la-sarten/"
+}

@@ -1,0 +1,80 @@
+title: Espinacas y pollo italiano
+summary: Pechuga de pollo horneada en salsa de tomate con espinaca y queso mozzarella.
+photo:
+  file: ./photo.jpg
+  alt: Pechuga de pollo cubierta con salsa de tomate, espinaca y queso mozzarella gratinado.
+  source: https://medlineplus.gov/images/recipe_spinachandchickenitalian_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 30
+methods:
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: salsa
+    quantity: 34
+    unit: ml
+    name: salsa de tomate para pasta
+    household: 2 cucharadas
+  - id: pollo
+    quantity: 65
+    unit: g
+    name: pechuga de pollo
+    household: media pechuga pequeña
+    preparation: en filetes delgados
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: espinaca
+    quantity: 40
+    unit: g
+    name: espinaca descongelada y escurrida
+    household: un tercio de taza
+  - id: mozzarella
+    quantity: 12
+    unit: g
+    name: queso mozzarella
+    household: 2 cucharadas
+    preparation: rallado
+steps:
+  - text: Precaliente el horno a 180 °C.
+  - text: Ponga la mitad de la salsa en un recipiente pequeño para hornear. Acomode el pollo encima y sazónelo con sal y pimienta.
+    uses:
+      - salsa
+      - pollo
+      - sal
+      - pimienta
+  - text: Cubra con el resto de la salsa, la espinaca y el queso.
+    uses:
+      - salsa
+      - espinaca
+      - mozzarella
+  - text: Hornee hasta que el pollo esté cocido y el queso empiece a dorar.
+    minutes: 30
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar el pollo crudo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/espinacas-y-pollo-italiano/
+  retrievedAt: 2026-12-24

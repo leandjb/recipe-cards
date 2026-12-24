@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 3,
+  "cookMinutes": 15,
+  "description": "Las zanahorias brindan un sabor dulce a las verduras en esta sabrosa guarnición. ¡Agréguelos a las coles, bok choy, col rizada, mostaza o cualquier otra verdura y disfrute!",
+  "diets": [
+    "vegetarian",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_greenswithcarrots_fb.jpg",
+  "ingredients": [
+    "8 tazas de hojas verdes (pruebe col rizada o kale, col china, acelga (swiss chard), col forrajera o berza (collard greens), hojas de mostaza u otras)",
+    "2 cucharaditas de aceite vegetal",
+    "2 zanahorias grandes, peladas y cortadas en trozos delgados o ralladas gruesamente",
+    "1 diente de ajo, finamente picado o 1/4 de cucharadita de ajo en polvo",
+    "1/4 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1 cucharadita de cilantro molido (opcional)",
+    "1 pizca de pimienta de cayena (opcional)",
+    "1 cucharada de vinagre",
+    "1 1/2 cucharaditas de salsa de soya baja en sodio"
+  ],
+  "instructions": [
+    "Lávese las manos con jabón y agua.",
+    "Lave las hojas verdes y sepárelas de los tallos de ser necesario. Corte los tallos transversalmente, si los está usando. Pique o rebane las hojas en tiras delgadas.",
+    "Caliente el aceite en una sartén grande a fuego medio-alto (350 °F si está usando una sartén eléctrico).",
+    "Añada las zanahorias y tallos si desea; cocine por 2 minutos. Añada el ajo y cocine por 1 minuto.",
+    "Añada las hojas verdes, la sal, la pimienta, cilantro y la pimienta cayena, si desea. Revuelva frecuentemente.",
+    "Cuando las hojas verdes se hayan vuelto de un color verde brillante y se hayan empezado a marchitar, sáquelas del calor. Rocíe con vinagre y salsa de soya. Revuelva suavemente y sirva.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "996dae12e714b912f491f4f98316b3506e53e8bf8f3b68f8bbd27e5f875c434e",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "hojas-verdes-con-zanahorias",
+  "title": "Panqueques esponjosos de cereza",
+  "url": "https://medlineplus.gov/spanish/recetas/hojas-verdes-con-zanahorias/"
+}

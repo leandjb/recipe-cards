@@ -1,0 +1,98 @@
+title: Pan de calabaza bajo en grasa
+summary: Pan individual de calabaza y especias, con puré de manzana en lugar de grasa.
+photo:
+  file: ./photo.jpg
+  alt: Porción de pan de calabaza dorado, con la miga húmeda y de color naranja.
+  source: https://medlineplus.gov/images/recipe_lowfatpumpkinbread_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - spiced
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 60
+methods:
+  - oven-baked
+mealTypes:
+  - bread
+diets:
+  - dairy-free
+  - low-fat
+ingredients:
+  - id: aceite
+    unit: to-taste
+    name: aceite en aerosol
+  - id: harina-integral
+    quantity: 9
+    unit: g
+    name: harina de trigo integral
+    household: 1 cucharada
+  - id: harina
+    quantity: 8.5
+    unit: g
+    name: harina de trigo blanca
+    household: 1 cucharada
+  - id: leudantes
+    unit: pinch
+    name: polvo de hornear y bicarbonato de sodio
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: especias
+    unit: pinch
+    name: canela, clavo, jengibre y nuez moscada molidos
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: calabaza
+    quantity: 12
+    unit: g
+    name: calabaza cocida o enlatada
+    household: 1 cucharada
+  - id: pure-manzana
+    quantity: 13
+    unit: g
+    name: puré de manzana sin azúcar
+    household: 1 cucharada
+  - id: azucar-morena
+    quantity: 8
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: azucar
+    quantity: 7.5
+    unit: g
+    name: azúcar blanca
+    household: 2 cucharaditas
+steps:
+  - text: Caliente el horno a 180 °C. Engrase con aceite un molde individual o un pocillo apto para horno.
+    uses:
+      - aceite
+  - text: Mezcle las harinas, los polvos de hornear, la sal y las especias en un recipiente.
+    uses:
+      - harina-integral
+      - harina
+      - leudantes
+      - sal
+      - especias
+  - text: En otro recipiente mezcle una cucharada del huevo batido, la calabaza, el puré de manzana y los azúcares.
+    uses:
+      - huevo
+      - calabaza
+      - pure-manzana
+      - azucar-morena
+      - azucar
+  - text: Añada los ingredientes húmedos a los secos y revuelva solo hasta humedecer. No mezcle de más.
+  - text: Vierta la masa en el molde y hornee hasta que un palillo salga limpio. Déjelo enfriar 10 minutos.
+    minutes: 25
+notes:
+  - type: storage
+    text: Envuelva el pan en papel aluminio y guárdelo varios días, o congélelo hasta un mes.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pan-de-calabaza-bajo-en-grasa/
+  retrievedAt: 2026-12-24

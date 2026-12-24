@@ -1,0 +1,94 @@
+title: Vegetales con carne a la sartén al estilo mexicano
+summary: Carne molida, arroz y verduras cocinados juntos en una sartén, con chile y queso.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con arroz, carne molida, tomate y verduras, con queso derretido encima.
+  source: https://medlineplus.gov/images/recipe_mexicanvegetableandbeefskilletmeal_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 40
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+ingredients:
+  - id: carne
+    quantity: 28
+    unit: g
+    name: carne molida de res baja en grasa
+    household: 2 cucharadas
+  - id: cebolla
+    quantity: 15
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: arroz
+    quantity: 23
+    unit: g
+    name: arroz blanco crudo
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 50
+    unit: g
+    name: tomate picado
+    household: un cuarto de taza
+  - id: verduras
+    quantity: 24
+    unit: g
+    name: pimentón verde, brócoli, maíz o coliflor picados
+    household: 2 cucharadas
+  - id: agua
+    quantity: 53
+    unit: ml
+    name: agua
+    household: 3 cucharadas y media
+  - id: condimentos
+    unit: pinch
+    name: chile en polvo, orégano y sal
+  - id: queso
+    quantity: 7
+    unit: g
+    name: queso rallado
+    household: 1 cucharada
+steps:
+  - text: Dore la carne en una sartén a fuego medio alto. Escurra la grasa.
+    minutes: 5
+    uses:
+      - carne
+    note:
+      type: food-safety
+      text: La carne molida está lista cuando por dentro llega a 71 °C.
+  - text: Agregue la cebolla y revuelva hasta que esté tierna.
+    minutes: 4
+    uses:
+      - cebolla
+  - text: Añada el tomate, las verduras, el arroz, el agua y los condimentos. Mezcle y deje que hierva.
+    uses:
+      - tomate
+      - verduras
+      - arroz
+      - agua
+      - condimentos
+  - text: Baje el fuego, tape y cocine a fuego lento. Añada más agua si hace falta.
+    minutes: 20
+  - text: Agregue el queso y sirva.
+    uses:
+      - queso
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/vegetales-con-carne-a-la-sarten-al-estilo-mexicano/
+  retrievedAt: 2026-12-24

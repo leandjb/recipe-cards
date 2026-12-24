@@ -1,0 +1,44 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 32,
+  "cookMinutes": 10,
+  "description": "Diviértase doblando los envoltorios para hacer estos wantanes de pollo al vapor. ¡Puede usar tofu desmenuzado en lugar de carne para unos wantanes vegetarianos!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_steamedchickenwontons_fb.jpg",
+  "ingredients": [
+    "1/4 taza de cebollines picados",
+    "1/4 cucharadita de sal",
+    "1/2 cucharadita de azúcar",
+    "1/4 cucharadita de comino molido",
+    "1/4 cucharadita de jengibre molido o 1/2 cucharadita de jengibre fresco rallado",
+    "1/8 cucharadita de pimienta",
+    "1 pizca de canela",
+    "1 1/2 cucharaditas de maicena",
+    "1 1/2 cucharaditas de aceite de sésamo tostado",
+    "1 taza de pollo molido, cocinado",
+    "1 1/2 tazas de repollo rallado",
+    "3/4 taza de zanahoria rallada (1 o 2 zanahorias medianas)",
+    "36 hojas de wantán",
+    "Agua o claras de huevo (para los bordes de los wantanes)"
+  ],
+  "instructions": [
+    "Mezcle las especies, la maicena, y el aceite en un recipiente grande.",
+    "Añada la carne y vegetales. Revuelva bien.",
+    "Coloque 1 cucharada de mezcla en el centro de cada hoja de wantán.",
+    "Unte los bordes de envolturas de wantán con agua o con clara de huevo.",
+    "Doble la envoltura diagonalmente de forma que las esquinas queden alineadas y presione juntos los bordes para que queden sellados.",
+    "Haga que se junten las dos esquinas laterales y pellízquelas para cerrarlas.",
+    "Engrase la canasta para hervir al vapor antes de poner en la olla de agua. Agregue los wantanes a modo que no se toquen. Tape y hierva sobre el vapor de agua hirviendo de 6 a 7 minutos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "419e7b57932c6d8d75b461a0f5c50e2eebf1246fb13be7ab656298a9c3b4c510",
+  "prepMinutes": 30,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "wantan-de-pollo-al-vapor",
+  "title": "Wantán de pollo al vapor",
+  "url": "https://medlineplus.gov/spanish/recetas/wantan-de-pollo-al-vapor/"
+}

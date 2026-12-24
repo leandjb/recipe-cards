@@ -1,0 +1,73 @@
+title: Crema de garbanzos para untar (Hummus con tahini)
+summary: Hummus clásico de garbanzo con limón y pasta de ajonjolí, para untar.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de hummus cremoso de color beige con un hilo de aceite por encima.
+  source: https://medlineplus.gov/images/recipe_hummuswithtahini_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - salty
+  - earthy
+  - toasted
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: garbanzos
+    quantity: 22
+    unit: g
+    name: garbanzos de lata
+    household: 2 cucharadas
+    preparation: enjuagados y escurridos
+  - id: limon
+    quantity: 2.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: agua
+    quantity: 2.5
+    unit: ml
+    name: agua
+    household: media cucharadita
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: tahini
+    quantity: 1
+    unit: g
+    name: pasta de ajonjolí
+    household: un cuarto de cucharadita
+steps:
+  - text: Aplaste bien los garbanzos con un tenedor, o use la licuadora para que quede más suave.
+    uses:
+      - garbanzos
+  - text: Mezcle con los demás ingredientes. Si queda muy espeso, agregue unas gotas más de agua.
+    uses:
+      - limon
+      - aceite
+      - agua
+      - ajo
+      - tahini
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/crema-de-garbanzos-para-untar-hummus-con-tahini/
+  retrievedAt: 2026-12-24

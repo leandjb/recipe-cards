@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 30,
+  "description": "Esta receta de succotash es muy versátil. También puede utilizar una variedad de verduras frescas o congeladas y sazonadores.",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_succotash_fb.jpg",
+  "ingredients": [
+    "1/4 taza de aceite vegetal",
+    "1/2 cebolla mediana, picada",
+    "2 tazas de maíz de grano entero (fresco, congelado o enlatado y escurrido)",
+    "2 tazas de frijoles tipo lima (fresco, congelado o enlatado y escurrido)",
+    "2 tazas de okra cortada (fresca o congelada)",
+    "1 lata (14.5 onzas) de tomates cocidos o picados",
+    "1 taza de agua",
+    "1 cucharada de sal",
+    "1/2 cucharadita de pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén grande a fuego medio, sofría la cebolla en el aceite hasta que esté sueve, alrededor de 5 minutos.",
+    "Agregue el resto de los ingredientes, reduzca el fuego a fuego medio y cocine lente hasta que las verduras estén tiernas, los líquidos se reduzcan y los sabores se mezclen, alrededor de 30 a 45 minutos.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "9d573f8ad524948e9b0f6cf70976a2d531cc38c07bc9654a8f22fcdb1dbd13ff",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 11,
+  "slug": "succotash",
+  "title": "Succotash",
+  "url": "https://medlineplus.gov/spanish/recetas/succotash/"
+}

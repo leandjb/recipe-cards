@@ -1,0 +1,117 @@
+title: Tacos de pescado
+summary: Bacalao al horno con tomate, limón y cilantro, en tortilla de maíz con ensalada de repollo.
+photo:
+  file: ./photo.jpg
+  alt: Taco de maíz con bacalao desmenuzado y ensalada de repollo con salsa.
+  source: https://medlineplus.gov/images/recipe_fishtacos_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - sour
+  - salty
+  - citrusy
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 20
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 8
+    text: Cocine el filete en la freidora de aire a 190 °C hasta que esté opaco.
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: bacalao
+    quantity: 113
+    unit: g
+    name: filete de bacalao
+    household: 1 filete pequeño
+  - id: limon
+    quantity: 5.5
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+  - id: tomate
+    quantity: 0.25
+    unit: unit
+    name: tomate picado
+  - id: cebolla
+    quantity: 10
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: condimentos
+    unit: pinch
+    name: cilantro, chile cayena, pimienta y sal
+  - id: repollo
+    quantity: 110
+    unit: g
+    name: repollo rallado
+    household: una taza y media
+  - id: cebolla-larga
+    quantity: 6
+    unit: g
+    name: cebolla larga picada
+    household: 1 cucharada
+  - id: yogur
+    quantity: 22
+    unit: g
+    name: yogur natural o crema sin grasa
+    household: 1 cucharada y media
+  - id: salsa
+    quantity: 22
+    unit: ml
+    name: salsa
+    household: 1 cucharada y media
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de maíz de 15 cm
+steps:
+  - text: Caliente el horno a 180 °C. Ponga el pescado en un molde para hornear.
+    uses:
+      - bacalao
+  - text: Mezcle en un tazón el jugo de limón, el tomate, la cebolla, el aceite y los condimentos. Cubra el filete con esta mezcla.
+    uses:
+      - limon
+      - tomate
+      - cebolla
+      - aceite
+      - condimentos
+  - text: Tape el molde con aluminio sin apretar, para que el pescado quede húmedo. Hornee hasta que esté opaco y se separe fácilmente con un tenedor.
+    minutes: 18
+    note:
+      type: food-safety
+      text: El pescado está listo cuando por dentro llega a 63 °C.
+  - text: Para la ensalada, mezcle en un tazón el repollo y la cebolla larga. Agregue el yogur y la salsa y mezcle bien.
+    uses:
+      - repollo
+      - cebolla-larga
+      - yogur
+      - salsa
+  - text: Ponga el pescado sobre la tortilla. Agregue un cuarto de taza de ensalada, doble y disfrute.
+    uses:
+      - tortilla
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tacos-de-pescado/
+  retrievedAt: 2026-12-24

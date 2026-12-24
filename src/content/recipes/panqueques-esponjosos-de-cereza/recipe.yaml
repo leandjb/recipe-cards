@@ -1,0 +1,99 @@
+title: Panqueques esponjosos de cereza
+summary: Panqueque horneado en sartén, esponjoso, con cerezas y almendras.
+photo:
+  file: ./photo.jpg
+  alt: Panqueque dorado y esponjoso con cerezas partidas y almendras en rebanadas.
+  source: https://medlineplus.gov/images/recipe_cherrypuffpancake_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - sweet
+  - fruity
+  - dairy
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 15
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+diets:
+  - vegetarian
+ingredients:
+  - id: huevo
+    quantity: 0.75
+    unit: unit
+    name: huevo
+  - id: leche
+    quantity: 30
+    unit: ml
+    name: leche descremada
+    household: 2 cucharadas
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+  - id: harina
+    quantity: 16
+    unit: g
+    name: harina de trigo
+    household: 2 cucharadas
+  - id: azucar
+    quantity: 3
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+  - id: canela
+    unit: pinch
+    name: canela
+  - id: margarina
+    quantity: 7
+    unit: g
+    name: margarina o mantequilla
+    household: 2 cucharaditas
+  - id: cerezas
+    quantity: 75
+    unit: g
+    name: cerezas dulces partidas y sin semilla
+    household: media taza
+  - id: almendras
+    quantity: 9
+    unit: g
+    name: almendras en rebanadas
+    household: 1 cucharada
+    preparation: opcional
+steps:
+  - text: Caliente el horno a 230 °C. Bata en un tazón el huevo, la leche y la vainilla.
+    uses:
+      - huevo
+      - leche
+      - vainilla
+  - text: Mezcle la harina, el azúcar y la canela. Añada los líquidos y mezcle hasta que no haya grumos.
+    uses:
+      - harina
+      - azucar
+      - canela
+  - text: Ponga la margarina en una sartén pequeña apta para horno y métala al horno hasta que se derrita y burbujee.
+    uses:
+      - margarina
+    minutes: 3
+  - text: Saque la sartén con cuidado y esparza rápido las cerezas en el fondo.
+    uses:
+      - cerezas
+  - text: Vierta la masa sobre las cerezas y ponga las almendras encima.
+    uses:
+      - almendras
+  - text: Hornee hasta que los bordes estén dorados. Déjelo enfriar un poco; el centro se aplana al enfriar.
+    minutes: 15
+notes:
+  - type: important
+    text: La sartén sale muy caliente del horno. Use guantes de cocina.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/panqueques-esponjosos-de-cereza/
+  retrievedAt: 2026-12-24

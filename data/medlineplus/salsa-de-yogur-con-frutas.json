@@ -1,0 +1,33 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 3,
+  "cookMinutes": 0,
+  "description": "El yogur es rico en calcio, proteínas y bacterias saludables (probióticas). Agréguelo a su dieta con esta receta de salsa de yogur y frutas. ¡Sírvalo con rodajas de manzana o su fruta favorita!",
+  "diets": [
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_yogurtfruitdip_fb.jpg",
+  "ingredients": [
+    "1 taza de yogur natural descremado",
+    "1 cucharadita de vainilla",
+    "1/2 cucharadita de canela",
+    "1 cucharadita de azúcar morena"
+  ],
+  "instructions": [
+    "En un tazón, combine el yogur, la vainilla, la canela y azúcar morena. Mezcle bien.",
+    "Sirva con rodajas de manzana u otra fruta.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "sauce"
+  ],
+  "photoSha256": "155e6dc1b45a6beab1162262ac3a81cd105cc6a829393918df7248ac15a29d6b",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "salsa-de-yogur-con-frutas",
+  "title": "Salsa de yogur con frutas",
+  "url": "https://medlineplus.gov/spanish/recetas/salsa-de-yogur-con-frutas/"
+}

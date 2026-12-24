@@ -1,0 +1,33 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 26,
+  "cookMinutes": 0,
+  "description": "Las zanahorias, piña, almendras y yogur se combinan para crear esta deliciosa ensalada tropical de zanahorias. ¡Toma apenas 10 minutos! ¿Quiere un sabor más rico? Pruébela con mayonesa baja en grasa.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_tropicalcarrotsalad_fb.jpg",
+  "ingredients": [
+    "2 tazas de zanahorias ralladas (2 o 3 zanahorias)",
+    "1 taza piña en trozos sin azúcar, escurrida",
+    "3/4 taza de pasas",
+    "1/4 taza de mayonesa baja en grasa o yogur natural bajo en grasa",
+    "1/4 taza de semillas de girasol o almendras cortadas en tiras"
+  ],
+  "instructions": [
+    "En un tazón mediano, mezcle las zanahorias, la piña y las pasas.",
+    "Agregue y mezcle la mayonesa o yogur y las nueces o semillas. Cubra y refrigere hasta servir.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "f31201c2476a691175f3da7998bf7a70bed9d35a2388c89380217e6a94b94f66",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "ensalada-tropical-de-zanahorias",
+  "title": "Tropical Carrot Salad",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-tropical-de-zanahorias/"
+}

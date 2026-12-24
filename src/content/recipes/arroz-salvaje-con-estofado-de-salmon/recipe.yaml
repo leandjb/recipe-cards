@@ -1,0 +1,134 @@
+title: Arroz salvaje con estofado de salmón
+summary: Un estofado de salmón con batata, maíz y eneldo, servido sobre arroz salvaje.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de estofado de salmón con batata y maíz sobre arroz salvaje, con perejil encima.
+  source: https://medlineplus.gov/images/recipe_wildricewithsalmonstew_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - herbal
+  - citrusy
+times:
+  prepMinutes: 20
+  cookMinutes: 40
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 20
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: ajo
+    quantity: 1.5
+    unit: g
+    name: ajo
+    household: un cuarto de diente
+    preparation: picado
+  - id: zanahoria
+    quantity: 12
+    unit: g
+    name: zanahoria
+    household: 1 cucharada y media
+    preparation: picada
+  - id: apio
+    quantity: 10
+    unit: g
+    name: apio
+    household: 1 cucharada
+    preparation: picado
+  - id: batata
+    quantity: 38
+    unit: g
+    name: batata o papa
+    household: un cuarto de taza
+    preparation: en cubitos
+  - id: caldo
+    quantity: 135
+    unit: ml
+    name: caldo de verduras bajo en sodio
+    household: media taza larga
+  - id: maiz
+    quantity: 15
+    unit: g
+    name: maíz tierno
+    household: 2 cucharadas
+  - id: salmon
+    quantity: 57
+    unit: g
+    name: salmón de lata escurrido
+    household: un cuarto de taza
+    preparation: desmenuzado
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: eneldo
+    unit: pinch
+    name: eneldo seco
+  - id: limon
+    unit: to-taste
+    name: jugo de limón
+    household: unas gotas
+  - id: arroz
+    quantity: 51
+    unit: g
+    name: arroz salvaje cocido
+    household: un tercio de taza
+    preparation: caliente
+  - id: perejil
+    unit: to-taste
+    name: perejil
+    preparation: picado
+steps:
+  - text: Sofría la cebolla con el aceite en una olla pequeña a fuego medio.
+    minutes: 3
+    uses:
+      - aceite
+      - cebolla
+  - text: Agregue el ajo, la zanahoria y el apio, y cocine hasta que estén tiernos.
+    uses:
+      - ajo
+      - zanahoria
+      - apio
+  - text: Agregue la batata y el caldo. Cuando hierva, baje el fuego y cocine hasta que la batata esté blanda.
+    minutes: 12
+    uses:
+      - batata
+      - caldo
+  - text: Agregue el maíz, el salmón, la pimienta, el eneldo y el limón. Cocine a fuego lento hasta que todo esté caliente.
+    uses:
+      - maiz
+      - salmon
+      - pimienta
+      - eneldo
+      - limon
+  - text: Ponga el arroz en el fondo de un tazón y sirva el estofado encima, con perejil.
+    uses:
+      - arroz
+      - perejil
+notes:
+  - type: grandma-secret
+    text: Triture los huesitos y la piel del salmón de lata con un tenedor. Dan calcio y no se notan.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/arroz-salvaje-con-estofado-de-salmon/
+  retrievedAt: 2026-12-24

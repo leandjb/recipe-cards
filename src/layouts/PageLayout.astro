@@ -1,0 +1,67 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { copy } from '../lib/copy/es-co';
+
+interface Props {
+  title?: string | undefined;
+  description?: string | undefined;
+  image?: string | undefined;
+  noindex?: boolean | undefined;
+  ogType?: string | undefined;
+}
+
+const { title, description, image, noindex = false, ogType = 'website' } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} image={image} noindex={noindex} ogType={ogType}>
+  <a class="skip-link" href="#main-content">
+    {copy.site.skipLink}
+  </a>
+  <main id="main-content" class="page-main" tabindex="-1">
+    <slot />
+  </main>
+  <footer class="page-footer">
+    <a href={copy.site.footerUrl}>{copy.site.footerCredit}</a>
+  </footer>
+</BaseLayout>
+
+<style>
+  .skip-link {
+    position: fixed;
+    z-index: 1;
+    inset-block-start: var(--safe-top);
+    inset-inline-start: var(--safe-left);
+    min-height: var(--size-touch-min);
+    padding: var(--space-s) var(--space-m);
+    background: var(--color-surface);
+    border: var(--size-border-width) solid var(--color-focus);
+    transform: translateY(-150%);
+  }
+
+  .skip-link:focus {
+    transform: translateY(var(--space-s));
+  }
+
+  .page-main {
+    inline-size: min(100%, 75rem);
+    min-block-size: 60vh;
+    margin-inline: auto;
+    padding-block: var(--space-xl);
+    padding-inline-start: max(var(--space-m), var(--safe-left));
+    padding-inline-end: max(var(--space-m), var(--safe-right));
+  }
+
+  .page-footer {
+    min-block-size: var(--size-touch-min);
+    padding-block: var(--space-m);
+    padding-block-end: max(var(--space-m), var(--safe-bottom));
+    padding-inline-start: max(var(--space-m), var(--safe-left));
+    padding-inline-end: max(var(--space-m), var(--safe-right));
+  }
+
+  .page-footer :global(a) {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--size-touch-min);
+  }
+</style>

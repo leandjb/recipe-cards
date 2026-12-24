@@ -1,0 +1,93 @@
+title: Enchiladas fáciles con queso
+summary: Una enchilada de tortilla de maíz rellena de fríjoles pintos, maíz y queso.
+photo:
+  file: ./photo.jpg
+  alt: Enchilada de maíz cubierta de salsa roja y queso derretido en un recipiente.
+  source: https://medlineplus.gov/images/recipe_easycheesyenchiladas_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 20
+methods:
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+ingredients:
+  - id: frijoles
+    quantity: 43
+    unit: g
+    name: fríjoles pintos de lata
+    household: un cuarto de taza escaso
+    preparation: escurridos y enjuagados
+  - id: salsa
+    quantity: 10
+    unit: ml
+    name: salsa mexicana
+    household: 2 cucharaditas
+  - id: maiz
+    quantity: 21
+    unit: g
+    name: maíz tierno cocido
+    household: 2 cucharadas
+  - id: aji-verde
+    quantity: 9.5
+    unit: g
+    name: ají verde suave
+    household: 1 cucharada
+    preparation: picado
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso rallado
+    household: 2 cucharadas
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de maíz
+  - id: salsa-enchilada
+    quantity: 35
+    unit: ml
+    name: salsa para enchiladas
+    household: 2 cucharadas y media
+steps:
+  - text: Precaliente el horno a 180 °C. Engrase un poquito un recipiente pequeño para hornear.
+  - text: Mezcle los fríjoles, la salsa, el maíz, el ají, el ajo y la mitad del queso.
+    uses:
+      - frijoles
+      - salsa
+      - maiz
+      - aji-verde
+      - ajo
+      - queso
+  - text: Caliente la tortilla en un sartén para que se ablande.
+    uses:
+      - tortilla
+  - text: Rellene la tortilla, enróllela y póngala con el borde hacia abajo en el recipiente.
+    uses:
+      - tortilla
+  - text: Cúbrala con la salsa para enchiladas y el resto del queso. Hornee hasta que esté caliente.
+    minutes: 15
+    uses:
+      - salsa-enchilada
+      - queso
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/enchiladas-faciles-con-queso/
+  retrievedAt: 2026-12-24

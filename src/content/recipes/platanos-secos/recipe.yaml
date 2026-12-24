@@ -1,0 +1,59 @@
+title: Bananos secos
+summary: Rodajas de banano secadas a baja temperatura, blandas y dulces como un cuero fino.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de banano secas y arrugadas, de color café dorado, sobre una rejilla.
+  source: https://medlineplus.gov/images/recipe_driedbananas_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - fruity
+times:
+  prepMinutes: 5
+  cookMinutes: 60
+methods:
+  - oven-baked
+mealTypes:
+  - snack
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: banano
+    quantity: 0.5
+    unit: unit
+    name: banano
+  - id: jugo
+    quantity: 5
+    unit: ml
+    name: jugo de limón, naranja o piña
+    household: 1 cucharadita
+    preparation: opcional
+  - id: canela
+    unit: to-taste
+    name: canela en polvo
+    preparation: opcional
+steps:
+  - text: Pele el banano y córtelo en rodajas de 3 a 6 mm de grosor. Las más gruesas tardan más en secarse.
+    uses:
+      - banano
+  - text: Si quiere, sumérjalas en el jugo para que no se oscurezcan y espolvoréelas con canela.
+    uses:
+      - jugo
+      - canela
+  - text: Póngalas en una sola capa sobre una rejilla de alambre o una bandeja. Séquelas en el horno a la temperatura más baja, entre 80 y 95 °C, hasta que se doblen como cuero grueso y no estén pegajosas.
+    minutes: 120
+  - text: Déjelas enfriar antes de guardarlas.
+notes:
+  - type: substitution
+    text: Si tiene deshidratador, séquelas a 57 °C durante 6 a 12 horas.
+  - type: storage
+    text: Guárdelos en un recipiente o una bolsa hermética.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/platanos-secos/
+  retrievedAt: 2026-12-24

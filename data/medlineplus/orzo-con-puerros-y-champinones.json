@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 24,
+  "cookMinutes": 30,
+  "description": "Este orzo (pasta con forma de arroz) con puerros y champiñones sirve como una cena rápida, guarnición o una comida vegetariana. ¡Prueba esta receta fácil esta noche!",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_leekandmushroomorzo_fb.jpg",
+  "ingredients": [
+    "2 tazas de puerros picados",
+    "1 cucharada de aceite",
+    "2 tazas de champiñones (hongos) cortados en rodajas",
+    "1 taza de orzo seco (pasta con forma de arroz)",
+    "2 tazas de caldo de pollo o caldo vegetal",
+    "1 1/2 taza de tomates picados",
+    "3 cucharadas de queso crema",
+    "1 cucharadita de ajo en polvo",
+    "1/4 cucharadita de sal y pimienta"
+  ],
+  "instructions": [
+    "Saltee los puerros en una sartén mediana sobre fuego medio, revolviendo ocasionalmente, hasta que estén suaves (por unos 5 minutos).",
+    "Añada los champiñones y cocine hasta que estén suaves (unos 5 minutos).",
+    "Añada el orzo y tueste ligeramente, revolviendo frecuentemente por unos 3 minutos.",
+    "Añada el caldo y deje en el fuego hasta que hierva. Luego reduzca a fuego lento, revolviendo ocasionalmente, hasta que el orzo esté casi tierno, por unos 8 minutos.",
+    "Añada los tomates y cocine a fuego lento hasta que el orzo esté tierno (unos 2 minutos).",
+    "Saque del fuego y añada el queso crema, el ajo en polvo, la sal y la pimienta. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "51e176ec6fc131ef7c9b66095efc4be9e4fd7d4d1aa145105ee47d774228ba98",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 9,
+  "slug": "orzo-con-puerros-y-champinones",
+  "title": "Orzo con puerros y champiñones",
+  "url": "https://medlineplus.gov/spanish/recetas/orzo-con-puerros-y-champinones/"
+}

@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 30,
+  "cookMinutes": 30,
+  "description": "Esta receta tiene arándanos (frescos o congelados), avena, canela y azúcar morena para un tarta fácil que puede disfrutar sin culpa. ¡Pruébela!",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_easyblueberrycobbler_fb.jpg",
+  "ingredients": [
+    "3 tazas de arándanos congelados o frescos",
+    "2 cucharaditas de mantequilla o margarina, ablandada",
+    "1 cucharada de harina",
+    "1 cucharada de azúcar morena",
+    "1/2 cucharadita de canela",
+    "1/2 taza de avena tradicional"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 375 °F.",
+    "Si usa arándanos frescos, lávelos y escúrralos. Ponga los arándanos frescos o congelados en un recipiente para hornear de 8 o 9 pulgadas.",
+    "En un recipiente pequeño, use un tenedor para mezclar la mantequilla o margarina, la harina, el azúcar, la avena y la canela.",
+    "Esparza la mezcla de avena sobre los arándanos.",
+    "Hornee por unos 25 minutos. ¡Disfrute mientras esté caliente!",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "2cdf344bcc90a9eeddd07c43b188393c924afcd931476dddf1a3057c57027096",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "tarta-facil-de-arandanos",
+  "title": "Tarta fácil de arándanos",
+  "url": "https://medlineplus.gov/spanish/recetas/tarta-facil-de-arandanos/"
+}

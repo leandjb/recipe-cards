@@ -1,0 +1,40 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 29,
+  "cookMinutes": 40,
+  "description": "Esta receta demuestra que no tiene que renunciar a sus platos favoritos para preparar comidas saludables para el corazón. Esta es una versión baja en grasa de un verdadero clásico.",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_macaroniandcheese_fb.jpg",
+  "ingredients": [
+    "2 tazas de macarrones",
+    "1/2 cebolla, picada",
+    "1/2 taza de leche evaporada sin grasa",
+    "1 huevo mediano, ligeramente batido",
+    "1/4 cucharadita de pimienta negra molida",
+    "1 y 1/4 (4 onzas) taza de queso cheddar bajo en grasa, finamente rallado",
+    "Aceite en spray para cocinar"
+  ],
+  "instructions": [
+    "Cocine los macarrones según las instrucciones del paquete, pero no agregue sal a la olla. Escurra bien.",
+    "Rocíe la fuente con aceite en spray.",
+    "Precaliente el horno a 350° F.",
+    "Rocíe ligeramente la olla con aceite en spray. Agregue la cebolla y saltee durante unos tres minutos a fuego medio.",
+    "En un tazón, combine los macarrones, la cebolla y el resto de los ingredientes. Mezcle bien.",
+    "Transfiera la mezcla a la fuente.",
+    "Hornee por 25 minutos o hasta que esté burbujeante. Deje reposar unos 10 minutos antes de servir."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "side"
+  ],
+  "photoSha256": "48db2b109db106e12dc11cfb4c70d085db5312aca51626267f4deebde04a2f09",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "macarrones-con-queso-clasico",
+  "title": "Macarrones con queso clásico",
+  "url": "https://medlineplus.gov/spanish/recetas/macarrones-con-queso-clasico/"
+}

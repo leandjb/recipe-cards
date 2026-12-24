@@ -1,0 +1,32 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 0,
+  "description": "¿Es la sandía una fruta o verdura? De cualquier manera, disfrute de este rico refresco de sandía, rico en licopeno y vitamina C.",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_watermeloncooler_fb.jpg",
+  "ingredients": [
+    "3 tazas de sandía cortadas en cubos, sin semillas",
+    "1/2 taza de jugo de naranja"
+  ],
+  "instructions": [
+    "Ponga la sandía y el jugo en la licuadora. Asegure bien la tapa.",
+    "Mezcle bien.",
+    "Sirva de inmediato.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "85a3e1787eb7e79cbcf69c902a9dcc6bd1eea5d705f4b2b5f64c336bf6bc8347",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 3,
+  "slug": "agua-de-sandia",
+  "title": "Agua de sandía",
+  "url": "https://medlineplus.gov/spanish/recetas/agua-de-sandia/"
+}

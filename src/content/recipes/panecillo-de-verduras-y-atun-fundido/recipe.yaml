@@ -1,0 +1,83 @@
+title: Panecillo de verduras y atún fundido
+summary: Panecillo tostado con atún, apio y zanahoria, cubierto con queso derretido.
+photo:
+  file: ./photo.jpg
+  alt: Panecillo inglés abierto con mezcla de atún y verduras, cubierto con queso gratinado.
+  source: https://medlineplus.gov/images/recipe_tunaveggiemelt_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 5
+methods:
+  - oven-baked
+mealTypes:
+  - lunch
+  - dinner
+diets: []
+ingredients:
+  - id: atun
+    quantity: 47
+    unit: g
+    name: atún en agua escurrido
+    household: 3 cucharadas
+  - id: apio
+    quantity: 8
+    unit: g
+    name: apio picado
+    household: 1 cucharada
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla larga en rodajas
+  - id: zanahoria
+    quantity: 18
+    unit: g
+    name: zanahoria rallada
+    household: 2 cucharadas
+  - id: mayonesa
+    quantity: 5
+    unit: ml
+    name: mayonesa
+    household: 1 cucharadita
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: panecillo
+    quantity: 1
+    unit: unit
+    name: panecillo inglés integral
+  - id: queso
+    quantity: 19
+    unit: g
+    name: queso cheddar rallado
+    household: 3 cucharadas
+steps:
+  - text: Mezcle en un tazón el atún, el apio, la cebolla, la zanahoria, la mayonesa y la pimienta.
+    uses:
+      - atun
+      - apio
+      - cebolla
+      - zanahoria
+      - mayonesa
+      - pimienta
+  - text: Parta el panecillo y cubra cada mitad con la mezcla y el queso.
+    uses:
+      - panecillo
+      - queso
+  - text: Gratine en el horno caliente hasta que el queso se derrita.
+    minutes: 3
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/panecillo-de-verduras-y-atun-fundido/
+  retrievedAt: 2026-12-24

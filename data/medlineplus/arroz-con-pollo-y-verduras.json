@@ -1,0 +1,45 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 29,
+  "cookMinutes": 35,
+  "description": "Esta receta fácil de arroz con pollo y verduras puede estar lista en una hora. Es baja en grasa y una buena fuente de proteínas.",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_ricewithchickenandvegetables_fb.jpg",
+  "ingredients": [
+    "1 cucharada de aceite vegetal",
+    "1 taza de cebolla picada",
+    "1 libra de pechuga de pollo deshuesada y sin piel, cortada en pedacitos",
+    "3 dientes de ajo picado o 3/4 cucharadita de ajo en polvo",
+    "2 cucharadas de chile jalapeño picado",
+    "1 1/2 tazas de pimiento verde picado",
+    "3 tazas (lata de 28 onzas) de tomate picado o triturado, incluyendo el jugo",
+    "1/2 tazas de maíz u otra verdura (fresca, congelada o enlatada, drenada y enjuagada)",
+    "1 1/2 cucharadita de comino",
+    "1 cucharadita de chile en polvo",
+    "1/4 cucharadita de sal",
+    "2 tazas de arroz integral",
+    "1/3 taza de cilantro fresco picado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén grande, sofría la cebolla en aceite a fuego medio hasta que esté tierna, alrededor de 5 minutos. Agregue el pollo y cocine hasta que ya no esté color rosado, alrededor de 10 minutos.",
+    "Agregue ajo, jalapeño y pimiento verde y revuelva hasta que estén tiernos, alrededor de 5 minutos. Agregue los demás vegetales, el comino, chile en polvo y sal. Cocine a fuego lento hasta que se caliente bien y se cocinen las verduras.",
+    "Agregue arroz cocido (o sirva sobre arroz) y espolvoree cilantro sobre el platillo antes de servir.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "da7fede43dd86a822f4fe142bbb6b908561aa610bb54000fd7e14ba745fd3306",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "arroz-con-pollo-y-verduras",
+  "title": "Arroz con pollo y verduras",
+  "url": "https://medlineplus.gov/spanish/recetas/arroz-con-pollo-y-verduras/"
+}

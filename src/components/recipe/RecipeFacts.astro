@@ -1,0 +1,120 @@
+---
+import DifficultyRating from '../ui/DifficultyRating.astro';
+import CookingMethod from '../ui/CookingMethod.astro';
+import { copy } from '../../lib/copy/es-co';
+import { formatDuration } from '../../lib/format/duration';
+
+interface Alternative {
+  readonly replaces: string;
+  readonly method: string;
+  readonly text: string;
+}
+
+interface Props {
+  recipe: {
+    readonly difficulty: number;
+    readonly times: { readonly prepMinutes: number; readonly cookMinutes: number };
+    readonly methods: readonly string[];
+    readonly alternatives?: readonly Alternative[] | undefined;
+    readonly flavors: readonly string[];
+    readonly diets: readonly string[];
+  };
+}
+
+const { recipe } = Astro.props;
+const prep = formatDuration(recipe.times.prepMinutes, copy.format.duration);
+const cook = formatDuration(recipe.times.cookMinutes, copy.format.duration);
+const total = formatDuration(
+  recipe.times.prepMinutes + recipe.times.cookMinutes,
+  copy.format.duration,
+);
+---
+
+<section class="recipe-facts" aria-label={copy.difficulty.heading}>
+  <DifficultyRating level={recipe.difficulty} />
+  <dl>
+    <div>
+      <dt>{copy.recipe.totalTime}</dt>
+      <dd>{total}</dd>
+    </div>
+    <div>
+      <dt>{copy.recipe.prepTime}</dt>
+      <dd>{prep}</dd>
+    </div>
+    <div>
+      <dt>{copy.recipe.cookTime}</dt>
+      <dd>{cook}</dd>
+    </div>
+  </dl>
+  <div class="recipe-facts__methods">
+    {recipe.methods.map((method) => (
+      <CookingMethod method={method} />
+    ))}
+  </div>
+  {recipe.alternatives && recipe.alternatives.length > 0 && (
+    <div class="recipe-facts__alternatives">
+      {recipe.alternatives.map((alternative) => (
+        <p>{alternative.text}</p>
+      ))}
+    </div>
+  )}
+  {recipe.flavors.length > 0 && (
+    <p class="recipe-facts__flavors">
+      {recipe.flavors
+        .map((flavor) => copy.flavors[flavor as keyof typeof copy.flavors])
+        .join(' \u00b7 ')}
+    </p>
+  )}
+  {recipe.diets.length > 0 && (
+    <ul class="recipe-facts__diets" aria-label={copy.diets.heading}>
+      {recipe.diets.map((diet) => (
+        <li>{copy.diets[diet as keyof typeof copy.diets]}</li>
+      ))}
+    </ul>
+  )}
+</section>
+
+<style>
+  .recipe-facts {
+    display: grid;
+    gap: var(--space-m);
+  }
+
+  .recipe-facts dl,
+  .recipe-facts__methods,
+  .recipe-facts__diets {
+    margin: 0;
+  }
+
+  .recipe-facts dl {
+    display: grid;
+    gap: var(--space-xs);
+  }
+
+  .recipe-facts dt {
+    font-weight: var(--font-weight-bold);
+  }
+
+  .recipe-facts dd {
+    margin: 0;
+  }
+
+  .recipe-facts__methods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+  }
+
+  .recipe-facts__alternatives p,
+  .recipe-facts__flavors {
+    margin: 0;
+  }
+
+  .recipe-facts__diets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+    padding: 0;
+    list-style: none;
+  }
+</style>

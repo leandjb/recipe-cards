@@ -1,0 +1,118 @@
+title: Enchiladas vegetarianas de tofu
+summary: Capas de tortilla de maíz y tofu sazonado, horneadas en salsa con champiñones y aceitunas.
+photo:
+  file: ./photo.jpg
+  alt: Porción de enchiladas en capas con tofu desmenuzado, salsa roja, champiñones y aceitunas.
+  source: https://medlineplus.gov/images/recipe_vegetariantofuenchiladas_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - spicy
+  - herbal
+times:
+  prepMinutes: 30
+  cookMinutes: 30
+methods:
+  - oven-baked
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - vegetarian
+  - low-fat
+ingredients:
+  - id: aceite
+    quantity: 4
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: tortillas
+    quantity: 1.5
+    unit: unit
+    name: tortillas de maíz pequeñas
+  - id: salsa
+    quantity: 75
+    unit: ml
+    name: salsa de tomate baja en sodio o salsa para enchiladas
+    household: un tercio de taza
+  - id: tofu
+    quantity: 106
+    unit: g
+    name: tofu extra firme
+    household: media taza
+    preparation: desmenuzado
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: cebolla
+    unit: pinch
+    name: cebolla en polvo
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: albahaca
+    unit: pinch
+    name: albahaca seca
+  - id: aji
+    unit: pinch
+    name: hojuelas de ají rojo
+  - id: levadura
+    quantity: 4
+    unit: g
+    name: levadura nutricional
+    household: 1 cucharada
+  - id: aceitunas
+    quantity: 8.5
+    unit: g
+    name: aceitunas
+    household: 1 cucharada
+    preparation: en rodajas
+  - id: champinones
+    quantity: 4.5
+    unit: g
+    name: champiñones
+    household: 1 cucharada
+    preparation: en rodajas
+steps:
+  - text: Precaliente el horno a 120 °C. Unte las tortillas con aceite por ambos lados y hornéelas.
+    minutes: 10
+    uses:
+      - aceite
+      - tortillas
+  - text: Mientras tanto, escurra el tofu y apriételo con un trapo limpio para sacarle el agua. Desmenúcelo en un tazón.
+    uses:
+      - tofu
+  - text: Saque las tortillas y suba el horno a 180 °C.
+  - text: Agregue al tofu la sal, la cebolla, el ajo, la albahaca, la levadura y el ají. Mezcle bien.
+    uses:
+      - sal
+      - cebolla
+      - ajo
+      - albahaca
+      - levadura
+      - aji
+  - text: En un recipiente pequeño, alterne capas de salsa, tortilla y tofu. Termine con salsa.
+    uses:
+      - salsa
+      - tortillas
+      - tofu
+  - text: Ponga encima los champiñones y las aceitunas, y hornee.
+    minutes: 20
+    uses:
+      - champinones
+      - aceitunas
+  - text: Déjelas reposar cinco minutos antes de servir.
+notes:
+  - type: grandma-secret
+    text: La levadura nutricional le da un gusto parecido al queso. Se consigue en tiendas naturistas.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/enchiladas-vegetarianas-de-tofu/
+  retrievedAt: 2026-12-24

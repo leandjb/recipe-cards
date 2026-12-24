@@ -1,0 +1,115 @@
+title: Galletas de calabaza para el desayuno
+summary: Dos galletas blandas de ahuyama con canela, uvas pasas y nueces.
+photo:
+  file: ./photo.jpg
+  alt: Galletas blandas de color naranja con uvas pasas y nueces sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_pumpkinbreakfastcookies_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - spiced
+  - toasted
+  - fruity
+times:
+  prepMinutes: 20
+  cookMinutes: 10
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+  - dessert
+diets: []
+ingredients:
+  - id: ahuyama
+    quantity: 18
+    unit: g
+    name: puré de ahuyama cocida
+    household: 1 cucharada y media
+  - id: azucar
+    quantity: 9
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: huevo
+    quantity: 4
+    unit: ml
+    name: huevo batido
+    household: 1 cucharadita
+  - id: aceite
+    quantity: 5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: harina
+    quantity: 8
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+  - id: harina-integral
+    quantity: 6
+    unit: g
+    name: harina integral
+    household: 2 cucharaditas
+  - id: polvo-hornear
+    quantity: 0.5
+    unit: g
+    name: polvo de hornear
+    household: una pizca generosa
+  - id: canela
+    unit: pinch
+    name: canela
+  - id: nuez-moscada
+    unit: pinch
+    name: nuez moscada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: jengibre
+    unit: pinch
+    name: jengibre en polvo
+  - id: pasas
+    quantity: 6
+    unit: g
+    name: uvas pasas
+    household: 2 cucharaditas
+  - id: nueces
+    quantity: 5
+    unit: g
+    name: nueces
+    household: 2 cucharaditas
+    preparation: picadas
+steps:
+  - text: Precaliente el horno a 200 °C.
+  - text: En un tazón, mezcle bien la ahuyama, el azúcar, el huevo y el aceite.
+    uses:
+      - ahuyama
+      - azucar
+      - huevo
+      - aceite
+  - text: En otro tazón, mezcle las harinas, el polvo de hornear, la canela, la nuez moscada, el jengibre y la sal. Agréguelo a la ahuyama.
+    uses:
+      - harina
+      - harina-integral
+      - polvo-hornear
+      - canela
+      - nuez-moscada
+      - jengibre
+      - sal
+  - text: Agregue las uvas pasas y las nueces.
+    uses:
+      - pasas
+      - nueces
+  - text: Ponga dos cucharadas de masa en una bandeja engrasada, separadas, y aplánelas con el revés de la cuchara.
+  - text: Hornee hasta que estén secas por encima y empiecen a dorar.
+    minutes: 10
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guárdelas en un recipiente bien tapado.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/galletas-de-calabaza-para-el-desayuno/
+  retrievedAt: 2026-12-24

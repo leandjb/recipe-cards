@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 3,
+  "description": "Use su microondas para preparar esta tortilla de verduras rápida y fácil en una taza. Así tendrá un clásico desayuno de huevos en segundos. ¡Perfecto para una mañana ajetreada!",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_veggieomeletinamug_fb.jpg",
+  "ingredients": [
+    "2 huevos",
+    "2 cucharadas de leche baja en grasa o descremada",
+    "1 pizca de sal",
+    "1 pizca de pimient",
+    "1/4 taza de vegetales finamente picados (de cualquier tipo)",
+    "2 cucharadas de queso rallado (de cualquier tipo)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón. Obtenga los ingredientes y los utensilios de cocina.",
+    "Engrase ligeramente el interior de una taza apta para microondas de 12 onzas.",
+    "Use un tenedor para mezclar los huevos, la leche, la sal y la pimienta en la taza y revuelva bien. Añada las verduras y el queso.",
+    "Cocine en el microondas a temperatura ALTA durante 45 segundos. Revuelva. Vuelva a colocarlo en el microondas y cocine a temperatura ALTA hasta que la mezcla se haya inflado y cuajado, entre unos 60 a 90 segundos. La tortilla puede parecer húmeda en la parte superior, pero se secará cuando se enfríe."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "985c4cc91eefeabc55dd49065293937f39115cfd3b1ab1f1dda22528e67ba983",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "tortilla-de-verduras-en-taza",
+  "title": "Tortilla de verduras en taza",
+  "url": "https://medlineplus.gov/spanish/recetas/tortilla-de-verduras-en-taza/"
+}

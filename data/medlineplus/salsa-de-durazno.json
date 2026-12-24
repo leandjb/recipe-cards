@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 0,
+  "description": "Esta receta fácil de salsa de duraznos puede prepararse con duraznos enlatados o frescos. Es fantástica con chips o pruébela en tacos, pescado o puerco.",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_peachsalsa_fb.jpg",
+  "ingredients": [
+    "1 taza de duraznos picados, enlatados o frescos",
+    "1 tomate grande, picado",
+    "1 pimiento, picado",
+    "1/2 taza de cebolla picada",
+    "1/2 taza de cilantro picado",
+    "1 cucharada de jugo de limón",
+    "1/4 cucharadita de sal y pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Combine los duraznos, tomate, pimiento, cebolla y cilantro en un tazón grande. Agregue el jugo de limón, sal y pimienta y mezcle con cuidado.",
+    "Tape y refrigere hasta que esté listo para servir.",
+    "Congele el jugo de limón sobrante para utilizarlo más tarde."
+  ],
+  "mealTypes": [
+    "snack",
+    "dessert",
+    "sauce"
+  ],
+  "photoSha256": "0b88bff4db142bf72f0ccebd6db1762cfd0cac0d051ea4724bc720a8ae9d2ec6",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "salsa-de-durazno",
+  "title": "Salsa de durazno",
+  "url": "https://medlineplus.gov/spanish/recetas/salsa-de-durazno/"
+}

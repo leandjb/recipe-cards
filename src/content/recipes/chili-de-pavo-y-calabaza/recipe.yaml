@@ -1,0 +1,137 @@
+title: Chili de pavo y calabaza
+summary: Un chili espeso de pavo, dos clases de fríjoles y ahuyama, con su toque de comino.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de chili espeso con pavo molido, fríjoles rojos y blancos y ahuyama.
+  source: https://medlineplus.gov/images/recipe_turkeypumpkinchili_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - umami
+  - spicy
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 90
+methods:
+  - sauteed
+  - stewed
+alternatives:
+  - replaces: stewed
+    method: pressure-cooked
+    minutes: 15
+    text: Cocine el chili en olla a presión 15 minutos después de que empiece a pitar.
+mealTypes:
+  - dinner
+  - soup
+diets:
+  - gluten-free
+  - dairy-free
+ingredients:
+  - id: aceite
+    quantity: 0.5
+    unit: ml
+    name: aceite vegetal
+    household: unas gotas
+  - id: pavo
+    quantity: 45
+    unit: g
+    name: pavo molido magro
+    household: 3 cucharadas
+  - id: cebolla
+    quantity: 11
+    unit: g
+    name: cebolla
+    household: 1 cucharada y media
+    preparation: picada
+  - id: pimenton
+    quantity: 7.5
+    unit: g
+    name: pimentón verde
+    household: 1 cucharada
+    preparation: picado
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: frijoles-rojos
+    quantity: 26
+    unit: g
+    name: fríjoles rojos de lata
+    household: 2 cucharadas y media
+    preparation: escurridos y enjuagados
+  - id: frijoles-blancos
+    quantity: 26
+    unit: g
+    name: fríjoles blancos de lata
+    household: 2 cucharadas y media
+    preparation: escurridos y enjuagados
+  - id: ahuyama
+    quantity: 42
+    unit: g
+    name: puré de ahuyama
+    household: 3 cucharadas
+  - id: tomate
+    quantity: 42
+    unit: g
+    name: tomate picado de lata
+    household: 3 cucharadas
+  - id: caldo
+    quantity: 48
+    unit: ml
+    name: caldo de pollo bajo en sodio
+    household: 3 cucharadas
+  - id: agua
+    quantity: 12
+    unit: ml
+    name: agua
+    household: 2 cucharaditas
+  - id: azucar
+    quantity: 2.5
+    unit: g
+    name: azúcar morena
+    household: media cucharadita
+  - id: condimento
+    quantity: 3.5
+    unit: g
+    name: condimento para tacos sin gluten
+    household: 1 cucharadita
+steps:
+  - text: Caliente el aceite en una olla pequeña. Agregue el pavo, la cebolla, el pimentón y el ajo.
+    uses:
+      - aceite
+      - pavo
+      - cebolla
+      - pimenton
+      - ajo
+  - text: Cocine y desbarate la carne hasta que esté dorada y las verduras blandas.
+    uses:
+      - pavo
+  - text: Agregue los fríjoles, la ahuyama, el tomate, el caldo, el agua, el azúcar y el condimento.
+    uses:
+      - frijoles-rojos
+      - frijoles-blancos
+      - ahuyama
+      - tomate
+      - caldo
+      - agua
+      - azucar
+      - condimento
+  - text: Deje que hierva, baje el fuego, tape la olla y cocine a fuego lento.
+    minutes: 60
+    note:
+      type: food-safety
+      text: El pavo está listo cuando por dentro llega a 74 °C.
+notes:
+  - type: important
+    text: Algunos condimentos para tacos traen harina de trigo. Revise que el suyo diga sin gluten.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/chili-de-pavo-y-calabaza/
+  retrievedAt: 2026-12-24

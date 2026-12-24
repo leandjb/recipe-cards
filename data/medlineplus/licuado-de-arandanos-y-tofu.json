@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 0,
+  "description": "Esta receta de licuado de arándanos está repleta de proteína por el tofu y la leche de soya. Es cremosa y sabrosa con arándanos, plátanos, limón y jugo de naranja.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_blueberrytofusmoothie_fb.jpg",
+  "ingredients": [
+    "3/4 taza de arándanos congelados",
+    "1 plátano maduro",
+    "1 taza de leche de soya sabor vainilla",
+    "3 onzas de tofu sedoso (estilo silken)",
+    "1/2 taza de jugo de naranja (jugo de 1 naranja)",
+    "1 cucharadita de jugo de limón"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Combine los ingredientes en una licuadora.",
+    "Licue hasta que quede suave y sin grumos.",
+    "Sirva de inmediato.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "snack",
+    "drink"
+  ],
+  "photoSha256": "c1505384b8e5807f13bc59408c58b996eeb2f0f4ce8e66364c1df902d538f45f",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "licuado-de-arandanos-y-tofu",
+  "title": "Licuado de arándanos y tofu",
+  "url": "https://medlineplus.gov/spanish/recetas/licuado-de-arandanos-y-tofu/"
+}

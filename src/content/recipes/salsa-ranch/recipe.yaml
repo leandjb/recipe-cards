@@ -1,0 +1,54 @@
+title: Salsa Ranch
+summary: Salsa fresca de queso cottage y yogur con ajo, cebolla y perejil.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de salsa blanca cremosa con perejil picado, lista para mojar verduras.
+  source: https://medlineplus.gov/images/recipe_ranchdip_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - dairy
+  - herbal
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - lunch
+  - sauce
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: cottage
+    quantity: 14
+    unit: g
+    name: queso cottage bajo en grasa
+    household: 1 cucharada
+  - id: yogur
+    quantity: 15
+    unit: g
+    name: yogur natural bajo en grasa
+    household: 1 cucharada
+  - id: condimentos
+    unit: pinch
+    name: sal, pimienta, ajo en polvo, cebolla en polvo y perejil
+steps:
+  - text: Para una salsa con grumos, mezcle el queso cottage, el yogur y los condimentos en un tazón. Para una salsa sin grumos, machaque antes el queso con un tenedor.
+    uses:
+      - cottage
+      - yogur
+      - condimentos
+  - text: Para una salsa cremosa, mezcle todo en una licuadora.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-ranch/
+  retrievedAt: 2026-12-24

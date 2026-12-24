@@ -1,0 +1,88 @@
+title: Cazuela de atún en la estufa
+summary: Pasta de huevo con atún y arveja en una salsa cremosa, toda hecha en la estufa.
+photo:
+  file: ./photo.jpg
+  alt: Pasta de huevo cremosa con atún desmenuzado y arveja verde en un tazón.
+  source: https://medlineplus.gov/images/recipe_stovetoptunacasserole_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - low-fat
+ingredients:
+  - id: pasta
+    quantity: 32
+    unit: g
+    name: pasta de huevo seca
+    household: media taza
+  - id: arveja
+    quantity: 41
+    unit: g
+    name: arveja congelada
+    household: un cuarto de taza
+  - id: atun
+    quantity: 16
+    unit: g
+    name: atún en agua escurrido
+    household: 2 cucharadas
+  - id: sopa
+    quantity: 43
+    unit: g
+    name: crema de pollo condensada
+    household: 3 cucharadas
+  - id: leche
+    quantity: 11
+    unit: ml
+    name: leche descremada
+    household: 2 cucharaditas
+  - id: mostaza
+    quantity: 2
+    unit: g
+    name: mostaza preparada
+    household: media cucharadita
+  - id: consome
+    unit: pinch
+    name: consomé de pollo en polvo
+  - id: cebolla
+    unit: pinch
+    name: cebolla en polvo
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Cocine la pasta como indica el paquete. Agregue la arveja en los últimos tres minutos y escurra.
+    uses:
+      - pasta
+      - arveja
+  - text: Mientras tanto, mezcle el atún, la crema, la leche, la mostaza, el consomé, la cebolla y la pimienta. Agregue la pasta.
+    uses:
+      - atun
+      - sopa
+      - leche
+      - mostaza
+      - consome
+      - cebolla
+      - pimienta
+      - pasta
+  - text: Cocine a fuego lento y revuelva seguido hasta que esté bien caliente. Sírvala caliente.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/cazuela-de-atun-en-la-estufa/
+  retrievedAt: 2026-12-24

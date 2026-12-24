@@ -1,0 +1,91 @@
+title: Quesadillas vegetarianas con salsa de yogur y cilantro
+summary: Tortilla de maíz doblada con queso, maíz y fríjoles, con salsa fresca de yogur y cilantro.
+photo:
+  file: ./photo.jpg
+  alt: Quesadilla de maíz con relleno de verduras, queso y fríjoles, junto a una salsa blanca con cilantro.
+  source: https://medlineplus.gov/images/recipe_veggiequesadillasdip_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - griddled
+mealTypes:
+  - lunch
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de maíz de 15 cm
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso cheddar rallado
+    household: 2 cucharadas
+  - id: maiz
+    quantity: 14
+    unit: g
+    name: maíz tierno en grano
+    household: 1 cucharada
+  - id: frijoles
+    quantity: 7
+    unit: g
+    name: fríjoles negros o pintos cocidos
+    household: 1 cucharada
+  - id: pimenton
+    quantity: 0.25
+    unit: unit
+    name: pimentón pequeño finamente picado
+  - id: zanahoria
+    quantity: 8
+    unit: g
+    name: zanahoria rallada
+    household: 1 cucharada
+  - id: cilantro
+    quantity: 2
+    unit: g
+    name: cilantro picado
+    household: 2 cucharaditas
+  - id: yogur
+    quantity: 40
+    unit: g
+    name: yogur natural sin grasa
+    household: 3 cucharadas
+  - id: sal
+    unit: pinch
+    name: sal
+steps:
+  - text: Caliente una sartén seca a fuego bajo. Ponga la tortilla y reparta sobre una mitad el queso, el maíz, los fríjoles, el pimentón, la zanahoria y la mitad del cilantro. Doble la tortilla.
+    uses:
+      - tortilla
+      - queso
+      - maiz
+      - frijoles
+      - pimenton
+      - zanahoria
+  - text: Caliéntela hasta que el queso se derrita y la tortilla se dore ligeramente. Dele vuelta y dore el otro lado.
+    minutes: 4
+  - text: Mezcle el yogur con el resto del cilantro y la sal.
+    uses:
+      - cilantro
+      - yogur
+      - sal
+  - text: Corte la quesadilla en trozos y sirva enseguida con la salsa.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/quesadillas-vegetarianas-con-salsa-de-yogur-y-cilantro/
+  retrievedAt: 2026-12-24

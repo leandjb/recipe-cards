@@ -1,0 +1,45 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 36,
+  "cookMinutes": 30,
+  "description": "Sólo necesita un sartén para preparar rápidamente esta receta de hamburguesa deliciosa para una rica cena llena de proteína, fibra y hierro.",
+  "diets": [
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_tastyhamburgerskillet_fb.jpg",
+  "ingredients": [
+    "1 libra de carne molida (15% de grasa o menos)",
+    "1/3 taza de cebolla picada",
+    "1/3 taza de pimiento verde picado",
+    "2 tazas de agua",
+    "1 taza de arroz blanco crudo",
+    "1 cucharadita de ajo en polvo o 4 dientes de ajo",
+    "1 cucharada de chile en polvo",
+    "1/4 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1 lata (15 onzas) de tomates cortados con jugo",
+    "1 1/2tazas de maíz (enlatado y escurrido, congelado o cocido)",
+    "1 lata (15 onzas) de frijoles rojos, escurridos y enjuagados",
+    "1/2 taza de queso cheddar"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Cocine la carne molida, la cebolla y el pimiento en un sartén grande a fuego medio (300 °F en una parrilla eléctrica) hasta que la hamburguesa ya no esté rosada. Escurra el exceso de grasa del sartén (vea las notas).",
+    "Agregue el agua, arroz, ajo en polvo, chile en polvo, sal, pimienta, tomates en su jugo, maíz y frijoles.",
+    "Tape el sartén y cocine por alrededor de 20 minutos hasta que el arroz esté tierno.",
+    "Quite del fuego, espolvoreé el queso rallado y sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "23bd12811ef8fe1e3b3eb75b332cd3393b787018adc9b90dd82fd1bbef2b5549",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 9,
+  "slug": "deliciosa-hamburguesa-en-el-sarten",
+  "title": "Deliciosa hamburguesa en el sartén",
+  "url": "https://medlineplus.gov/spanish/recetas/deliciosa-hamburguesa-en-el-sarten/"
+}

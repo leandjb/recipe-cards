@@ -1,0 +1,75 @@
+title: Tostadas a la francesa con puré de manzana
+summary: Pan integral remojado en huevo, leche y puré de manzana, dorado en sartén.
+photo:
+  file: ./photo.jpg
+  alt: Rebanada de pan integral dorada, con canela, servida caliente en un plato.
+  source: https://medlineplus.gov/images/recipe_applesaucefrenchtoast_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - dairy
+  - spiced
+  - toasted
+times:
+  prepMinutes: 5
+  cookMinutes: 10
+methods:
+  - griddled
+mealTypes:
+  - breakfast
+diets:
+  - low-fat
+ingredients:
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: leche
+    quantity: 20
+    unit: ml
+    name: leche descremada
+    household: 4 cucharaditas
+  - id: canela
+    unit: pinch
+    name: canela en polvo
+  - id: azucar
+    quantity: 1.5
+    unit: g
+    name: azúcar
+    household: media cucharadita
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+  - id: pure
+    quantity: 10
+    unit: g
+    name: puré de manzana sin azúcar
+    household: 2 cucharaditas
+  - id: pan
+    quantity: 1
+    unit: unit
+    name: rebanada de pan integral
+steps:
+  - text: En un tazón mezcle el huevo batido, la leche, la canela, el azúcar, la vainilla y el puré de manzana. Revuelva bien.
+    uses:
+      - huevo
+      - leche
+      - canela
+      - azucar
+      - vainilla
+      - pure
+  - text: Remoje el pan hasta que esté ligeramente empapado.
+    uses:
+      - pan
+  - text: Unte una sartén con un poco de aceite. Cocine el pan a fuego medio hasta que se dore por ambos lados.
+    minutes: 4
+  - text: Sirva caliente.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tostada-francesa-con-pure-de-manzana/
+  retrievedAt: 2026-12-24

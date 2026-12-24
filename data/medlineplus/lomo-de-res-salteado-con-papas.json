@@ -1,0 +1,39 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 33,
+  "cookMinutes": 25,
+  "description": "El vinagre y el ajo le dan a este plato fácil de preparar un delicioso sabor.",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_stirfriedbeefandpotatoes_fb.jpg",
+  "ingredients": [
+    "1 y 1/2 libra de lomo de res magro",
+    "2 cucharaditas de aceite vegetal",
+    "1 diente de ajo picado",
+    "1 cucharadita de vinagre",
+    "1/8 cucharadita de sal",
+    "1/8 cucharadita de pimienta negra molida",
+    "2 cebollas grandes cortadas en rodajas",
+    "1 tomate grande cortado en rodajas",
+    "3 tazas de papas hervidas cortadas en cubitos"
+  ],
+  "instructions": [
+    "Elimine la grasa del lomo y córtelo en trozos pequeños y delgados.",
+    "En una sartén grande, caliente el aceite y saltee el ajo hasta que esté dorado.",
+    "Agregue la carne, el vinagre, la sal y la pimienta. Cocine por 6 minutos, revolviendo la carne hasta que se dore.",
+    "Agregue la cebolla y el tomate. Cocine hasta que la cebolla se vea transparente.",
+    "Sirva con las papas hervidas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "aed1135f934403733859f29fd8cac4c2cabae52bcb5d6ebf311c8816d9becc0d",
+  "prepMinutes": 45,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "lomo-de-res-salteado-con-papas",
+  "title": "Lomo de res salteado con papas",
+  "url": "https://medlineplus.gov/spanish/recetas/lomo-de-res-salteado-con-papas/"
+}

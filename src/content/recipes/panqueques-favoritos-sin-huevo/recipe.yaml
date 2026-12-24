@@ -1,0 +1,86 @@
+title: Panqueques favoritos sin huevo
+summary: Panqueques sencillos de leche y aceite, sin huevo.
+photo:
+  file: ./photo.jpg
+  alt: Panqueques dorados apilados en un plato, con la superficie lisa.
+  source: https://medlineplus.gov/images/recipe_favoritepancakeswithouteggs_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 5
+methods:
+  - griddled
+mealTypes:
+  - breakfast
+diets:
+  - vegetarian
+  - low-fat
+ingredients:
+  - id: harina
+    quantity: 39
+    unit: g
+    name: harina de trigo
+    household: 5 cucharadas
+  - id: polvo-hornear
+    quantity: 3
+    unit: g
+    name: polvo de hornear
+    household: 1 cucharadita rasa
+  - id: azucar
+    quantity: 3
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: leche
+    quantity: 60
+    unit: ml
+    name: leche descremada
+    household: un cuarto de taza
+  - id: aceite
+    quantity: 7.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita y media
+  - id: agua
+    quantity: 7.5
+    unit: ml
+    name: agua
+    household: 1 cucharadita y media
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+steps:
+  - text: Mezcle la harina, el polvo de hornear, el azúcar y la sal en un tazón.
+    uses:
+      - harina
+      - polvo-hornear
+      - azucar
+      - sal
+  - text: Combine la leche, el aceite, el agua y la vainilla. Agregue los ingredientes secos.
+    uses:
+      - leche
+      - aceite
+      - agua
+      - vainilla
+  - text: Revuelva hasta que la mezcla esté húmeda.
+  - text: Unte la sartén con un poquito de aceite y caliéntela a fuego medio. Vierta un cuarto de taza de masa por panqueque.
+  - text: Voltéelos una sola vez, cuando tengan burbujas en toda la superficie y los bordes se vean secos. Cocine hasta que el fondo esté dorado.
+    minutes: 4
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/panqueques-favoritos-sin-huevo/
+  retrievedAt: 2026-12-24

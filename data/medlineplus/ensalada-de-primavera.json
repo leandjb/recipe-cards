@@ -1,0 +1,45 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 11,
+  "cookMinutes": 0,
+  "description": "Esta rica ensalada es la mejor manera de dar la bienvenida a la primavera. Con fresas, espinacas, naranjas y nueces, sirve como acompañamiento o como un almuerzo saludable.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_springgreensalad_fb.jpg",
+  "ingredients": [
+    "6 onzas de espinacas (unas 7 tazas)",
+    "3 naranjas",
+    "1 1/2 taza de fresas partidas por la mitad",
+    "1 taza de nueces en trozos (tostadas si lo prefiere)",
+    "1 cucharadita de azúcar",
+    "1/4 de cucharadita de paprika",
+    "2 cucharadas de jugo de naranja (el jugo de 1/4 naranja)",
+    "1 cucharada de jugo de limón",
+    "1 1/2 cucharadita de vinagre",
+    "1 cucharadita de cebolla picada fina",
+    "2 cucharadas de aceite"
+  ],
+  "instructions": [
+    "Lave y seque las espinacas, córtelas en trozos y enfríelas.",
+    "Para la naranja: Pele las naranjas, retire la cáscara y la membrana de la fruta. Luego, con un cuchillo para pelar, retire con cuidado la membrana que sobre, para dejar solo la pulpa de la naranja.",
+    "Para el aderezo: Combine todos los ingredientes en un frasco y mezcle bien, o mézclelos en una licuadora.",
+    "Antes de servir, revuelva con cuidado la naranja y las fresas con las nueces y las espinacas. Añada el aderezo y mezcle bien. Sirva inmediatamente.",
+    "Refrigere lo que sobre en las siguientes 2 horas para su preservación."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "a1b56de5897c20357d14cdf4436756af66459ac35c6cad715369dc98f2c8d5f3",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "ensalada-de-primavera",
+  "title": "Ensalada de primavera",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-primavera/"
+}

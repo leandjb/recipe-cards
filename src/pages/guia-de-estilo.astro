@@ -1,0 +1,315 @@
+---
+import Button from '../components/ui/Button.astro';
+import Checkbox from '../components/ui/Checkbox.astro';
+import CheckboxChip from '../components/ui/CheckboxChip.astro';
+import CookingMethod from '../components/ui/CookingMethod.astro';
+import DifficultyRating from '../components/ui/DifficultyRating.astro';
+import Icon from '../components/ui/Icon.astro';
+import LowerThird from '../components/ui/LowerThird.astro';
+import Note from '../components/ui/Note.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { contrastRatio } from '../lib/color/contrast';
+import { copy } from '../lib/copy/es-co';
+import { cssVariableName, tokenEntries } from '../lib/design/css-variables';
+import { tokens } from '../lib/design/tokens';
+import { cookingMethods } from '../lib/domain/cooking-methods';
+import { difficultyLevels } from '../lib/domain/difficulty';
+import { noteTypes } from '../lib/domain/note-types';
+import { href } from '../lib/site/paths';
+
+// Living style guide: every token and component variant, rendered from the real code.
+const text = copy.styleGuide;
+const { color } = tokens;
+
+interface Swatch {
+  readonly name: string;
+  readonly value: string;
+  readonly background: string;
+  readonly backgroundValue: string;
+}
+
+const swatch = (
+  path: readonly string[],
+  value: string,
+  against: readonly string[],
+  againstValue: string,
+): Swatch => ({
+  name: cssVariableName(path),
+  value,
+  background: cssVariableName(against),
+  backgroundValue: againstValue,
+});
+
+// Each color is measured against the background it is meant to be used with.
+const roleSwatches: Swatch[] = [
+  swatch(['color', 'page'], color.page, ['color', 'text'], color.text),
+  swatch(['color', 'surface'], color.surface, ['color', 'text'], color.text),
+  swatch(['color', 'text'], color.text, ['color', 'page'], color.page),
+  swatch(['color', 'textMuted'], color.textMuted, ['color', 'page'], color.page),
+  swatch(['color', 'accent'], color.accent, ['color', 'page'], color.page),
+  swatch(['color', 'onAccent'], color.onAccent, ['color', 'accent'], color.accent),
+  swatch(['color', 'border'], color.border, ['color', 'page'], color.page),
+  swatch(['color', 'focus'], color.focus, ['color', 'page'], color.page),
+  swatch(['color', 'rating'], color.rating, ['color', 'page'], color.page),
+];
+
+const noteSwatches: Swatch[] = noteTypes.flatMap(({ id }) => {
+  const { background, border } = color.note[id];
+  return [
+    swatch(['color', 'note', id, 'background'], background, ['color', 'text'], color.text),
+    swatch(
+      ['color', 'note', id, 'border'],
+      border,
+      ['color', 'note', id, 'background'],
+      background,
+    ),
+  ];
+});
+
+const ratio = new Intl.NumberFormat('es-CO', { maximumFractionDigits: 1 });
+const contrastOf = ({ value, backgroundValue }: Swatch): string =>
+  `${ratio.format(contrastRatio(value, backgroundValue))}:1`;
+
+const fontSizes = tokenEntries(tokens.font.size, ['font', 'size']);
+const spaces = tokenEntries(tokens.space, ['space']);
+
+const iconNames = Object.keys(import.meta.glob('../assets/icons/*.svg'))
+  .map((path) => path.replace(/^.*\/(.+)\.svg$/, '$1'))
+  .sort();
+---
+
+<BaseLayout title={text.title} noindex>
+  <main class="guide">
+    <h1>{text.title}</h1>
+    <p>{text.intro}</p>
+
+    {[
+      { heading: text.sections.colors, swatches: roleSwatches },
+      { heading: text.sections.noteColors, swatches: noteSwatches },
+    ].map(({ heading, swatches }) => (
+      <section>
+        <h2>{heading}</h2>
+        <ul class="guide__swatches">
+          {swatches.map((entry) => (
+            <li class="guide__swatch" data-token={entry.name}>
+              <span class="guide__chip" style={`background-color: var(${entry.name})`} />
+              <span class="guide__details">
+                <code>{entry.name}</code>
+                <span>{entry.value}</span>
+                <span>
+                  <span class="guide__ratio">{contrastOf(entry)}</span> {text.contrastOn}{' '}
+                  <code>{entry.background}</code>
+                </span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <section>
+      <h2>{text.sections.fontSizes}</h2>
+      <ul class="guide__list">
+        {fontSizes.map(([name, value]) => (
+          <li data-token={name}>
+            <code>
+              {name}: {value}
+            </code>
+            <p class="guide__sample" style={`font-size: var(${name})`}>
+              {text.fontSample}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{text.sections.space}</h2>
+      <ul class="guide__list">
+        {spaces.map(([name, value]) => (
+          <li class="guide__space" data-token={name}>
+            <code>
+              {name}: {value}
+            </code>
+            <span class="guide__bar" style={`inline-size: var(${name})`} />
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{text.sections.buttons}</h2>
+      <div class="guide__row">
+        <Button variant="primary" href={href('/')}>
+          {text.primaryLabel}
+        </Button>
+        <Button variant="primary" disabled>
+          {text.primaryLabel}
+        </Button>
+        <Button id="focus-sample">{text.secondaryLabel}</Button>
+        <Button disabled>{text.secondaryLabel}</Button>
+      </div>
+    </section>
+
+    <section>
+      <h2>{text.sections.chips}</h2>
+      <div class="guide__row">
+        <CheckboxChip name="equipo" value="stove">
+          {copy.equipment.stove}
+        </CheckboxChip>
+        <CheckboxChip name="equipo" value="oven" checked>
+          {copy.equipment.oven}
+        </CheckboxChip>
+      </div>
+    </section>
+
+    <section>
+      <h2>{text.sections.checklist}</h2>
+      <Checkbox name="ingrediente" value="pollo">
+        {text.checklistFirst}
+      </Checkbox>
+      <Checkbox name="ingrediente" value="aceite" checked>
+        {text.checklistSecond}
+      </Checkbox>
+    </section>
+
+    <section>
+      <h2>{text.sections.notes}</h2>
+      <div class="guide__stack">
+        {noteTypes.map(({ id }) => (
+          <Note type={id}>{text.noteSample}</Note>
+        ))}
+      </div>
+    </section>
+
+    <section>
+      <h2>{text.sections.difficulty}</h2>
+      <ul class="guide__list">
+        {difficultyLevels.map((level) => (
+          <li>
+            <DifficultyRating level={level} />
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{text.sections.cookingMethods}</h2>
+      <ul class="guide__grid">
+        {cookingMethods.map(({ id }) => (
+          <li>
+            <CookingMethod method={id} />
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{text.sections.lowerThird}</h2>
+      <LowerThird>
+        {text.lowerThirdLabel}
+        <Button slot="actions">{text.lowerThirdAction}</Button>
+      </LowerThird>
+    </section>
+
+    <section>
+      <h2>{text.sections.icons}</h2>
+      <ul class="guide__grid">
+        {iconNames.map((name) => (
+          <li class="guide__icon" data-icon={name}>
+            <Icon name={name} />
+            <code>{name}</code>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .guide {
+    inline-size: min(100% - 2 * var(--space-m), 75rem);
+    margin-inline: auto;
+    padding-block-end: var(--space-3xl);
+  }
+
+  section {
+    margin-block-start: var(--space-2xl);
+  }
+
+  ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  code {
+    font-size: var(--font-size-small);
+    overflow-wrap: anywhere;
+  }
+
+  .guide__swatches,
+  .guide__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-m);
+  }
+
+  .guide__swatch {
+    display: flex;
+    gap: var(--space-s);
+    align-items: flex-start;
+  }
+
+  .guide__chip {
+    flex: none;
+    inline-size: var(--space-3xl);
+    block-size: var(--space-3xl);
+    border: var(--size-border-width) solid var(--color-border);
+    border-radius: var(--radius-control);
+  }
+
+  .guide__details {
+    display: grid;
+    gap: var(--space-2xs);
+  }
+
+  .guide__ratio {
+    font-weight: var(--font-weight-bold);
+  }
+
+  .guide__list,
+  .guide__stack {
+    display: grid;
+    gap: var(--space-m);
+  }
+
+  .guide__sample {
+    margin: var(--space-2xs) 0 0;
+    font-family: var(--font-display);
+    line-height: var(--font-line-height-heading);
+  }
+
+  .guide__space {
+    display: grid;
+    gap: var(--space-2xs);
+  }
+
+  .guide__bar {
+    display: block;
+    block-size: var(--space-m);
+    background-color: var(--color-text);
+  }
+
+  .guide__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-m);
+    align-items: center;
+  }
+
+  .guide__icon {
+    display: flex;
+    gap: var(--space-xs);
+    align-items: center;
+  }
+</style>

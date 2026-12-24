@@ -1,0 +1,78 @@
+title: Masa de pizza sin levadura
+summary: Una pizza pequeña de masa rápida sin levadura, lista para cubrir a su gusto.
+photo:
+  file: ./photo.jpg
+  alt: Pizza pequeña de borde dorado cubierta con salsa de tomate y queso derretido.
+  source: https://medlineplus.gov/images/recipe_noyeastpizzacrust_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - toasted
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - oven-baked
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - vegetarian
+ingredients:
+  - id: harina
+    quantity: 28
+    unit: g
+    name: harina de trigo
+    household: 3 cucharadas y media
+  - id: polvo-hornear
+    quantity: 0.5
+    unit: g
+    name: polvo de hornear
+    household: una pizca generosa
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: leche
+    quantity: 20
+    unit: ml
+    name: leche descremada
+    household: 1 cucharada y media
+  - id: aceite
+    quantity: 5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: cubierta
+    unit: to-taste
+    name: salsa de tomate
+    preparation: con los ingredientes que le gusten
+steps:
+  - text: Mezcle la harina, el polvo de hornear y la sal. Agregue la leche y el aceite hasta formar una masa suave.
+    uses:
+      - harina
+      - polvo-hornear
+      - sal
+      - leche
+      - aceite
+  - text: Amásela seis u ocho veces sobre la mesa enharinada, hasta que esté lisa y no se pegue. Tápela con el tazón y déjela reposar.
+    minutes: 10
+  - text: Precaliente el horno a 200 °C. Estire la masa en un círculo de 15 centímetros sobre una bandeja.
+  - text: Hornee la masa sola.
+    minutes: 8
+  - text: Sáquela, cúbrala con la salsa y los ingredientes, y hornéela hasta que dore. Sírvala caliente.
+    minutes: 12
+    uses:
+      - cubierta
+notes:
+  - type: substitution
+    text: Puede usar la mitad de harina integral. La masa queda un poco más firme.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/masa-de-pizza-sin-levadura/
+  retrievedAt: 2026-12-24

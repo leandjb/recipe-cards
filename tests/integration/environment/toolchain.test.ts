@@ -1,0 +1,99 @@
+import {
+  accessSync,
+  constants,
+  readFileSync,
+  rmSync,
+  mkdtempSync,
+  statSync,
+  writeFileSync,
+} from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { describe, it, expect } from 'vitest';
+
+const repoRoot = fileURLToPath(new URL('../../../', import.meta.url));
+
+const readPackageManager = (): string => {
+  const manifest = JSON.parse(readFileSync(join(repoRoot, 'package.json'), 'utf8')) as {
+    packageManager?: string;
+  };
+  return manifest.packageManager ?? '';
+};
+
+describe('container toolchain', () => {
+  it('runs Node.js 24', () => {
+    // Arrange
+    const expectedMajor = '24.';
+
+    // Act
+    const version = process.versions.node;
+
+    // Assert
+    expect(version.startsWith(expectedMajor)).toBe(true);
+  });
+
+  it('runs the pnpm version declared in packageManager', () => {
+    // Arrange
+    const declared = readPackageManager();
+
+    // Act
+    const installed = execFileSync('pnpm', ['--version'], { encoding: 'utf8' }).trim();
+
+    // Assert
+    expect(declared).toBe(`pnpm@${installed}`);
+  });
+
+  it('provides an executable Chromium at CHROME_PATH or /usr/bin/chromium', () => {
+    // Arrange
+    const chromium = process.env['CHROME_PATH'] ?? '/usr/bin/chromium';
+
+    // Act
+    const check = (): void => {
+      accessSync(chromium, constants.X_OK);
+    };
+
+    // Assert
+    expect(check).not.toThrow();
+  });
+
+  it('provides ImageMagick 7 through the magick command', () => {
+    // Arrange
+    const expectedBanner = /ImageMagick 7\./;
+
+    // Act
+    const output = execFileSync('magick', ['-version'], { encoding: 'utf8' });
+
+    // Assert
+    expect(output).toMatch(expectedBanner);
+  });
+
+  it('provides rsvg-convert to rasterize SVG files', () => {
+    // Arrange
+    const expectedBanner = /rsvg-convert version/;
+
+    // Act
+    const output = execFileSync('rsvg-convert', ['--version'], { encoding: 'utf8' });
+
+    // Assert
+    expect(output).toMatch(expectedBanner);
+  });
+
+  it('writes workspace files owned by the container UID and GID', () => {
+    // Arrange
+    const probeDir = mkdtempSync(join(repoRoot, '.toolchain-probe-'));
+    const probeFile = join(probeDir, 'probe.txt');
+
+    try {
+      // Act
+      writeFileSync(probeFile, 'probe');
+      const stats = statSync(probeFile);
+
+      // Assert
+      expect(stats.uid).toBe(process.getuid?.());
+      expect(stats.gid).toBe(process.getgid?.());
+    } finally {
+      rmSync(probeDir, { recursive: true, force: true });
+    }
+  });
+});

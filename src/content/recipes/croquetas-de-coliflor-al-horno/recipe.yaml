@@ -1,0 +1,80 @@
+title: Croquetas de coliflor al horno
+summary: Croquetas de coliflor rallada con queso, horneadas hasta quedar doradas.
+photo:
+  file: ./photo.jpg
+  alt: Croquetas pequeñas de coliflor y queso, doradas, sobre papel para hornear.
+  source: https://medlineplus.gov/images/recipe_bakedcauliflowertots_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 20
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 12
+    text: Cocine las croquetas en la freidora de aire a 190 °C hasta que doren.
+mealTypes:
+  - snack
+  - side
+diets:
+  - vegetarian
+  - low-carb
+ingredients:
+  - id: coliflor
+    quantity: 71
+    unit: g
+    name: coliflor
+    household: dos tercios de taza
+    preparation: rallada gruesa
+  - id: huevo
+    quantity: 17
+    unit: ml
+    name: huevo batido
+    household: 1 cucharada
+  - id: harina
+    quantity: 8
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+  - id: queso
+    quantity: 9.5
+    unit: g
+    name: queso cheddar bajo en grasa
+    household: 1 cucharada y media
+    preparation: rallado
+  - id: sal
+    unit: pinch
+    name: sal
+steps:
+  - text: Precaliente el horno a 200 °C. Forre una bandeja con papel para hornear o papel aluminio.
+  - text: Ralle la coliflor por el lado grueso del rallador.
+    uses:
+      - coliflor
+  - text: En un tazón, mezcle bien la coliflor, el huevo, la harina, el queso y la sal.
+    uses:
+      - coliflor
+      - huevo
+      - harina
+      - queso
+      - sal
+  - text: Apriete la mezcla para formar unas cinco croquetas y póngalas separadas en la bandeja.
+  - text: Hornéelas hasta que estén cocidas y doradas. Vigílelas para que no se quemen.
+    minutes: 20
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/croquetas-de-coliflor-al-horno/
+  retrievedAt: 2026-12-24

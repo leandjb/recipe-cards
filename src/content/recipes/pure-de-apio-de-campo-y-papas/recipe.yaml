@@ -1,0 +1,72 @@
+title: Puré de apio de campo y papas
+summary: Puré cremoso de chirivía y papa, con yogur, ajo y un poco de margarina.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de puré blanco cremoso de papa y chirivía, servido caliente.
+  source: https://medlineplus.gov/images/recipe_mashedparsnipsandpotatoes_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - earthy
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 25
+methods:
+  - boiled
+mealTypes:
+  - dinner
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: chirivia
+    quantity: 38
+    unit: g
+    name: chirivía (apio de campo)
+    household: 1 trozo pequeño
+  - id: papa
+    quantity: 76
+    unit: g
+    name: papa
+    household: 1 papa pequeña
+  - id: yogur
+    quantity: 20
+    unit: g
+    name: yogur natural
+    household: 1 cucharada y media
+  - id: condimentos
+    unit: pinch
+    name: sal, pimienta y ajo en polvo
+  - id: margarina
+    quantity: 2.5
+    unit: g
+    name: margarina o mantequilla
+    household: media cucharadita
+steps:
+  - text: Junte los ingredientes y las herramientas de cocina. Frote la chirivía con un cepillo limpio bajo el chorro de agua y pélela si hace falta.
+    uses:
+      - chirivia
+  - text: Corte la chirivía y la papa en trozos del mismo tamaño.
+    uses:
+      - papa
+  - text: Cubra los trozos con agua fría en una olla. Hierva y baje el fuego hasta que estén suaves.
+    minutes: 18
+  - text: Escurra las verduras y aplástelas. Añada el yogur, los condimentos y la margarina. Sirva caliente.
+    uses:
+      - yogur
+      - condimentos
+      - margarina
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pure-de-apio-de-campo-y-papas/
+  retrievedAt: 2026-12-24

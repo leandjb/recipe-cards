@@ -1,0 +1,106 @@
+title: Cazuela de arroz picante
+summary: Arroz con carne molida, tomate y ají, cocinado en un sartén y terminado con queso.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con arroz rojizo, carne molida y queso cheddar derretido por encima.
+  source: https://medlineplus.gov/images/recipe_spicyricecasserole_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - herbal
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+ingredients:
+  - id: carne
+    quantity: 57
+    unit: g
+    name: carne molida de res magra
+    household: 3 cucharadas
+  - id: cebolla
+    quantity: 14
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: jalapeno
+    quantity: 2
+    unit: g
+    name: ají jalapeño
+    household: 1 cucharadita
+    preparation: picado
+  - id: arroz
+    quantity: 23
+    unit: g
+    name: arroz sin cocinar
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 45
+    unit: g
+    name: tomate picado con su jugo
+    household: un cuarto de taza
+  - id: agua
+    quantity: 60
+    unit: ml
+    name: agua
+    household: un cuarto de taza
+  - id: chile
+    quantity: 1
+    unit: g
+    name: ají en polvo
+    household: un cuarto de cucharadita
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: queso
+    quantity: 7
+    unit: g
+    name: queso cheddar
+    household: 1 cucharada
+    preparation: rallado
+steps:
+  - text: Dore la carne en un sartén a fuego medio alto.
+    uses:
+      - carne
+  - text: Agregue la cebolla y el jalapeño, y cocine hasta que estén blandos.
+    minutes: 8
+    uses:
+      - cebolla
+      - jalapeno
+  - text: Agregue el arroz, el tomate, el agua y las especias. Revuelva hasta que hierva.
+    uses:
+      - arroz
+      - tomate
+      - agua
+      - chile
+      - oregano
+      - sal
+  - text: Baje a fuego medio bajo y cocine a fuego lento. Agregue un chorrito de agua si se seca.
+    minutes: 20
+  - text: Espolvoree el queso y sirva.
+    uses:
+      - queso
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/cazuela-de-arroz-picante/
+  retrievedAt: 2026-12-24

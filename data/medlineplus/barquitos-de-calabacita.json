@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 30,
+  "description": "Esta receta de barquitos de calabacita no tiene carne y es una gran opción para comer más verduras.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_zucchinipizzaboats_fb.jpg",
+  "ingredients": [
+    "2 calabacitas medianas o 3 calabacitas pequeñas",
+    "1/2 taza de salsa de tomate para pasta",
+    "1/2 taza de queso mozzarella rallado",
+    "2 cucharadas de queso parmesano"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F.",
+    "Corte cada calabacita por la mitad a lo largo. Utilice una cuchara para raspar y sacar cuidadosamente el centro con semillas de la calabacita.",
+    "Coloque las mitades de la calabacita en un recipiente para hornear pequeño. Con una cuchara, vierta la salsa para pasta dentro de cada mitad. Cubra con queso mozzarella y queso parmesano.",
+    "Hornee de 25 a 30 minutos o hasta que la calabacita puede perforarse con un tenedor y el queso esté burbujeante y dorado. Sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "side"
+  ],
+  "photoSha256": "26a7c779ee05b5a6a4357af8992e7d2bfa277dc8b0558b8423440e617410ca53",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "barquitos-de-calabacita",
+  "title": "Barquitos de calabacita",
+  "url": "https://medlineplus.gov/spanish/recetas/barquitos-de-calabacita/"
+}

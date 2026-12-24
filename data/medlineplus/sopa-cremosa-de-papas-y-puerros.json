@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 30,
+  "description": "Esta sopa cremosa de papas y puerros baja en sodio es perfecta para un plato abundante, saludable y que alcance para muchos comensales.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_creamypotatoleeksoup_fb.jpg",
+  "ingredients": [
+    "3 puerros (unas 3 tazas en rodajas)",
+    "3 papas (unas 3 tazas en rodajas)",
+    "2 cucharadas de mantequilla o margarina",
+    "4 1/2 tazas de caldo de pollo",
+    "1/4 taza de leche baja en grasa (1%)",
+    "2 dientes de ajo finamente picado o 1/2 cucharadita de ajo en polvo",
+    "1/2 cucharadita de pimienta negra"
+  ],
+  "instructions": [
+    "Quite la raíz y las hojas verdes superiores de los puerros. Corte por la mitad a lo largo y enjuague bien. Corte transversalmente en rebanadas de 1/4 de pulgada.",
+    "Limpie las papas bien y corte en cubos pequeños.",
+    "Derrita la mantequilla o margarina en una cacerola de 2 cuartos sobre fuego medio; añada el ajo y los puerros picados. Cocine hasta que estén suaves.",
+    "Agregue las papas y suficiente caldo para cubrirlas. Tape la cacerola y cocine a fuego lento hasta que las papas estén suaves. Aplástelas con un machucador de papas o tenedor hasta que las papas queden bien suaves.",
+    "Añada el caldo restante, la leche y la pimienta. Cocine a fuego lento por 5 minutos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "soup"
+  ],
+  "photoSha256": "d3cf516b7ad55ebb4759584b0a99c32e7faa7c48572be37c5fddf665d1345eea",
+  "prepMinutes": 30,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "sopa-cremosa-de-papas-y-puerros",
+  "title": "Sopa cremosa de papas y puerros",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-cremosa-de-papas-y-puerros/"
+}

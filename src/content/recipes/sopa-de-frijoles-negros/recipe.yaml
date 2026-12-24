@@ -1,0 +1,101 @@
+title: Sopa de fríjoles negros
+summary: Sopa espesa de fríjoles negros con papa, tomate, comino y limón.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa oscura de fríjoles negros con cilantro picado encima.
+  source: https://medlineplus.gov/images/recipe_blackbeansoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - earthy
+  - spiced
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - lunch
+  - soup
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: cebolla
+    quantity: 13
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: tomate
+    quantity: 34
+    unit: g
+    name: tomate en trozos
+    household: 2 cucharadas
+  - id: frijoles
+    quantity: 58
+    unit: g
+    name: fríjoles negros cocidos con su líquido
+    household: 4 cucharadas
+  - id: papa
+    quantity: 0.25
+    unit: unit
+    name: papa pelada y en trozos
+  - id: agua
+    quantity: 80
+    unit: ml
+    name: agua
+    household: un tercio de taza
+  - id: especias
+    unit: pinch
+    name: cilantro picado y comino
+  - id: limon
+    quantity: 6.5
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita y media
+  - id: picante
+    unit: to-taste
+    name: salsa picante
+steps:
+  - text: Caliente el aceite en una olla a fuego medio. Sofría la cebolla dos minutos. Agregue el ajo y el tomate y cocine dos minutos más, revolviendo seguido.
+    minutes: 4
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+      - tomate
+  - text: Agregue los fríjoles, la papa y el agua. Deje que hierva y baje a fuego medio. Tape y cocine.
+    minutes: 20
+    uses:
+      - frijoles
+      - papa
+      - agua
+  - text: Agregue el cilantro, el comino, el limón y la salsa picante. Revuelva y cocine. Sirva caliente.
+    minutes: 10
+    uses:
+      - especias
+      - limon
+      - picante
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-frijoles-negros/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,104 @@
+title: Ensalada vaquera vegetariana
+summary: Fríjoles con maíz, tomate, cebollín y cilantro, aliñados con limón y aceite.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de fríjoles con maíz amarillo, tomate en trozos, aguacate y cilantro.
+  source: https://medlineplus.gov/images/recipe_vegetariancowboysalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - salty
+  - earthy
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - lunch
+  - side
+  - salad
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: frijoles
+    quantity: 35
+    unit: g
+    name: fríjoles cabecita negra o fríjoles negros de lata
+    household: 3 cucharadas
+    preparation: escurridos y enjuagados
+  - id: maiz
+    quantity: 17
+    unit: g
+    name: maíz tierno
+    household: 2 cucharadas
+  - id: cilantro
+    unit: to-taste
+    name: cilantro
+    preparation: picado fino
+  - id: cebollin
+    quantity: 5
+    unit: g
+    name: cebollín
+    household: 2 cucharaditas
+    preparation: picado fino
+  - id: tomate
+    quantity: 24
+    unit: g
+    name: tomate
+    household: 2 cucharadas
+    preparation: en trozos
+  - id: aguacate
+    quantity: 10
+    unit: g
+    name: aguacate
+    household: 1 cucharada
+    preparation: en trozos
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: vinagre
+    quantity: 2
+    unit: ml
+    name: vinagre o jugo de limón
+    household: media cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Escurra y enjuague los fríjoles y el maíz.
+    uses:
+      - frijoles
+      - maiz
+  - text: Pique fino el cilantro y el cebollín. Corte el tomate y el aguacate en trozos.
+    uses:
+      - cilantro
+      - cebollin
+      - tomate
+      - aguacate
+  - text: Mezcle todo en un tazón.
+  - text: En una taza, mezcle el aceite, el vinagre, la sal y la pimienta. Viértalo sobre la ensalada y revuelva suave.
+    uses:
+      - aceite
+      - vinagre
+      - sal
+      - pimienta
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-vaquera-vegetariana/
+  retrievedAt: 2026-12-24

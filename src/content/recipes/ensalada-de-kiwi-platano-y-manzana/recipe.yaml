@@ -1,0 +1,101 @@
+title: Ensalada de kiwi, banano y manzana
+summary: Kiwi, banano y manzana en cubitos con un aliño de limón, miel y menta.
+photo:
+  file: ./photo.jpg
+  alt: Cubitos de kiwi verde, banano y manzana con hojas de menta en un tazón.
+  source: https://medlineplus.gov/images/recipe_kiwibananaandapplesalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: limon
+    quantity: 4
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: cebolla
+    quantity: 1
+    unit: g
+    name: cebolla dulce
+    household: un cuarto de cucharadita
+    preparation: picada fina
+  - id: vinagre
+    quantity: 1
+    unit: ml
+    name: vinagre
+    household: un cuarto de cucharadita
+  - id: miel
+    quantity: 1
+    unit: ml
+    name: miel
+    household: un cuarto de cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: kiwi
+    quantity: 25
+    unit: g
+    name: kiwi pelado
+    household: un tercio de kiwi
+  - id: banano
+    quantity: 20
+    unit: g
+    name: banano
+    household: 3 rodajas
+  - id: manzana
+    quantity: 30
+    unit: g
+    name: manzana o pera
+    household: 3 cucharadas
+    preparation: en cubitos
+  - id: menta
+    unit: to-taste
+    name: menta fresca
+    preparation: picada
+steps:
+  - text: Mezcle el limón, el aceite, la cebolla, el vinagre, la miel y la sal en un tazón.
+    uses:
+      - limon
+      - aceite
+      - cebolla
+      - vinagre
+      - miel
+      - sal
+  - text: Pique el kiwi, el banano y la manzana en cubitos.
+    uses:
+      - kiwi
+      - banano
+      - manzana
+  - text: Agregue la fruta y la menta al aliño, y revuelva para cubrirla bien.
+    uses:
+      - menta
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-kiwi-platano-y-manzana/
+  retrievedAt: 2026-12-24

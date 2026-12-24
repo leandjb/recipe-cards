@@ -1,0 +1,55 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CookingPage from '../../../components/cooking/CookingPage.astro';
+
+export const getStaticPaths = async () => {
+  const entries = await getCollection('recipes');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { recipe: entry.data, slug: entry.id },
+  }));
+};
+
+interface Props {
+  recipe: CollectionEntry<'recipes'>['data'];
+  slug: string;
+}
+
+const { recipe, slug } = Astro.props;
+---
+
+<BaseLayout
+  title={`Cocinando: ${recipe.title}`}
+  description={recipe.summary}
+  noindex
+  showBrandHeader={false}
+>
+  <CookingPage recipe={recipe} slug={slug} />
+</BaseLayout>
+
+<script>
+  import { initCookingPage } from '../../../client/cooking/cooking-page';
+  import { initFontScale } from '../../../client/cooking/font-scale';
+  import { createWakeLock } from '../../../client/cooking/wake-lock';
+  import { initTimerView } from '../../../client/cooking/timer-view';
+
+  initCookingPage(document);
+  initFontScale(document);
+  initTimerView(document);
+
+  const wakeLock = createWakeLock({ navigator, document });
+  void wakeLock.acquire();
+
+  const root = document.querySelector<HTMLElement>('[data-cooking-root]');
+  root?.addEventListener('cooking:finish', () => {
+    void wakeLock.release();
+  });
+  root?.querySelector('[data-cooking-exit]')?.addEventListener('click', () => {
+    void wakeLock.release();
+  });
+  window.addEventListener('beforeunload', () => {
+    void wakeLock.release();
+  });
+</script>

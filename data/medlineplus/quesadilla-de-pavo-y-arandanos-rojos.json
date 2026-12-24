@@ -1,0 +1,30 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 32,
+  "cookMinutes": 5,
+  "description": "¡El pavo y los arándanos rojos no son solo para las fiestas de fin de año! Pruebe esta receta de quesadilla de pavo y arándanos para una comida agridulce rápida y fácil.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_turkeycranberryquesadilla_fb.jpg",
+  "ingredients": [
+    "1 tortilla de harina integral de 8 pulgadas",
+    "2 cucharadas de queso mozzarella rallado",
+    "2 cucharadas de salsa de arándanos rojos o arándanos secos",
+    "2 cucharadas de pavo cocido, picado o rallado",
+    "1/3 taza de espinacas"
+  ],
+  "instructions": [
+    "Esparza el queso rallado en forma uniforme sobre la mitad de la tortilla. Agregue la salsa de arándanos o los arándanos secos, el pavo y las espinacas. Doble la tortilla por la mitad sobre el relleno.",
+    "Caliente una sartén mediana a fuego medio (300° F si usa una sartén eléctrica). Rocíe ligeramente la sartén con aceite en spray para cocinar y ponga la quesadilla en la sartén. Cocine entre 2 y 3 minutos por cada lado o hasta que esté dorada por fuera y caliente por dentro.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch"
+  ],
+  "photoSha256": "19880db4b8958fe33fa945f91c0344680c2bd58effb65cfd81a48eec169c4503",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "quesadilla-de-pavo-y-arandanos-rojos",
+  "title": "Quesadilla de pavo y arándanos rojos",
+  "url": "https://medlineplus.gov/spanish/recetas/quesadilla-de-pavo-y-arandanos-rojos/"
+}

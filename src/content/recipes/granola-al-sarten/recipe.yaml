@@ -1,0 +1,82 @@
+title: Granola al sartén
+summary: Granola casera de avena, miel y semillas de girasol, tostada en el sartén.
+photo:
+  file: ./photo.jpg
+  alt: Granola dorada con semillas de girasol y uvas pasas en un frasco de vidrio.
+  source: https://medlineplus.gov/images/recipe_skilletgranola_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - toasted
+  - fruity
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - breakfast
+diets:
+  - low-sodium
+ingredients:
+  - id: aceite
+    quantity: 5.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: miel
+    quantity: 3
+    unit: ml
+    name: miel o azúcar morena
+    household: media cucharadita
+  - id: leche-polvo
+    quantity: 1
+    unit: g
+    name: leche en polvo
+    household: 1 cucharadita
+  - id: vainilla
+    unit: to-taste
+    name: esencia de vainilla
+    household: unas gotas
+  - id: avena
+    quantity: 24
+    unit: g
+    name: avena en hojuelas
+    household: un cuarto de taza
+  - id: semillas
+    quantity: 4.5
+    unit: g
+    name: semillas de girasol
+    household: 1 cucharadita y media
+  - id: pasas
+    quantity: 9.5
+    unit: g
+    name: uvas pasas
+    household: 1 cucharada
+steps:
+  - text: Caliente el aceite y la miel en un sartén a fuego medio por un minuto. Agregue la leche en polvo y la vainilla.
+    uses:
+      - aceite
+      - miel
+      - leche-polvo
+      - vainilla
+  - text: Agregue la avena y las semillas, y revuelva hasta que queden cubiertas. Siga revolviendo hasta que la avena dore un poco.
+    minutes: 6
+    uses:
+      - avena
+      - semillas
+  - text: Retire del fuego y agregue las uvas pasas.
+    uses:
+      - pasas
+  - text: Déjela enfriar antes de guardarla.
+notes:
+  - type: grandma-secret
+    text: No se aleje de la estufa. La avena pasa de dorada a quemada en un momento.
+  - type: storage
+    text: Guárdela en un frasco de vidrio o plástico bien tapado.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/granola-al-sarten/
+  retrievedAt: 2026-12-24

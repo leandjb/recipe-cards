@@ -1,0 +1,91 @@
+title: Cuscús con zanahorias, nueces y pasas
+summary: Cuscús tostado con nueces, zanahoria, uvas pasas y canela, listo en minutos.
+photo:
+  file: ./photo.jpg
+  alt: Cuscús suelto con zanahoria rallada, uvas pasas y trocitos de nuez en un plato.
+  source: https://medlineplus.gov/images/recipe_couscouswithcarrots_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - spiced
+  - toasted
+  - fruity
+times:
+  prepMinutes: 5
+  cookMinutes: 12
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - side
+diets:
+  - dairy-free
+ingredients:
+  - id: cuscus
+    quantity: 43
+    unit: g
+    name: cuscús integral
+    household: un cuarto de taza
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite de oliva
+    household: un cuarto de cucharadita
+  - id: nueces
+    quantity: 4
+    unit: g
+    name: nueces
+    household: media cucharada
+    preparation: picadas gruesas
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra
+  - id: canela
+    unit: pinch
+    name: canela en polvo
+  - id: agua
+    quantity: 60
+    unit: ml
+    name: agua
+    household: un cuarto de taza
+  - id: pasas
+    quantity: 4.5
+    unit: g
+    name: uvas pasas
+    household: 1 cucharadita y media
+  - id: zanahoria
+    quantity: 14
+    unit: g
+    name: zanahoria
+    household: 2 cucharadas
+    preparation: rallada
+steps:
+  - text: Ponga una olla pequeña a fuego medio. Revuelva el cuscús con el aceite, las nueces, la sal, la pimienta y la canela hasta que dore.
+    uses:
+      - cuscus
+      - aceite
+      - nueces
+      - sal
+      - pimienta
+      - canela
+  - text: Agregue el agua poco a poco, luego las uvas pasas y la zanahoria. Tape y lleve a hervir a fuego alto.
+    uses:
+      - agua
+      - pasas
+      - zanahoria
+  - text: Retire del fuego y déjelo reposar tapado.
+    minutes: 10
+  - text: Suéltelo con un tenedor y sírvalo de una vez.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/cuscus-con-zanahorias-nueces-y-pasas/
+  retrievedAt: 2026-12-24

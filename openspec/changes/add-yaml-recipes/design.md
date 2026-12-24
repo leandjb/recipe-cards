@@ -99,6 +99,7 @@ The schema and the validator are shared by three consumers (DRY):
 - **Schema:** `src/lib/recipe/schema.ts` exports `createRecipeSchema(z, photoFile)`. Zod and the photo-file schema are injected, so `src/lib` never imports Astro.
   - `src/content.config.ts` passes `z` from `astro/zod` and `image()` to a `glob({ pattern: '*/recipe.yaml', base })` collection. `base` defaults to `./src/content/recipes` and can be overridden by `RECIPES_DIR`, used only by the build-failure integration test.
   - Unit tests and the command-line checker pass `z` and a string schema that checks the photo file exists.
+  - `zod` is a direct dependency pinned to the exact version Astro bundles, so `src/lib/recipe/` imports its types without importing Astro, and the injected `z` from `astro/zod` is the same instance.
 - **Validator:** `src/lib/recipe/validate.ts` exports `validateRecipe(raw, context): Issue[]` with `Issue = { slug, path, message }`. It runs the schema, then structural refinements (unique ids, references, unused ingredients, alternatives), then content rules (D4). The checker, the tests and the build all report the same paths.
 
 ### D4. Content rules
@@ -127,11 +128,20 @@ Node-only modules in `src/tools/importer/`, run with `node src/tools/importer/cl
 | `snapshot.ts` | Writes `data/medlineplus/<slug>.json` with sorted keys, 2-space indentation and a trailing newline |
 | `photo.ts` | See D6 |
 | `scaffold.ts` | See D7 |
-| `cli.ts` | `pnpm import:medlineplus [--slug <slug>] [--refresh]` runs categories, then recipe pages, then photos, then scaffolds. It prints a summary and exits non-zero if any recipe failed |
+| `cli.ts` | `pnpm import:medlineplus [--slug <slug>] [--refresh]` runs categories, then recipe pages, then photos, then scaffolds. It prints a summary and exits non-zero if any recipe failed. The category map is cached in `data/medlineplus-categories.json`, so a re-run without `--refresh` makes no request. `runImport()` is exported, so the integration test runs it in-process against a local server (`MEDLINEPLUS_BASE_URL`) with a no-op sleep, while the CLI keeps the real one-second interval |
 
 Snapshot shape: `slug`, `url`, `retrievedAt`, `title`, `description`, `author`, `prepMinutes`, `cookMinutes`, `servings`, `carbohydratesPerServingGrams` (or `null`), `ingredients[]`, `instructions[]`, `mealTypes[]`, `diets[]`, `imageUrl`, `photoSha256`.
 
-Fixtures are three recipe pages (JSON-LD, HTML-only, missing nutrition) and two category pages saved under `tests/fixtures/medlineplus/` once during implementation. Spanish content in fixtures is exempt from the English-only check.
+Extraction policies, from a survey of all 238 pages during implementation:
+
+- **Per-field fallback:** each field comes from JSON-LD when present and valid, otherwise from the markup. Two pages report `carbohydrateContent: null` and one reports `25 grams`; one reports the invalid duration `PT6-12H`.
+- **Times in markup:** ranges such as `20 a 30 minutos` or `6 a 8 horas` use the lower bound; `1 hora y 15 minutos` sums to 75. A missing time is 0. Chilling time (`Tiempo de enfriamiento`) is not cooking time.
+- **Servings:** the first integer of `recipeYield` (`7 porciones`, `1 porción`, `6 servings`) or of `Porciones: 6`.
+- **Share image:** `og:image` first, then the JSON-LD entry ending in `_fb.jpg`. `og:image` is correct on all 238 pages, while two JSON-LD image URLs are malformed.
+- **Author:** the JSON-LD author name, then `Héroe de Alimentos` when the Food Hero block is present. Otherwise the recipe fails; no author is invented. All 36 pages without JSON-LD carry the Food Hero block.
+- Three pages have no carbohydrate value (`arroz-con-pollo`, `postre-crujiente-de-invierno`, `tarta-de-manzana`), so they are never `low-carb`.
+
+Fixtures are six recipe pages and two category pages, saved under `tests/fixtures/medlineplus/` once during implementation: `pollo-con-mole` (JSON-LD), `barquitos-de-calabacita` (markup only), `tarta-de-manzana` (no nutrition), `hojuelas-de-avena-remojadas-durante-la-noche-para-uno` (invalid JSON-LD duration), `pollo-en-salsa` (markup hour range) and `pan-integral-rapido` (malformed JSON-LD image), plus `cena` and `sin-gluten`. Spanish content in fixtures is exempt from the English-only check.
 
 ### D6. Photo pipeline with ImageMagick
 

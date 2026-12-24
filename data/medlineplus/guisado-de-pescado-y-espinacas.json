@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 6,
+  "cookMinutes": 30,
+  "description": "El condimento cajún hace que esteguiso de pescado y espinacas sea sabroso pero no demasiado picante. El cebollín y los tomates añaden color y sabor. ¡Funciona con cualquier tipo de pescado!",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_fishandspinachbake_fb.jpg",
+  "ingredients": [
+    "1 paquete (10 onzas) de espinaca congelada, descongelado",
+    "1/4 cucharadita de sal y pimienta",
+    "1 libra de filetes de pescado (descongelados si estaban congelados)",
+    "1 cucharadita de condimento criollo o cajún",
+    "1 tomate grande, picado",
+    "4 cebollines, cortadas en rebanadas"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Precaliente el horno a 350 °F.",
+    "Escurra la espinaca descongelada para eliminar la mayoría del líquido. Coloque la espinaca en el fondo de un molde para hornear de 9x13 pulgadas. Espolvoree con sal y pimienta.",
+    "Coloca los filetes de pescado sobre la espinaca. Espolvoree con la mezcla de condimento criollo o chile en polvo. Agregue los tomates y las cebollas verdes encima del pescado.",
+    "Cubra la bandeja para hornear con papel de aluminio y hornee por 15 minutos. Retire el papel aluminio y hornee por 20 minutos más o hasta que el pescado se desmorone fácilmente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "932c6ede1253953f987d9b604587c6af23d80dd517703b6650d5b07c9fe225bf",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "guisado-de-pescado-y-espinacas",
+  "title": "Guisado de pescado y espinacas",
+  "url": "https://medlineplus.gov/spanish/recetas/guisado-de-pescado-y-espinacas/"
+}

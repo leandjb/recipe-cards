@@ -1,0 +1,357 @@
+---
+import Button from '../ui/Button.astro';
+import Checkbox from '../ui/Checkbox.astro';
+import LowerThird from '../ui/LowerThird.astro';
+import Note from '../ui/Note.astro';
+import { copy } from '../../lib/copy/es-co';
+import { formatIngredient } from '../../lib/format/ingredient';
+import type { Recipe } from '../../lib/recipe/schema';
+import { href } from '../../lib/site/paths';
+
+interface Props {
+  readonly recipe: Recipe;
+  readonly slug: string;
+}
+
+const { recipe, slug } = Astro.props;
+const storageNotes = (recipe.notes ?? []).filter((note) => note.type === 'storage');
+const ingredientById = new Map(recipe.ingredients.map((ingredient) => [ingredient.id, ingredient]));
+---
+
+<main class="cooking-page no-js" data-cooking-root data-recipe-slug={slug}>
+  <div class="cooking-page__top">
+    <Button variant="secondary" href={href(`/recetas/${slug}/`)} data-requires-js data-cooking-exit>
+      {copy.cooking.exit}
+    </Button>
+    <div class="cooking-page__size-controls" data-requires-js>
+      <button
+        type="button"
+        class="cooking-page__size-button"
+        aria-label={copy.cooking.fontSmaller}
+        data-font-smaller
+        data-requires-js
+        disabled
+      ></button>
+      <button
+        type="button"
+        class="cooking-page__size-button"
+        aria-label={copy.cooking.fontLarger}
+        data-font-larger
+        data-requires-js
+      ></button>
+    </div>
+  </div>
+
+  <div class="cooking-page__content">
+    {recipe.steps.map((step, index) => {
+      const usedIngredients = (step.uses ?? [])
+        .map((id) => ingredientById.get(id))
+        .filter((ingredient) => ingredient !== undefined);
+
+      return (
+        <section
+          class="step"
+          id={`paso-${index + 1}`}
+          aria-current={index === 0 ? 'step' : undefined}
+          data-timer-minutes={step.minutes}
+        >
+          <h2 tabindex="-1">{copy.cooking.stepLabel(index + 1, recipe.steps.length)}</h2>
+          <p class="step__text">{step.text}</p>
+          {usedIngredients.length > 0 && (
+            <div class="step__ingredients" aria-label="Ingredientes de este paso">
+              {usedIngredients.map((ingredient) => (
+                <Checkbox
+                  name={`ingredient-${slug}-${ingredient.id}`}
+                  data-ingredient-id={ingredient.id}
+                  value={ingredient.id}
+                >
+                  {formatIngredient(ingredient, copy.format)}
+                </Checkbox>
+              ))}
+            </div>
+          )}
+          {step.note && (
+            <Note type={step.note.type}>
+              <p>{step.note.text}</p>
+            </Note>
+          )}
+        </section>
+      );
+    })}
+
+    <section class="cooking-page__finish" id="fin" aria-label={copy.cooking.finishedHeading}>
+      <h2>{copy.cooking.finishedHeading}</h2>
+      {storageNotes.map((note) => (
+        <Note type="storage">
+          <p>{note.text}</p>
+        </Note>
+      ))}
+      <Button variant="primary" href={href(`/recetas/${slug}/`)} data-requires-js data-cooking-back>
+        {copy.cooking.backToRecipe}
+      </Button>
+    </section>
+  </div>
+
+  <LowerThird class="cooking-page__caption" data-requires-js>
+    <span data-cooking-progress>{copy.cooking.stepLabel(1, recipe.steps.length)}</span>
+    <progress
+      max={recipe.steps.length}
+      value="1"
+      aria-label={copy.cooking.stepLabel(1, recipe.steps.length)}
+      data-cooking-progress-bar
+    ></progress>
+    <span class="cooking-page__timer" data-cooking-timer aria-live="polite"></span>
+    <div class="cooking-page__timer-controls" slot="actions">
+      <button
+        type="button"
+        class="cooking-page__timer-button"
+        data-cooking-timer-start
+        data-cooking-timer-start-control
+        hidden
+      >
+        {copy.cooking.timerStart(1)}
+      </button>
+      <button type="button" class="cooking-page__timer-button" data-cooking-pause hidden>
+        {copy.cooking.pause}
+      </button>
+      <button type="button" class="cooking-page__timer-button" data-cooking-cancel hidden>
+        {copy.cooking.cancel}
+      </button>
+    </div>
+  </LowerThird>
+
+  <div class="cooking-page__nav" data-requires-js>
+    <Button class="cooking-page__previous" variant="secondary" disabled data-cooking-previous>
+      {copy.cooking.previous}
+    </Button>
+    <Button class="cooking-page__next" variant="primary" data-cooking-next>
+      {copy.cooking.next}
+    </Button>
+  </div>
+
+  <p class="visually-hidden" role="status" aria-live="polite" data-cooking-font-status>
+    {copy.cooking.fontStatus(100)}
+  </p>
+  <div class="cooking-page__alert" role="alert" aria-live="assertive" data-cooking-alert hidden>
+    <span data-cooking-alert-text></span>
+    <Button variant="secondary" data-cooking-acknowledge>
+      {copy.cooking.acknowledge}
+    </Button>
+  </div>
+  <dialog class="cooking-page__timer-dialog" data-cooking-timer-dialog>
+    <p>Ya hay un temporizador activo.</p>
+    <div>
+      <Button variant="secondary" data-cooking-keeps-timer>
+        {copy.cooking.keepTimer}
+      </Button>
+      <Button variant="primary" data-cooking-replaces-timer>
+        {copy.cooking.replaceTimer}
+      </Button>
+    </div>
+  </dialog>
+</main>
+
+<style>
+  .cooking-page {
+    --cooking-scale: 1;
+    display: grid;
+    grid-template-areas:
+      'top'
+      'content'
+      'caption'
+      'nav';
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    block-size: 100vh;
+    block-size: 100dvh;
+    overflow: hidden;
+    padding-block-start: max(var(--space-s), var(--safe-top));
+    padding-block-end: max(var(--space-s), var(--safe-bottom));
+    padding-inline-start: max(var(--space-s), var(--safe-left));
+    padding-inline-end: max(var(--space-s), var(--safe-right));
+  }
+
+  .cooking-page__top {
+    grid-area: top;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-s);
+  }
+
+  .cooking-page__size-controls {
+    display: flex;
+    gap: var(--space-xs);
+  }
+
+  .cooking-page__size-button {
+    min-inline-size: var(--size-touch-min);
+    min-block-size: var(--size-touch-min);
+    padding-inline: var(--space-s);
+    color: var(--color-text);
+    font: inherit;
+    font-weight: var(--font-weight-bold);
+    background-color: var(--color-page);
+    border: var(--size-border-width) solid var(--color-border);
+    border-radius: var(--radius-control);
+  }
+
+  .cooking-page__size-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+
+  .cooking-page__size-button[data-font-smaller]::before {
+    content: 'A-';
+  }
+
+  .cooking-page__size-button[data-font-larger]::before {
+    content: 'A+';
+  }
+
+  .cooking-page__content {
+    grid-area: content;
+    min-block-size: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .cooking-page :global(.step) {
+    display: block;
+  }
+
+  .cooking-page:not(.no-js) :global(.step),
+  .cooking-page:not(.no-js) :global(.cooking-page__finish) {
+    display: none;
+  }
+
+  .cooking-page:not(.no-js) :global(.step[aria-current='step']),
+  .cooking-page:not(.no-js) :global(.cooking-page__finish[aria-current='finish']) {
+    display: grid;
+  }
+
+  .cooking-page :global(.step),
+  .cooking-page :global(.cooking-page__finish) {
+    align-content: start;
+    gap: var(--space-m);
+  }
+
+  .cooking-page :global(.step h2),
+  .cooking-page :global(.cooking-page__finish h2) {
+    margin: 0;
+  }
+
+  .cooking-page :global(.step__text) {
+    margin: 0;
+    font-size: calc(var(--font-size-2) * var(--cooking-scale));
+    line-height: var(--font-line-height-body);
+    overflow-wrap: anywhere;
+  }
+
+  .cooking-page :global(.step__ingredients),
+  .cooking-page :global(.step :global(.note)),
+  .cooking-page :global(.cooking-page__finish :global(.note)) {
+    font-size: calc(var(--font-size-1) * var(--cooking-scale));
+  }
+
+  .cooking-page :global(.cooking-page__caption) {
+    grid-area: caption;
+  }
+
+  .cooking-page :global(.cooking-page__nav) {
+    grid-area: nav;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-s);
+  }
+
+  .cooking-page :global(.cooking-page__timer) {
+    min-inline-size: 6rem;
+    text-align: end;
+  }
+
+  .cooking-page :global(progress) {
+    inline-size: 100%;
+  }
+
+  .cooking-page :global(.cooking-page__finish) {
+    display: none;
+  }
+
+  .cooking-page.no-js :global(.cooking-page__finish) {
+    display: grid;
+  }
+
+  .cooking-page.no-js :global([data-requires-js]),
+  .cooking-page.no-js :global(.cooking-page__caption),
+  .cooking-page.no-js :global(.cooking-page__nav) {
+    display: none;
+  }
+
+  .cooking-page.no-js {
+    block-size: auto;
+    overflow: visible;
+  }
+
+  .cooking-page.no-js :global(.cooking-page__content) {
+    overflow: visible;
+  }
+
+  .cooking-page :global(.cooking-page__timer-dialog) {
+    inline-size: min(32rem, calc(100vw - 2 * var(--space-m)));
+    max-inline-size: none;
+    padding: var(--space-l);
+    color: var(--color-text);
+    background: var(--color-page);
+    border: var(--size-border-width) solid var(--color-border);
+    border-radius: var(--radius-control);
+  }
+
+  .cooking-page :global(.cooking-page__timer-dialog::backdrop) {
+    background: color-mix(in srgb, var(--color-text) 55%, transparent);
+  }
+
+  .cooking-page :global(.cooking-page__timer-dialog > div) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--space-s);
+  }
+
+  @media (orientation: landscape) and (max-height: 500px) {
+    .cooking-page {
+      grid-template-areas:
+        'top top top'
+        'prev content next'
+        'caption caption caption';
+      grid-template-columns:
+        minmax(var(--size-touch-min), 6rem)
+        minmax(0, 1fr)
+        minmax(var(--size-touch-min), 6rem);
+      grid-template-rows: auto minmax(0, 1fr) auto;
+    }
+
+    .cooking-page :global(.cooking-page__top) {
+      grid-area: top;
+    }
+
+    .cooking-page :global(.cooking-page__nav) {
+      display: contents;
+    }
+
+    .cooking-page :global(.cooking-page__previous) {
+      grid-area: prev;
+      align-self: end;
+    }
+
+    .cooking-page :global(.cooking-page__next) {
+      grid-area: next;
+      align-self: end;
+    }
+
+    .cooking-page :global(.cooking-page__previous),
+    .cooking-page :global(.cooking-page__next) {
+      writing-mode: horizontal-tb;
+      min-inline-size: var(--size-touch-min);
+    }
+  }
+</style>

@@ -1,0 +1,100 @@
+title: Ensalada de zanahoria y jengibre
+summary: Zanahoria rallada con pimentón, uvas pasas y marañón, en un aderezo de naranja y jengibre.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de zanahoria rallada con pimentón picado, uvas pasas y marañones.
+  source: https://medlineplus.gov/images/recipe_carrotgingersalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - salty
+  - sour
+  - fruity
+  - spiced
+times:
+  prepMinutes: 20
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - vegetarian
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: zanahoria
+    quantity: 55
+    unit: g
+    name: zanahoria
+    household: media taza
+    preparation: rallada
+  - id: pimenton
+    quantity: 9
+    unit: g
+    name: pimentón verde o rojo
+    household: 1 cucharada
+    preparation: picado fino
+  - id: pasas
+    quantity: 9
+    unit: g
+    name: uvas pasas o arándanos secos
+    household: 1 cucharada
+  - id: maranon
+    quantity: 8.5
+    unit: g
+    name: marañón o semillas de girasol sin sal
+    household: 1 cucharada
+  - id: jugo-naranja
+    quantity: 15
+    unit: ml
+    name: jugo de naranja
+    household: 1 cucharada
+  - id: aceite
+    quantity: 4
+    unit: ml
+    name: aceite vegetal o de oliva
+    household: 1 cucharadita
+  - id: salsa-soya
+    quantity: 4
+    unit: ml
+    name: salsa de soya baja en sodio
+    household: 1 cucharadita
+  - id: jengibre
+    unit: pinch
+    name: jengibre molido
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: miel
+    quantity: 1
+    unit: ml
+    name: miel o azúcar
+    household: un cuarto de cucharadita
+steps:
+  - text: Mezcle la zanahoria, el pimentón, las uvas pasas y el marañón en un tazón.
+    uses:
+      - zanahoria
+      - pimenton
+      - pasas
+      - maranon
+  - text: En un frasco con tapa, agite el jugo de naranja, el aceite, la salsa de soya, el jengibre, el ajo y la miel.
+    uses:
+      - jugo-naranja
+      - aceite
+      - salsa-soya
+      - jengibre
+      - ajo
+      - miel
+  - text: Vierta el aderezo sobre la ensalada y mezcle bien.
+  - text: Déjela unas horas en la nevera para que se mezclen los sabores.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-zanahoria-y-jengibre/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,81 @@
+title: Sabrosas habichuelas
+summary: Habichuelas cocidas con cebolla, ajo, albahaca y orégano, tiernas pero firmes.
+photo:
+  file: ./photo.jpg
+  alt: Habichuelas verdes cocidas con cebolla y hierbas secas en un plato hondo.
+  source: https://medlineplus.gov/images/recipe_flavorfulgreenbeans_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - salty
+  - herbal
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 40
+methods:
+  - boiled
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: habichuelas
+    quantity: 130
+    unit: g
+    name: habichuelas frescas
+    household: 1 taza
+  - id: agua
+    quantity: 17
+    unit: ml
+    name: agua fría
+    household: 1 cucharada
+  - id: aceite
+    unit: to-taste
+    name: aceite en aerosol
+  - id: cebolla
+    quantity: 7.5
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: ajo
+    quantity: 0.5
+    unit: unit
+    name: diente de ajo picado
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra molida
+  - id: hierbas
+    unit: pinch
+    name: albahaca y orégano secos
+steps:
+  - text: Enjuague las habichuelas y córteles las puntas.
+    uses:
+      - habichuelas
+  - text: Póngalas en una olla con el agua fría y cocine a fuego medio.
+    minutes: 10
+    uses:
+      - agua
+  - text: Rocíe una sartén con aceite y saltee la cebolla y el ajo hasta que estén tiernos y apenas dorados.
+    minutes: 5
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+  - text: Agregue la cebolla, el ajo y la pimienta a las habichuelas. Cocine a fuego medio hasta que estén tiernas pero no blandas. Revuelva de vez en cuando.
+    minutes: 20
+    uses:
+      - pimienta
+  - text: Espolvoree la albahaca y el orégano. Mezcle y sirva.
+    uses:
+      - hierbas
+notes: []
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/sabrosas-judias-verdes/
+  retrievedAt: 2026-12-24

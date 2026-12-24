@@ -1,0 +1,125 @@
+title: Envuelto de pavo, jengibre y arroz con lechuga
+summary: Pavo salteado con jengibre, verduras y arroz integral, servido en una hoja de lechuga.
+photo:
+  file: ./photo.jpg
+  alt: Hoja grande de lechuga rellena de pavo molido salteado con zanahoria y arroz.
+  source: https://medlineplus.gov/images/recipe_turkeygingerricelettucewraps_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - umami
+  - spiced
+times:
+  prepMinutes: 20
+  cookMinutes: 15
+methods:
+  - sauteed
+mealTypes:
+  - dinner
+  - snack
+diets:
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: salsa-soya
+    quantity: 5.5
+    unit: ml
+    name: salsa de soya baja en sodio
+    household: 1 cucharadita
+  - id: azucar
+    quantity: 1.5
+    unit: g
+    name: azúcar blanca o morena
+    household: un cuarto de cucharadita
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite de ajonjolí
+    household: un cuarto de cucharadita
+  - id: picante
+    unit: to-taste
+    name: salsa picante
+  - id: pavo
+    quantity: 43
+    unit: g
+    name: pavo molido
+    household: 3 cucharadas
+  - id: apio
+    quantity: 10
+    unit: g
+    name: apio
+    household: 1 cucharada
+    preparation: en rodajas
+  - id: zanahoria
+    quantity: 15
+    unit: g
+    name: zanahoria
+    household: 2 cucharadas
+    preparation: rallada
+  - id: jengibre
+    quantity: 1
+    unit: g
+    name: jengibre fresco
+    household: un cuarto de cucharadita
+    preparation: rallado
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: castanas
+    quantity: 18
+    unit: g
+    name: castañas de agua escurridas
+    household: 2 cucharadas
+    preparation: picadas
+  - id: arroz
+    quantity: 49
+    unit: g
+    name: arroz integral cocido
+    household: un cuarto de taza largo
+  - id: lechuga
+    quantity: 1
+    unit: unit
+    name: hoja grande de lechuga
+steps:
+  - text: En una taza, mezcle la salsa de soya, el azúcar, el aceite y la salsa picante.
+    uses:
+      - salsa-soya
+      - azucar
+      - aceite
+      - picante
+  - text: Sofría el pavo, el apio y la zanahoria en un sartén hasta que el pavo dore. Desbarátelo mientras se cocina.
+    minutes: 10
+    uses:
+      - pavo
+      - apio
+      - zanahoria
+    note:
+      type: food-safety
+      text: El pavo está listo cuando por dentro llega a 74 °C.
+  - text: Agregue el jengibre y el ajo.
+    minutes: 2
+    uses:
+      - jengibre
+      - ajo
+  - text: Agregue la salsa y las castañas de agua.
+    minutes: 2
+    uses:
+      - castanas
+  - text: Agregue el arroz y caliente bien. Sírvalo sobre la hoja de lechuga.
+    uses:
+      - arroz
+      - lechuga
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/envuelto-de-pavo-jengibre-y-arroz-con-lechuga/
+  retrievedAt: 2026-12-24

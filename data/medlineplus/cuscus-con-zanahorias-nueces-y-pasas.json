@@ -1,0 +1,37 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 39,
+  "cookMinutes": 12,
+  "description": "Este plato integral y de preparación rápida le da un toque de sabor dulce y a frutos secos para acompañar a la mayoría de sus platos principales.",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_couscouswithcarrots_fb.jpg",
+  "ingredients": [
+    "1 taza de cuscús (pruebe con cuscús de trigo integral)",
+    "1 cucharadita de aceite de oliva",
+    "2 cucharadas de nueces picadas en trozos gruesos",
+    "1/4 cucharadita de sal",
+    "1/8 cucharadita de pimienta negra",
+    "1/2 cucharadita de 'pumpkin pie spice' (4 cucharadas de canela molida, 2 cucharadas de jengibre en polvo, 4 cucharaditas de nuez moscada molida y 2 cucharaditas de clavo molido) o canela",
+    "1 taza de agua",
+    "2 cucharadas de pasas",
+    "1/2 taza de zanahorias, enjuagadas, peladas y ralladas, o en rodajas finas cortadas por la mitad"
+  ],
+  "instructions": [
+    "En una cacerola de 4 cuartos, cocine a fuego medio y mezcle el cuscús, aceite de oliva, nueces, sal, pimienta y especias hasta que el cuscús comience a dorarse.",
+    "Poco a poco agregue el agua, luego las pasas y zanahorias. Cubra y cocine a fuego alto hasta que hierva.",
+    "Retire del fuego y deje reposar por 10 minutos.",
+    "Revuélvalo suavemente con un tenedor. Sirva de inmediato."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "9f1cc8f9a7f006b62a9aa81eb7149bec22d9aa473f314beb7cbb3e6274a2b886",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "cuscus-con-zanahorias-nueces-y-pasas",
+  "title": "Cuscús con zanahorias, nueces y pasas",
+  "url": "https://medlineplus.gov/spanish/recetas/cuscus-con-zanahorias-nueces-y-pasas/"
+}

@@ -1,0 +1,164 @@
+title: Arroz con pollo
+summary: El arroz con pollo de siempre, con verduras, aceitunas y un toque dulce de uvas pasas.
+photo:
+  file: ./photo.jpg
+  alt: Plato de arroz amarillo con una presa de pollo, arvejas, zanahoria y aceitunas.
+  source: https://medlineplus.gov/images/recipe_chickenandrice_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - sweet
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 75
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+  - dairy-free
+ingredients:
+  - id: pollo
+    quantity: 1
+    unit: unit
+    name: presa de pollo sin piel
+    preparation: pierna o pechuga
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: agua
+    quantity: 160
+    unit: ml
+    name: agua
+    household: 2 tercios de taza
+  - id: tomate
+    quantity: 40
+    unit: g
+    name: tomate
+    household: un tercio de tomate
+    preparation: picado
+  - id: pimenton-verde
+    quantity: 12
+    unit: g
+    name: pimentón verde
+    household: 1 cucharada y media
+    preparation: picado
+  - id: pimenton-rojo
+    quantity: 6
+    unit: g
+    name: pimentón rojo
+    household: 2 cucharaditas
+    preparation: picado
+  - id: apio
+    quantity: 4
+    unit: g
+    name: apio
+    household: 1 cucharadita
+    preparation: en cubitos
+  - id: zanahoria
+    quantity: 10
+    unit: g
+    name: zanahoria
+    household: 1 cucharada y media
+    preparation: rallada
+  - id: maiz
+    quantity: 7
+    unit: g
+    name: maíz tierno congelado
+    household: 1 cucharada
+  - id: cebolla
+    quantity: 13
+    unit: g
+    name: cebolla
+    household: 1 cucharada y media
+    preparation: picada
+  - id: cilantro
+    unit: to-taste
+    name: cilantro fresco
+    preparation: picado
+  - id: ajo
+    quantity: 1.5
+    unit: g
+    name: ajo
+    household: un tercio de diente
+    preparation: picado fino
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra molida
+  - id: arroz
+    quantity: 62
+    unit: g
+    name: arroz
+    household: un tercio de taza
+  - id: arveja
+    quantity: 12
+    unit: g
+    name: arveja congelada
+    household: 1 cucharada y media
+  - id: aceitunas
+    quantity: 9.5
+    unit: g
+    name: aceitunas
+    household: 3 aceitunas
+  - id: pasas
+    quantity: 6
+    unit: g
+    name: uvas pasas
+    household: 2 cucharaditas
+steps:
+  - text: Dore la presa de pollo con el aceite en una olla mediana.
+    uses:
+      - pollo
+      - aceite
+  - text: Agregue el agua, el tomate, los pimentones, el apio, la zanahoria, el maíz, la cebolla, el cilantro, el ajo, la sal y la pimienta.
+    uses:
+      - agua
+      - tomate
+      - pimenton-verde
+      - pimenton-rojo
+      - apio
+      - zanahoria
+      - maiz
+      - cebolla
+      - cilantro
+      - ajo
+      - sal
+      - pimienta
+  - text: Tape la olla y cocine a fuego medio hasta que el pollo esté listo.
+    minutes: 25
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Saque el pollo y guárdelo en la nevera. Agregue el arroz, la arveja y las aceitunas a la olla.
+    uses:
+      - pollo
+      - arroz
+      - arveja
+      - aceitunas
+  - text: Tape la olla y cocine a fuego lento hasta que el arroz esté blando.
+    minutes: 20
+  - text: Vuelva a poner el pollo, agregue las uvas pasas y cocine un poco más antes de servir.
+    minutes: 8
+    uses:
+      - pollo
+      - pasas
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón después de tocar el pollo crudo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/arroz-con-pollo/
+  retrievedAt: 2026-12-24

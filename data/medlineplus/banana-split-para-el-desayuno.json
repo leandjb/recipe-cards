@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 38,
+  "cookMinutes": 0,
+  "description": "Bananas, piña, yogurt y granola. ¡Qué manera más saludable de comenzar el día! Disfruta con tu familia este saludable desayuno.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_breakfastbananasplit_fb.jpg",
+  "ingredients": [
+    "1 banana pequeña (plátano, guineo)",
+    "1/2 taza de cereal de avena, elote o granola",
+    "1/2 taza de yogur de vainilla o de fresa, bajo en grasa",
+    "1/2 cucharadita de miel, opcional (no la agregue para niños menores de un año)",
+    "1/2 taza de piña cortada en pedazos o en trocitos"
+  ],
+  "instructions": [
+    "Pele y corte la banana (plátano, guineo) a lo largo. Ponga cada mitad en un tazón para cereal.",
+    "Espolvoree granola sobre la banana, reservando un poco para adornar.",
+    "Ponga el yogur encima y rocíe con miel.",
+    "Adorne con lo que quedó de granola y con la piña.",
+    "Sirva inmediatamente.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "ff0fa1a24827cbab2ef2321ab698268576573580161bd28268e5da7a20fba3f3",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "banana-split-para-el-desayuno",
+  "title": "Banana split para el desayuno",
+  "url": "https://medlineplus.gov/spanish/recetas/banana-split-para-el-desayuno/"
+}

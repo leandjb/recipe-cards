@@ -1,0 +1,50 @@
+---
+import Mark from '../../assets/brand/mark.svg';
+import { copy } from '../../lib/copy/es-co';
+import { href } from '../../lib/site/paths';
+---
+
+<header class="brand-header">
+  <a class="brand-header__home" href={href('/')} aria-label={copy.brand.homeLinkLabel}>
+    <Mark class="brand-header__mark" aria-hidden="true" />
+    <span class="brand-header__name">{copy.brand.name}</span>
+  </a>
+  <p class="brand-header__slogan">{copy.brand.slogan}</p>
+</header>
+
+<style>
+  .brand-header {
+    padding-block-start: max(var(--space-m), var(--safe-top));
+    padding-block-end: var(--space-m);
+    padding-inline-start: max(var(--space-m), var(--safe-left));
+    padding-inline-end: max(var(--space-m), var(--safe-right));
+  }
+
+  .brand-header__home {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-s);
+    min-height: var(--size-touch-min);
+    text-decoration: none;
+  }
+
+  .brand-header__mark {
+    width: var(--size-touch-min);
+    height: var(--size-touch-min);
+    flex: none;
+  }
+
+  .brand-header__name {
+    font-family: var(--font-display);
+    font-size: var(--font-size-2);
+    font-weight: var(--font-weight-display);
+    line-height: var(--font-line-height-heading);
+    color: var(--color-accent);
+  }
+
+  .brand-header__slogan {
+    margin: var(--space-2xs) 0 0;
+    font-size: var(--font-size-small);
+    color: var(--color-text-muted);
+  }
+</style>

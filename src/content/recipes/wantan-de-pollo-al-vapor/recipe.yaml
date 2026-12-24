@@ -1,0 +1,92 @@
+title: Wantán de pollo al vapor
+summary: Empanaditas de wantán rellenas de pollo, repollo y zanahoria, cocidas al vapor.
+photo:
+  file: ./photo.jpg
+  alt: Wantanes cerrados en forma de bolsita, cocidos al vapor, sobre un plato.
+  source: https://medlineplus.gov/images/recipe_steamedchickenwontons_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - spiced
+  - toasted
+times:
+  prepMinutes: 30
+  cookMinutes: 10
+methods:
+  - steamed
+mealTypes:
+  - side
+diets: []
+ingredients:
+  - id: cebollin
+    quantity: 2.5
+    unit: g
+    name: cebolla larga picada
+    household: 1 cucharadita
+  - id: condimentos
+    unit: pinch
+    name: sal, azúcar, comino, jengibre, pimienta y canela
+  - id: maicena
+    quantity: 1
+    unit: g
+    name: maicena
+    household: un cuarto de cucharadita
+  - id: sesamo
+    quantity: 1
+    unit: ml
+    name: aceite de ajonjolí tostado
+    household: unas gotas
+  - id: pollo
+    quantity: 23
+    unit: g
+    name: pollo cocido y molido
+    household: 2 cucharadas
+  - id: repollo
+    quantity: 18
+    unit: g
+    name: repollo rallado
+    household: 2 cucharadas
+  - id: zanahoria
+    quantity: 13
+    unit: g
+    name: zanahoria rallada
+    household: 1 cucharada
+  - id: hojas
+    quantity: 6
+    unit: unit
+    name: hojas de wantán
+  - id: agua
+    unit: to-taste
+    name: agua o clara de huevo
+    preparation: para sellar los bordes
+steps:
+  - text: Mezcle en un recipiente la cebolla, los condimentos, la maicena y el aceite de ajonjolí.
+    uses:
+      - cebollin
+      - condimentos
+      - maicena
+      - sesamo
+  - text: Añada el pollo, el repollo y la zanahoria. Revuelva bien.
+    uses:
+      - pollo
+      - repollo
+      - zanahoria
+  - text: Ponga una cucharada de mezcla en el centro de cada hoja de wantán.
+    uses:
+      - hojas
+  - text: Unte los bordes con agua o clara de huevo. Doble la hoja en diagonal y presione los bordes para sellarlos.
+    uses:
+      - agua
+  - text: Junte las dos esquinas laterales y pellízquelas para cerrar.
+  - text: Engrase la canasta del vapor. Ponga los wantanes sin que se toquen. Tape y cocine al vapor.
+    minutes: 7
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/wantan-de-pollo-al-vapor/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,66 @@
+title: Botes de banano
+summary: Un banano asado en su cáscara, relleno de piña y coco rallado.
+photo:
+  file: ./photo.jpg
+  alt: Banano abierto a lo largo dentro de su cáscara oscura, relleno de piña y coco rallado.
+  source: https://medlineplus.gov/images/recipe_bananaboats_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - toasted
+times:
+  prepMinutes: 5
+  cookMinutes: 5
+methods:
+  - grilled
+alternatives:
+  - replaces: grilled
+    method: oven-baked
+    minutes: 10
+    text: Hornee el banano envuelto en papel aluminio a 180 °C hasta que esté tibio.
+mealTypes:
+  - snack
+  - dessert
+diets:
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: banano
+    quantity: 1
+    unit: unit
+    name: banano con cáscara
+  - id: pina
+    quantity: 15
+    unit: g
+    name: piña machacada
+    household: 1 cucharada
+  - id: coco
+    quantity: 2
+    unit: g
+    name: coco rallado
+    household: 1 cucharadita
+steps:
+  - text: Sin pelarlo, haga un corte profundo a lo largo del banano. No lo parta en dos.
+    uses:
+      - banano
+  - text: Abra el corte con cuidado para hacer espacio. Rellénelo con la piña y ponga el coco encima.
+    uses:
+      - pina
+      - coco
+  - text: Envuelva el banano en papel aluminio y póngalo en la parrilla a fuego medio hasta que esté tibio.
+    minutes: 5
+  - text: Retírelo con cuidado, déjelo enfriar un poco y quite el papel. La cáscara se pone negra, pero por dentro queda tibio y dulce.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/botes-de-platanos/
+  retrievedAt: 2026-12-24

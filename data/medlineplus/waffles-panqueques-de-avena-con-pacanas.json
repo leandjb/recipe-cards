@@ -1,0 +1,41 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 50,
+  "cookMinutes": 30,
+  "description": "Sus hijos saltarán de la cama para probar esta deliciosa comida.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_oatmealwaffles_fb.jpg",
+  "ingredients": [
+    "1 taza de harina de trigo integral",
+    "1/2 taza de avena de cocción rápida",
+    "2 cucharaditas de polvo de hornear",
+    "1 cucharadita de azúcar",
+    "1/4 taza de pacanas sin sal, picadas",
+    "2 huevos grandes, separados (para panqueques, ver nota al final de la receta)",
+    "11 y 1/2 taza de leche descremada (sin grasa)",
+    "1 cucharada de aceite vegetal",
+    "2 fresas frescas, enjuagadas, sin tallos y cortadas por la mitad (o reemplácelas por fresas congeladas, descongeladas)",
+    "1 taza de moras frescas, enjuagadas (o reemplácelas por moras congeladas, descongeladas)",
+    "1 taza de arándanos frescos, enjuagados (o reemplácelas por arándanos congelados, descongelados)",
+    "1 cucharadita de azúcar en polvo"
+  ],
+  "instructions": [
+    "Precaliente la máquina para hacer waffles (waflera).",
+    "Mezcle la harina, avena, polvo de hornear, azúcar y pacanas en un tazón grande.",
+    "Mezcle las yemas de huevo, la leche y el aceite vegetal en un recipiente aparte y revuelva bien.",
+    "Agregue la mezcla líquida a los ingredientes secos y mezcle. No los revuelva demasiado, la mezcla debe ser un poco grumosa.",
+    "Bata las claras de huevo hasta que tengan una consistencia media. Agregue suavemente las claras de huevo en la masa en forma envolvente (para los panqueques, vea la sugerencia a continuación).",
+    "Vierta la mezcla en la waflera precalentada y cocine hasta que la luz de la waflera indique que está lista o hasta que el vapor deje de salir de la plancha. (Un waffle es perfecto cuando está crujiente y bien dorado en el exterior con un interior húmedo, ligero, aireado y esponjoso). (O también puede hacer panqueques).",
+    "Agregue fruta fresca y una ligera capa de azúcar en polvo a cada waffle, y sirva."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "81498f9ae28f4f157d26068b23ca5d9d932216e589117ae228f56f8319d3475c",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "waffles-panqueques-de-avena-con-pacanas",
+  "title": "Waffles panqueques de avena con pacanas",
+  "url": "https://medlineplus.gov/spanish/recetas/waffles-panqueques-de-avena-con-pacanas/"
+}

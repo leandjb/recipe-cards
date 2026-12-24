@@ -1,0 +1,9 @@
+---
+import { toCssVariables } from '../../lib/design/css-variables';
+import { tokens } from '../../lib/design/tokens';
+
+// Every design token as a custom property on the root element.
+const css = `:root { ${toCssVariables(tokens)} }`;
+---
+
+<style is:inline set:html={css} />

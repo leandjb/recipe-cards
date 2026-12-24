@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 5,
+  "description": "Comience el día con un desayuno abundante con esta tortilla frittata de huevo con vegetales. ¿Calabacín? ¿Brócoli? ¿Elote? Elija sus verduras favoritas y cambie la receta a su gusto.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_veggieskilleteggs_fb.jpg",
+  "ingredients": [
+    "6 huevos grandes o medianos",
+    "1/4 cucharadita de pimienta",
+    "1/2 cucharadita de orégano o albahaca",
+    "1/3 taza (1.5 onzas) de queso rallado",
+    "2 cucharaditas de aceite",
+    "1 cebolla pequeña picada (cerca de 2/3 taza)",
+    "1 diente de ajo picado (o 1/8 cucharadita de ajo en polvo)",
+    "2 tazas de vegetales mezclados frescos, en lata o congelados (ejotes o habichuelas calabacita o 'zucchini', chícharos, elote, brócoli, champiñones)",
+    "1 tomate mediano partido en tajadas"
+  ],
+  "instructions": [
+    "Bata los huevos con pimienta, orégano o albahaca, y queso en un recipiente mediano.",
+    "Caliente el aceite en una sartén mediana. Agregue la cebolla, ajo y otros vegetales y cocínelos a fuego medio (300 °F en una sartén eléctrica) hasta que estén tiernos.",
+    "Agregue la mezcla de huevos sobre los vegetales. Con el cuchillo o la espátula, levante los bordes de los huevos para que la mezcla se mueva fácilmente en el fondo de la sartén.",
+    "Cocine hasta que los huevos estén cocinados a su gusto, más o menos 6 minutos. Coloque encima las rebanadas de tomate.",
+    "Corte en 6 pedazos y sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "228ea20648ef61af58b5d2c05b249196a8a901f1cb7e27e91dc3b96edbc44d79",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "tortilla-o-frittata-de-huevo-con-vegetales",
+  "title": "Tortilla o 'frittata' de huevo con vegetales",
+  "url": "https://medlineplus.gov/spanish/recetas/tortilla-o-frittata-de-huevo-con-vegetales/"
+}

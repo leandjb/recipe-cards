@@ -1,0 +1,56 @@
+title: Licuado de naranja
+summary: Un licuado espumoso de leche con jugo de naranja y vainilla.
+photo:
+  file: ./photo.jpg
+  alt: Vaso alto con licuado de naranja cremoso y espumoso de color crema.
+  source: https://medlineplus.gov/images/recipe_orangedelight_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - citrusy
+  - dairy
+  - cooling
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+  - snack
+  - drink
+diets:
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: leche
+    quantity: 192
+    unit: ml
+    name: leche descremada
+    household: tres cuartos de taza
+  - id: jugo-naranja
+    quantity: 35
+    unit: ml
+    name: jugo de naranja concentrado congelado
+    household: 2 cucharadas y media
+  - id: vainilla
+    quantity: 3
+    unit: ml
+    name: esencia de vainilla
+    household: media cucharadita
+steps:
+  - text: Ponga todo en la licuadora y tápela bien.
+    uses:
+      - leche
+      - jugo-naranja
+      - vainilla
+  - text: Licúe hasta que esté suave y sírvalo de una vez.
+notes:
+  - type: storage
+    text: Tómelo recién hecho. Si sobra, guárdelo en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/licuado-de-naranja/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,67 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import Icon from './Icon.astro';
+
+// A large filter chip: a native checkbox covering the whole chip, a check icon and the label.
+type Props = Omit<HTMLAttributes<'input'>, 'type'>;
+
+const { class: className, ...attributes } = Astro.props;
+---
+
+<label class:list={['chip', className]}>
+  <input class="chip__input" type="checkbox" {...attributes} />
+  <Icon name="check" class="chip__check" />
+  <span class="chip__text">
+    <slot />
+  </span>
+</label>
+
+<style>
+  .chip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    min-block-size: var(--size-touch-min);
+    padding: var(--space-xs) var(--space-m);
+    color: var(--color-text);
+    background-color: var(--color-page);
+    border: var(--size-border-width) solid var(--color-border);
+    border-radius: var(--size-touch-min);
+    cursor: pointer;
+    transition: background-color var(--motion-duration);
+  }
+
+  .chip:hover {
+    background-color: var(--color-surface);
+  }
+
+  /* The native checkbox stays in the accessibility tree and covers the chip, so the whole
+     chip is its hit area and its focus ring outlines the chip. */
+  .chip__input {
+    position: absolute;
+    inset: calc(var(--size-border-width) * -1);
+    margin: 0;
+    border-radius: inherit;
+    appearance: none;
+    cursor: pointer;
+  }
+
+  .chip :global(.chip__check) {
+    display: none;
+  }
+
+  .chip:has(.chip__input:checked) {
+    color: var(--color-page);
+    background-color: var(--color-text);
+    border-color: var(--color-text);
+  }
+
+  .chip:has(.chip__input:checked) :global(.chip__check) {
+    display: inline-block;
+  }
+
+  .chip__text {
+    font-weight: var(--font-weight-bold);
+  }
+</style>

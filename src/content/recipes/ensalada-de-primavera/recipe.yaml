@@ -1,0 +1,113 @@
+title: Ensalada de primavera
+summary: Espinaca con naranja, fresas y nueces, en una vinagreta cítrica con páprika.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de espinaca fresca con gajos de naranja, fresas partidas y nueces.
+  source: https://medlineplus.gov/images/recipe_springgreensalad_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - citrusy
+  - fruity
+  - toasted
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: espinaca
+    quantity: 17
+    unit: g
+    name: espinaca
+    household: tres cuartos de taza
+  - id: naranja
+    quantity: 0.25
+    unit: unit
+    name: naranja
+  - id: fresas
+    quantity: 23
+    unit: g
+    name: fresas
+    household: 3 fresas
+    preparation: partidas por la mitad
+  - id: nueces
+    quantity: 12
+    unit: g
+    name: nueces
+    household: 1 cucharada y media
+    preparation: en trozos
+  - id: azucar
+    unit: pinch
+    name: azúcar
+  - id: paprika
+    unit: pinch
+    name: páprika
+  - id: jugo-naranja
+    quantity: 3
+    unit: ml
+    name: jugo de naranja
+    household: media cucharadita
+  - id: limon
+    quantity: 1.5
+    unit: ml
+    name: jugo de limón
+    household: un cuarto de cucharadita
+  - id: vinagre
+    quantity: 1
+    unit: ml
+    name: vinagre
+    household: un cuarto de cucharadita
+  - id: cebolla
+    quantity: 0.5
+    unit: g
+    name: cebolla
+    household: una pizca
+    preparation: picada fina
+  - id: aceite
+    quantity: 3
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+steps:
+  - text: Lave y seque la espinaca, córtela en trozos y póngala a enfriar.
+    uses:
+      - espinaca
+  - text: Pele la naranja y quítele la piel blanca. Saque solo la pulpa de los gajos con un cuchillo.
+    uses:
+      - naranja
+  - text: Para el aderezo, agite en un frasco el azúcar, la páprika, el jugo de naranja, el limón, el vinagre, la cebolla y el aceite.
+    uses:
+      - azucar
+      - paprika
+      - jugo-naranja
+      - limon
+      - vinagre
+      - cebolla
+      - aceite
+  - text: Justo antes de servir, mezcle la naranja, las fresas, las nueces y la espinaca. Agregue el aderezo y sirva de una vez.
+    uses:
+      - naranja
+      - fresas
+      - nueces
+      - espinaca
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-primavera/
+  retrievedAt: 2026-12-24

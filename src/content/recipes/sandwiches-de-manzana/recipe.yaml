@@ -1,0 +1,61 @@
+title: Sándwiches de manzana
+summary: Rodajas de manzana rellenas de mantequilla de maní y pasas.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de manzana unidas como sándwiches, con mantequilla de maní y pasas en el centro.
+  source: https://medlineplus.gov/images/recipe_applesandwiches_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - snack
+  - dessert
+diets:
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: manzana
+    quantity: 0.5
+    unit: unit
+    name: manzana mediana
+  - id: mani
+    quantity: 16
+    unit: g
+    name: mantequilla de maní
+    household: 1 cucharada
+  - id: pasas
+    quantity: 4.5
+    unit: g
+    name: uvas pasas
+    household: 2 cucharaditas
+steps:
+  - text: Corte la media manzana en 6 rodajas y quite el corazón.
+    uses:
+      - manzana
+  - text: Unte un poco de mantequilla de maní en un lado de cada rodaja.
+    uses:
+      - mani
+  - text: Ponga de 4 a 6 pasas sobre la mantequilla de maní de la mitad de las rodajas.
+    uses:
+      - pasas
+  - text: Tape cada una con otra rodaja y apriete con suavidad.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sandwiches-de-manzana/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,79 @@
+title: Pepinos de refrigerador
+summary: Rodajas de pepino en vinagre dulce y salado, listas después de un día en la nevera.
+photo:
+  file: ./photo.jpg
+  alt: Frasco de vidrio con rodajas de pepino sumergidas en vinagre con hierbas.
+  source: https://medlineplus.gov/images/recipe_refrigeratorpickledcucumbers_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sour
+  - salty
+  - sweet
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 0
+methods:
+  - boiled
+mealTypes:
+  - snack
+  - side
+diets:
+  - vegetarian
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: vinagre
+    quantity: 16
+    unit: ml
+    name: vinagre
+    household: 1 cucharada
+  - id: agua
+    quantity: 8
+    unit: ml
+    name: agua
+    household: media cucharada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: azucar
+    quantity: 2
+    unit: g
+    name: azúcar
+    household: media cucharadita
+  - id: condimentos
+    unit: to-taste
+    name: condimentos frescos o secos
+  - id: pepino
+    quantity: 15
+    unit: g
+    name: pepino en rodajas
+    household: 4 rodajas
+steps:
+  - text: En una olla pequeña caliente el vinagre, el agua, la sal y el azúcar hasta que hiervan a fuego lento. Revuelva hasta que se disuelvan y retire del fuego.
+    uses:
+      - vinagre
+      - agua
+      - sal
+      - azucar
+  - text: Ponga los condimentos en el fondo de un frasco de vidrio limpio. Añada las rodajas de pepino bien apretadas.
+    uses:
+      - condimentos
+      - pepino
+  - text: Llene el frasco con el vinagre tibio hasta cubrir el pepino. Ciérrelo con una tapa limpia.
+  - text: Refrigere de 1 a 3 días para que se desarrollen los sabores.
+    minutes: 240
+notes:
+  - type: substitution
+    text: Pruebe como condimento albahaca, cilantro, eneldo, ajo, jengibre, ají, cebolla, orégano o tomillo.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde los pepinos en la nevera y consúmalos en los siguientes 3 meses.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pepinos-de-refrigerador/
+  retrievedAt: 2026-12-24

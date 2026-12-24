@@ -1,0 +1,44 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 27,
+  "cookMinutes": 10,
+  "description": "¿Galletas para el desayuno? ¡Sí, por favor! Estas galletas para desayunar de calabaza, hechas de puré de calabaza, pasas y nueces, son una delicia para el otoño.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_pumpkinbreakfastcookies_fb.jpg",
+  "ingredients": [
+    "1 3/4 tazas de puré de calabaza estilo 'pumpkin' cocida (lata de 15 onzas)",
+    "1 taza de azúcar morena",
+    "2 huevos",
+    "1/2 taza de aceite vegetal",
+    "1 1/2 taza de harina",
+    "1 1/4 de harina de trigo integral",
+    "1 cucharada de polvo para hornear",
+    "2 cucharaditas de canela",
+    "1 cucharadita de nuez moscada",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de jengibre en polvo",
+    "1 taza de pasas",
+    "1 taza de nueces picadas (de cualquier tipo)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Precaliente el horno a 400 °F.",
+    "En un tazón grande, mezcle la calabaza, azúcar moreno, huevo y aceite. Mezcle bien hasta que esté consistente.",
+    "En otro tazón, mezcle las harinas, el polvo para hornear, la canela, nuez moscada, jengibre y la sal. Agregue la mezcla de la calabaza y mezcle bien.",
+    "Agregue las pasas y nueces.",
+    "Coloque la mezcla con una cucharada en una bandeja para hornear engrasada, con una pulgada de distancia entre cada galleta.",
+    "Aplane cada galleta suavemente con el reverso de una cuchara.",
+    "Horneé de 10 a 12 minutos hasta que la parte superior esté seca y empiece a dorarse."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "dessert"
+  ],
+  "photoSha256": "53f5d2283b927ab454a674254a743224b6da9300c1e17fb50a7eefa47626eebf",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 24,
+  "slug": "galletas-de-calabaza-para-el-desayuno",
+  "title": "Galletas de calabaza para el desayuno",
+  "url": "https://medlineplus.gov/spanish/recetas/galletas-de-calabaza-para-el-desayuno/"
+}

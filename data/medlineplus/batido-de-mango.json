@@ -1,0 +1,29 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 0,
+  "description": "A los niños les encanta el cremoso y dulce sabor de esta bebida.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_mangoshake_fb.jpg",
+  "ingredients": [
+    "2 tazas de leche descremada (1 por ciento)",
+    "4 cucharadas de jugo de mango congelado (o 1 mango fresco sin hueso)",
+    "1 plátano pequeño",
+    "2 cubitos de hielo"
+  ],
+  "instructions": [
+    "Ponga todos los ingredientes en una licuadora. Licúe hasta que esté espumoso. Sírvalo inmediatamente."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "9878053915d18b971260b162e10f26c0e6005fbaf58fe4edc5181b0b6ab754fa",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "batido-de-mango",
+  "title": "Batido de mango",
+  "url": "https://medlineplus.gov/spanish/recetas/batido-de-mango/"
+}

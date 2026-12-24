@@ -1,0 +1,131 @@
+title: Cacerola de pollo con bolitas de masa
+summary: Pollo con verduras en salsa espesa, cubierto con bolitas de masa horneadas.
+photo:
+  file: ./photo.jpg
+  alt: Cazuela de pollo con zanahoria y arveja cubierta con bolitas de masa doradas.
+  source: https://medlineplus.gov/images/recipe_chickenanddumplingcasserole_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - oven-baked
+mealTypes:
+  - dinner
+diets: []
+ingredients:
+  - id: aceite
+    quantity: 5.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: cebolla
+    quantity: 20
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: zanahoria
+    quantity: 16
+    unit: g
+    name: zanahoria
+    household: 2 cucharadas
+    preparation: picada
+  - id: apio
+    quantity: 12
+    unit: g
+    name: apio
+    household: 1 cucharada y media
+    preparation: picado
+  - id: caldo
+    quantity: 90
+    unit: ml
+    name: caldo de pollo bajo en sodio
+    household: un tercio de taza largo
+  - id: harina-salsa
+    quantity: 3
+    unit: g
+    name: harina de trigo
+    household: 1 cucharadita
+  - id: pollo
+    quantity: 35
+    unit: g
+    name: pollo cocido
+    household: un cuarto de taza
+    preparation: en trozos
+  - id: arveja
+    quantity: 18
+    unit: g
+    name: arveja congelada
+    household: 2 cucharadas
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: harina-masa
+    quantity: 16
+    unit: g
+    name: harina de trigo
+    household: 2 cucharadas
+  - id: polvo-hornear
+    quantity: 1
+    unit: g
+    name: polvo de hornear
+    household: un cuarto de cucharadita
+  - id: huevo
+    quantity: 6
+    unit: ml
+    name: huevo batido
+    household: 1 cucharadita y media
+  - id: leche
+    quantity: 10
+    unit: ml
+    name: leche descremada
+    household: 2 cucharaditas
+steps:
+  - text: Caliente el aceite en un sartén a fuego medio alto y sofría la cebolla, la zanahoria y el apio hasta que estén tiernos.
+    uses:
+      - aceite
+      - cebolla
+      - zanahoria
+      - apio
+  - text: Disuelva la harina en un poquito de caldo frío. Agregue el resto del caldo, viértalo al sartén y revuelva hasta que espese.
+    uses:
+      - harina-salsa
+      - caldo
+  - text: Agregue el pollo, la arveja, la sal y la pimienta. Déjelo a fuego lento mientras prepara la masa.
+    uses:
+      - pollo
+      - arveja
+      - sal
+      - pimienta
+  - text: Para la masa, mezcle la harina, el polvo de hornear y una pizca de sal en un tazón.
+    uses:
+      - harina-masa
+      - polvo-hornear
+      - sal
+  - text: Bata el huevo con la leche y agréguelo a la harina hasta que todo quede unido.
+    uses:
+      - huevo
+      - leche
+  - text: Pase el pollo a un recipiente pequeño para hornear untado con aceite. Ponga la masa encima a cucharadas.
+  - text: Hornee sin tapar a 200 °C hasta que las bolitas estén doradas.
+    minutes: 15
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/cacerola-de-pollo-con-dumplings/
+  retrievedAt: 2026-12-24

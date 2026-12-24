@@ -1,0 +1,75 @@
+title: Nachos con pimentón
+summary: Trozos de pimentón verde horneados con salsa, fríjoles y queso derretido.
+photo:
+  file: ./photo.jpg
+  alt: Trozos de pimentón verde cubiertos con salsa roja y queso derretido sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_bellpeppernachos_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 15
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 8
+    text: Cocine los trozos en la freidora de aire a 180 °C hasta que el queso se derrita.
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: pimenton
+    quantity: 0.5
+    unit: unit
+    name: pimentón verde
+  - id: salsa
+    quantity: 30
+    unit: ml
+    name: salsa de tomate picante
+    household: 2 cucharadas
+  - id: condimento
+    unit: pinch
+    name: chile en polvo, ajo en polvo o comino
+  - id: frijoles
+    quantity: 35
+    unit: g
+    name: fríjoles cocidos
+    household: 3 cucharadas
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso rallado bajo en grasa
+    household: 2 cucharadas
+steps:
+  - text: Caliente el horno a 180 °C. Lave el pimentón, quítele las semillas y córtelo en trozos del tamaño de un bocado. Póngalos en una sola capa sobre una bandeja con papel aluminio.
+    uses:
+      - pimenton
+  - text: Mezcle la salsa, el condimento y los fríjoles. Ponga cucharadas sobre los trozos y cubra con el queso.
+    uses:
+      - salsa
+      - condimento
+      - frijoles
+      - queso
+  - text: Hornee hasta que los pimentones estén calientes y el queso derretido. Sirva caliente.
+    minutes: 15
+notes:
+  - type: substitution
+    text: Cambie los fríjoles por carne cocida desmechada o por tofu.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/nachos-con-pimiento-morron/
+  retrievedAt: 2026-12-24

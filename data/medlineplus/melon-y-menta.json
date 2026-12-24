@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 14,
+  "cookMinutes": 0,
+  "description": "Esta ensalada de fruta dulce y fresca de melón y menta utiliza solo cinco ingredientes. Es el acompañamiento perfecto para un picnic. ¡Y no contiene gluten ni lácteos!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_melonandmint_fb.jpg",
+  "ingredients": [
+    "1 cucharada de jugo de limón verde",
+    "1/4 taza de hojas de menta fresca",
+    "2 cucharadas de azúcar morena",
+    "3 tazas de sandía cortada en cubitos",
+    "3 tazas de melón verde (honeydew, en inglés) cortado en cubitos"
+  ],
+  "instructions": [
+    "Licúe el jugo de limón verde, las hojas de menta y el azúcar morena en una procesadora de alimentos.",
+    "Coloque los cubitos de melón en un tazón. Rocíe por encima con la mezcla de limón y revuelva cuidadosamente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "d049de96338a1d19785dc2aba652108ac71aeaa81c4c0c4d94ff68cad909bfed",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "melon-y-menta",
+  "title": "Melón y menta",
+  "url": "https://medlineplus.gov/spanish/recetas/melon-y-menta/"
+}

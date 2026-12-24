@@ -1,0 +1,88 @@
+title: Macarrones con queso clásico
+summary: Macarrones horneados con queso cheddar, cebolla y leche evaporada.
+photo:
+  file: ./photo.jpg
+  alt: Porción de macarrones con queso horneados, burbujeantes y dorados por encima.
+  source: https://medlineplus.gov/images/recipe_macaroniandcheese_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 40
+methods:
+  - boiled
+  - oven-baked
+mealTypes:
+  - lunch
+  - dinner
+  - side
+diets:
+  - vegetarian
+ingredients:
+  - id: macarrones
+    quantity: 26
+    unit: g
+    name: macarrones
+    household: un cuarto de taza
+  - id: cebolla
+    quantity: 7
+    unit: g
+    name: cebolla
+    household: 1 cucharada
+    preparation: picada
+  - id: leche
+    quantity: 15
+    unit: ml
+    name: leche evaporada sin grasa
+    household: 1 cucharada
+  - id: huevo
+    quantity: 5
+    unit: ml
+    name: huevo batido
+    household: 1 cucharadita
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra molida
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso cheddar bajo en grasa
+    household: 2 cucharadas
+    preparation: rallado fino
+  - id: aceite
+    unit: to-taste
+    name: aceite en aerosol
+steps:
+  - text: Cocine los macarrones como indica el paquete, sin sal, y escúrralos bien.
+    minutes: 10
+    uses:
+      - macarrones
+  - text: Precaliente el horno a 180 °C y rocíe un recipiente pequeño con aceite.
+    uses:
+      - aceite
+  - text: Saltee la cebolla en una olla rociada con aceite a fuego medio.
+    minutes: 3
+    uses:
+      - cebolla
+  - text: En un tazón, mezcle bien los macarrones, la cebolla y el resto de los ingredientes. Páselos al recipiente.
+    uses:
+      - leche
+      - huevo
+      - pimienta
+      - queso
+  - text: Hornee hasta que burbujee. Déjelo reposar diez minutos antes de servir.
+    minutes: 25
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/macarrones-con-queso-clasico/
+  retrievedAt: 2026-12-24

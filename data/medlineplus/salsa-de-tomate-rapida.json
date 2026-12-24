@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 2,
+  "cookMinutes": 0,
+  "description": "La salsa casera siempre es la mejor y esta receta llena de sabor de salsa de tomate rápida puede prepararse en apenas 5 minutos.",
+  "diets": [
+    "vegetarian",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_quicktomatosalsa_fb.jpg",
+  "ingredients": [
+    "1 lata (15 onzas) de tomates picados",
+    "1/4 taza de cebolla picada (1/4 de cebolla mediana o 2 cebollas verdes, picadas, incluyendo la parte verde)",
+    "1 diente de ajo picado o 1/4 cucharadita de ajo en polvo",
+    "1 limón exprimido para obtener el jugo",
+    "1 lata (4 onzas) de chile verde picado",
+    "1/4 taza de hojas de cilantro verde"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Combine los ingredientes en la licuadora, excepto el cilantro. Mezcle hasta conseguir la consistencia que desee.",
+    "Corte finamente el cilantro y mezcle con los otros ingredientes.",
+    "Sirva de inmediato o refrigere en un contenedor sellado hasta por una semana."
+  ],
+  "mealTypes": [
+    "snack",
+    "sauce"
+  ],
+  "photoSha256": "17ce717233dab845df92f1ef6c6af7dd03ae3dde269719920a561b2f55ecfda7",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "salsa-de-tomate-rapida",
+  "title": "Salsa de tomate rápida",
+  "url": "https://medlineplus.gov/spanish/recetas/salsa-de-tomate-rapida/"
+}

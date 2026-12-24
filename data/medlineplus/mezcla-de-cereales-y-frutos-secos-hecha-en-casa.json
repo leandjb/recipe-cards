@@ -1,0 +1,32 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 26,
+  "cookMinutes": 0,
+  "description": "¿Gusta del senderismo al aire libre? ¡No olvide su mezcla de cereal y frutos secos! Este 'trail-mix' hecho en casa solo toma 5 minutos en prepararse y tiene granos integrales saludables, frutos secos y nueces.",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_doityourselftrailmix_fb.jpg",
+  "ingredients": [
+    "1 taza de cereal integral (en forma de cuadrados)",
+    "1 taza de cereal integral (en forma de 'O')",
+    "1 taza de cereal integral (de tipo inflado o puff-type)",
+    "1 taza de frutos secos de su elección",
+    "1 taza de pretzels pequeños",
+    "1/2 taza de nueces pequeñas"
+  ],
+  "instructions": [
+    "Coloque cada ingrediente en un pocillo diferente con una cuchara de servir.",
+    "Deje que sus amigos añadan una cucharada de cada ingrediente a una bolsa de plástico u otro recipiente. ¡Agite para mezclar y disfruten!"
+  ],
+  "mealTypes": [
+    "snack"
+  ],
+  "photoSha256": "ad3f294646f91edcebb484371db1f61f853cbceceb8f91f1ab86220e61997842",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 11,
+  "slug": "mezcla-de-cereales-y-frutos-secos-hecha-en-casa",
+  "title": "Mezcla de cereales y frutos secos hecha en casa",
+  "url": "https://medlineplus.gov/spanish/recetas/mezcla-de-cereales-y-frutos-secos-hecha-en-casa/"
+}

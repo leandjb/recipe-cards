@@ -1,0 +1,61 @@
+---
+import { copy } from '../../lib/copy/es-co';
+import { noteTypes, type NoteTypeId } from '../../lib/domain/note-types';
+import Icon from './Icon.astro';
+
+interface Props {
+  // Content may come from recipe files, so the type is checked at build time.
+  type: NoteTypeId | (string & {});
+}
+
+const { type } = Astro.props;
+const noteType = noteTypes.find((candidate) => candidate.id === type);
+if (noteType === undefined) {
+  throw new Error(`Unknown note type "${type}": expected one of the note type catalog ids`);
+}
+
+const colors = [
+  `--note-background: var(--color-note-${noteType.id}-background)`,
+  `--note-border: var(--color-note-${noteType.id}-border)`,
+].join('; ');
+---
+
+<div class="note" role="note" style={colors}>
+  <p class="note__label">
+    <Icon name={noteType.icon} class="note__icon" />
+    <strong>{copy.noteTypes[noteType.id]}</strong>
+  </p>
+  <div class="note__content">
+    <slot />
+  </div>
+</div>
+
+<style>
+  .note {
+    padding: var(--space-s) var(--space-m);
+    color: var(--color-text);
+    background-color: var(--note-background);
+    border-inline-start: calc(var(--size-border-width) * 2) solid var(--note-border);
+    border-radius: var(--radius-control);
+  }
+
+  .note__label {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    margin: 0;
+    font-weight: var(--font-weight-bold);
+  }
+
+  .note :global(.note__icon) {
+    color: var(--note-border);
+  }
+
+  .note__content :global(> :first-child) {
+    margin-block-start: var(--space-2xs);
+  }
+
+  .note__content :global(> :last-child) {
+    margin-block-end: 0;
+  }
+</style>

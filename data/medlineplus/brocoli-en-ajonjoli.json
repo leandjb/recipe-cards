@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 11,
+  "cookMinutes": 15,
+  "description": "Dale un toque de sabor a este brócoli salteado en salsa de ajonjolí y soya con esta guarnición rápida y fácil de preparar.",
+  "diets": [
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_sesamebroccoli_fb.jpg",
+  "ingredients": [
+    "1 cucharada de semillas de sésamo (opcional)",
+    "1 cucharadita de aceite de sésamo o aceite vegetal",
+    "3 tazas de brócoli picado (fresco o congelado)",
+    "2 cucharadas de agua",
+    "1 cucharada de vinagre o agua",
+    "2 cucharaditas de salsa de soya",
+    "1 cucharada de azúcar",
+    "1 cucharadita de maicena",
+    "1/8 cucharadita de chile rojo seco molido (opcional)"
+  ],
+  "instructions": [
+    "Tueste las semillas de sésamo (si optó por usarlas) en una sartén seco a fuego medio por 3 minutos o hasta que estén doradas. Déjelas a un lado.",
+    "En una sartén mediano saltee el brócoli en aceite sobre fuego medio por 2 a 3 minutos.",
+    "En un recipiente pequeño combine el agua, el vinagre, la salsa de soya, el azúcar, la maicena y el chile molido (si optó por usar el chile).",
+    "Añada la mezcla de la salsa al brócoli en la sartén. Revuelva y cocine hasta que el brócoli esté suave y la salsa haya espesado, por unos 3 a 5 minutos. Espolvoree con semillas de sésamo tostadas (opcional). Sirva.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "d1443dc2f86a9da2b6612ce40633b6b3495c44234463c37a0647d16d7ff2137b",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "brocoli-en-ajonjoli",
+  "title": "Brócoli en ajonjolí",
+  "url": "https://medlineplus.gov/spanish/recetas/brocoli-en-ajonjoli/"
+}

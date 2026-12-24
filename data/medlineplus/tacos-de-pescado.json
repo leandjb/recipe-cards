@@ -1,0 +1,49 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 20,
+  "description": "Esta receta de tacos de pescado requiere bacalao horneado, el cual le da un sabor ligero y fresco. El repollo en la ensalada de col le agrega una textura rica y crujiente.",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_fishtacos_fb.jpg",
+  "ingredients": [
+    "2 libras de filetes de bacalao",
+    "3 cucharadas de jugo de limón (alrededor de 2 limones)",
+    "1 tomate, picado",
+    "1/2 cebolla, picada",
+    "3 cucharadas de cilantro picado",
+    "1 cucharadita de aceite vegetal",
+    "1/4 cucharadita de chile rojo tipo 'cayenne' (opcional)",
+    "1/4 cucharadita de pimienta negra",
+    "1/4 cucharadita de sal",
+    "2 libras de repollo rallado (rojo o verde)",
+    "1/2 taza de cebolla verde picada",
+    "3/4 taza de crema sin grasa o yogurt natural",
+    "3/4 taza de salsa",
+    "8 tortillas de maíz (6 pulgadas)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F.",
+    "Coloque el pescado en un molde para hornear.",
+    "En un tazón mediano, mezcle el jugo de limón, tomate, cebolla, cilantro, aceite, chile y sal. Cubra los filetes de pescado con esta mezcla, utilizando una cuchara.",
+    "Cubra el recipiente con aluminio, sin apretarlo mucho, para mantener el pescado húmedo.",
+    "Hornee de 15 a 20 minutos o hasta que el pescado esté opaco y se separe fácilmente con un tenedor. Si tiene un termómetro, la temperatura interna debe llegar a 145 °F.",
+    "Para la ensalada: en un tazón grande, mezcle el repollo y la cebolla. Agregue la crema y la salsa. Mezcle bien.",
+    "Divida el pescado cocido entre las tortillas. Agregue 1/4 de taza de ensalada a cada una. Doble y ¡disfrute!",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "bd2eb243fecfe773e050b7fad95110ed697c50a5e3131a7d29c0132ad70c35c2",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "tacos-de-pescado",
+  "title": "Tacos de pescado",
+  "url": "https://medlineplus.gov/spanish/recetas/tacos-de-pescado/"
+}

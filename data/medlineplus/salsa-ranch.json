@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 2,
+  "cookMinutes": 0,
+  "description": "Esta receta de aderezo ranch casero es sabrosa y muy baja en calorías por porción. Preparada con hierbas de su despensa, este aderezo está lleno de sabor y ¡sin grasa!",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_ranchdip_fb.jpg",
+  "ingredients": [
+    "1 taza de queso cottage bajo en grasa",
+    "1 taza de yogurt natural bajo en grasa",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1/2 cucharadita de ajo en polvo o 2 dientes de ajo, picado",
+    "1/2 cucharadita de cebolla en ajo",
+    "2 ramitas de perejil picadas o 1 cucharadita de perejil seco"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón",
+    "Para una salsa con grumos, mezcle el queso cottage, yogurt y condimentos de su elección en un tazón. Para una salsa sin grumos, machaque el queso cottage con un tenedor antes de agregar el yogurt y los condimentos. Para una salsa cremosa, mezcle los ingredientes en una licuadora.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "sauce"
+  ],
+  "photoSha256": "3cbc4d9fdb5c7f6baf9176f52885464d259bb2e00edcfcf83869fc76367a3d83",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "salsa-ranch",
+  "title": "Salsa Ranch",
+  "url": "https://medlineplus.gov/spanish/recetas/salsa-ranch/"
+}

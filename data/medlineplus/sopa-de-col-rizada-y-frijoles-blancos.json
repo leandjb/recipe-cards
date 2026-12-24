@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 15,
+  "description": "Esta sencilla sopa de col rizada y frijoles blancos es un excelente plato vegetariano sin gluten. ¡Es una comida reconfortante deliciosa, abundante y nutritiva!",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_kaleandwhitebeansoup_fb.jpg",
+  "ingredients": [
+    "1 taza de cebolla picada",
+    "4 dientes de ajo, finamente picados o 1 cucharadita de ajo en polvo",
+    "1 cucharada de mantequilla o margarina",
+    "2 tazas de caldo bajo en sodio (de pollo o vegetal)",
+    "1 1/2 tazas de frijoles blancos cocidos (1 lata equivale a unas 15.5 onzas, escurridos y enjuagados)",
+    "1 3/4 tazas de tomates en trozos (1 lata equivale a unas 14.5 onzas con jugo)",
+    "1 cucharada de condimento italiano",
+    "3 tazas de col rizada picada fresca o congelada (también llamada kale)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En una cacerola sobre fuego medio-alto, saltee la cebolla y ajo en mantequilla o margarina hasta que quede suave.",
+    "Añada el caldo, los frijoles blancos y los tomates. Revuelva para mezclar.",
+    "Caliente hasta que hierva. Reduzca el calor, tape y cocine a fuego lento hasta que quede completamente cocida, por unos 5 minutos.",
+    "Añada la col rizada y el condimento italiano. Cocine a fuego lento hasta que la col rizada se haya suavizado, por 3 a 5 minutos. Sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "soup"
+  ],
+  "photoSha256": "c9578f4513a07d53c8144591e370c3ac2ca88e996ecabfa31ffbf14f4b16a56e",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "sopa-de-col-rizada-y-frijoles-blancos",
+  "title": "Sopa de col rizada y frijoles blancos",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-de-col-rizada-y-frijoles-blancos/"
+}

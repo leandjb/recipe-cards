@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 31,
+  "cookMinutes": 5,
+  "description": "Estos panqueques de calabaza son divertidos para los niños este otoño. Las especias de pastel de calabaza agregan tibios sabores de canela, jengibre, clavo y nuez moscada. ¡Utiliza pasas para sacar más sonrisas!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_jackolanternspumpkinpancakes_fb.jpg",
+  "ingredients": [
+    "1 huevo",
+    "1/2 taza de calabaza enlatada",
+    "1 3/4 taza de leche sin grasa o del 1%",
+    "2 cucharadas de aceite vegetal",
+    "2 tazas de harina",
+    "2 cucharadas de azúcar morena",
+    "1 cucharada de polvo para hornear",
+    "1 cucharadita de condimento para pastel de calabaza",
+    "1 cucharadita sal",
+    "5 cucharadas de pasas (opcional, para hacer la cara)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En un tazón grande mezcle el huevo, la calabaza, la leche y el aceite.",
+    "Agregue la harina, azúcar morena, polvo de hornear, las especies y la sal a la mezcla y revuelva suavemente.",
+    "Únte ligeramente aceite en un sartén. Caliente el sartén a fuego medio (300 °F en un sartén eléctrico). Esparza 1/4 de taza de la mezcla sobre el sartén caliente.",
+    "Ponga la cara en la calabaza utilizando las pasas para los ojos y los dientes. Coloque las pasas en la mezcla mientras se cocina.",
+    "Los panqueques están listos para voltearse cuando tienen burbujas en toda la superficie y las orillas empiezan a secarse. Use una espátula ancha para voltear los panqueques rápidamente. Hágalo sólo una vez. Continúe cocinando los panqueques hasta que la parte de abajo esté dorada y seca.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "2077c51f4a6fc21b25d51a9ad06a23172a3c7257257204ebd66a2a18531382eb",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "panqueques-de-calabaza",
+  "title": "Panqueques de calabaza",
+  "url": "https://medlineplus.gov/spanish/recetas/panqueques-de-calabaza/"
+}

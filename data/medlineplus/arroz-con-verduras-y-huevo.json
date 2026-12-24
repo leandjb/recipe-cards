@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 20,
+  "description": "Esta receta de arroz con verduras y huevo está llena de vegetales frescos (o congelados) y un toque de jengibre. Es un plato versátil que se puede hacer con pollo, cerdo o tofu.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_veggieandeggrice_fb.jpg",
+  "ingredients": [
+    "1 cucharadita de aceite",
+    "2 huevos batidos",
+    "1 paquete (16 onzas) de vegetales al estilo asiático congelados, o 1 libra de vegetales frescos (como zanahorias, cebollas, brócoli, chícharos o calabacín)",
+    "3 tazas de arroz cocido",
+    "1 cucharadita de ajo en polvo o 4 dientes de ajo",
+    "1/4 cucharadita de jengibre molido",
+    "1 taza de pollo, cerdo o tofu, cocinado y cortado en trocitos",
+    "2 cebollines finamente cortados",
+    "4 cucharadas de salsa de soya o salsa picante (opcional)"
+  ],
+  "instructions": [
+    "Caliente aceite en una sartén grande a fuego medio-alto (350 °F en una sartén eléctrica). Añada los huevos y revuelva. Retire los huevos cocinados y déjelos a un lado.",
+    "Añada una pequeña cantidad de agua a una cacerola y cocine las verduras hasta que estén tiernas y crujientes.",
+    "Añada el arroz cocido, ajo en polvo y jengibre molido y revuelva hasta que estén completamente calientes, presionando contra la cacerola para eliminar los grumos.",
+    "Añada el pollo cocinado y sofría hasta que esté caliente.",
+    "Añada los cebollines y los huevos que dejó a un lado, y caliente hasta que estén completamente cocinados.",
+    "Sirva con salsa de soya o salsa picante.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "55758a6b48c1e9e542d6ab3ed4df9a16aa4f895896f4ff61c9a9d1b3f67a2207",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "arroz-con-verduras-y-huevo",
+  "title": "Arroz con verduras y huevo",
+  "url": "https://medlineplus.gov/spanish/recetas/arroz-con-verduras-y-huevo/"
+}

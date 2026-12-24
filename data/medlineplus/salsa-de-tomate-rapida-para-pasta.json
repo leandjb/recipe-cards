@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 8,
+  "cookMinutes": 15,
+  "description": "Si desea preparar su propia salsa de tomates, pruebe esta receta especial para pastas. ¡Una opción más saludable y sin azúcar añadida!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_quicktomatopastasauce_fb.jpg",
+  "ingredients": [
+    "2 cucharaditas de aceite vegetal",
+    "2 dientes de ajo finamente picado o 1/2 cucharadita de ajo en polvo",
+    "1 lata (14.5 onzas) de tomates picados o machucados",
+    "1/4 cucharadita de sal y pimienta",
+    "1 cucharada de jugo de limón (opcional)",
+    "1/4 cucharadita de hojuelas de pimienta roja (opcional)"
+  ],
+  "instructions": [
+    "En una olla mediana, caliente el aceite vegetal a fuego medio. Añada el ajo y cocine por 1 minuto. (Si usa ajo en polvo, omita el aceite y sáltese este paso).",
+    "Agregue los tomates, el jugo de limón, la sal, la pimienta y las hojuelas de pimienta roja, si desea. Cocine hasta que quede completamente cocido, removiendo ocasionalmente. Para una salsa más espesa, cocine por 10 a 20 minutos adicionales para permitir que la mayoría del líquido se evapore.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "sauce"
+  ],
+  "photoSha256": "145ff66ef0c2029b5d61677ad32772ccd4c678210e39cc1a4fe6aa6805fe34bf",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "salsa-de-tomate-rapida-para-pasta",
+  "title": "Salsa de tomate rápida para pasta",
+  "url": "https://medlineplus.gov/spanish/recetas/salsa-de-tomate-rapida-para-pasta/"
+}

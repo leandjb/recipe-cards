@@ -1,0 +1,99 @@
+title: Hojas verdes con zanahoria
+summary: Hojas verdes y zanahoria salteadas con ajo, terminadas con vinagre y salsa de soya.
+photo:
+  file: ./photo.jpg
+  alt: Hojas verdes salteadas en tiras con zanahoria en trozos delgados en un sartén.
+  source: https://medlineplus.gov/images/recipe_greenswithcarrots_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - bitter
+  - umami
+times:
+  prepMinutes: 20
+  cookMinutes: 15
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: hojas
+    quantity: 34
+    unit: g
+    name: hojas verdes como col rizada o acelga
+    household: 1 taza
+    preparation: en tiras delgadas
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: zanahoria
+    quantity: 18
+    unit: g
+    name: zanahoria pelada
+    household: 2 cucharadas
+    preparation: en trozos delgados
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: cilantro
+    unit: pinch
+    name: semillas de cilantro molidas
+  - id: cayena
+    unit: pinch
+    name: pimienta de cayena
+  - id: vinagre
+    quantity: 2
+    unit: ml
+    name: vinagre
+    household: media cucharadita
+  - id: salsa-soya
+    quantity: 1
+    unit: ml
+    name: salsa de soya baja en sodio
+    household: un cuarto de cucharadita
+steps:
+  - text: Lave las hojas y sepárelas de los tallos. Corte los tallos a lo ancho y las hojas en tiras delgadas.
+    uses:
+      - hojas
+  - text: Caliente el aceite en un sartén a fuego medio alto.
+    uses:
+      - aceite
+  - text: Agregue la zanahoria y los tallos, y cocine dos minutos. Agregue el ajo y cocine un minuto más.
+    minutes: 3
+    uses:
+      - zanahoria
+      - ajo
+  - text: Agregue las hojas, la sal, la pimienta, el cilantro y la cayena. Revuelva seguido.
+    uses:
+      - hojas
+      - sal
+      - pimienta
+      - cilantro
+      - cayena
+  - text: Cuando las hojas estén verde brillante y empiecen a marchitarse, retírelas del fuego. Rocíe el vinagre y la salsa de soya, revuelva y sirva.
+    uses:
+      - vinagre
+      - salsa-soya
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/hojas-verdes-con-zanahorias/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,94 @@
+title: Succotash
+summary: Guiso de maíz, habas, okra y tomate con cebolla, cocinado despacio.
+photo:
+  file: ./photo.jpg
+  alt: Plato de guiso con granos de maíz, habas verdes, okra y tomate.
+  source: https://medlineplus.gov/images/recipe_succotash_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 5.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: cebolla
+    quantity: 7
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: maiz
+    quantity: 30
+    unit: g
+    name: maíz tierno en grano
+    household: 3 cucharadas
+  - id: habas
+    quantity: 31
+    unit: g
+    name: habas tiernas
+    household: 3 cucharadas
+  - id: okra
+    quantity: 18
+    unit: g
+    name: okra cortada
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 37
+    unit: g
+    name: tomate cocido o picado
+    household: 3 cucharadas
+  - id: agua
+    quantity: 22
+    unit: ml
+    name: agua
+    household: 1 cucharada y media
+  - id: sal
+    quantity: 1.5
+    unit: g
+    name: sal
+    household: un cuarto de cucharadita
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: En una olla sofría la cebolla en el aceite a fuego medio hasta que esté suave.
+    minutes: 5
+    uses:
+      - aceite
+      - cebolla
+  - text: Agregue el resto de los ingredientes. Cocine a fuego medio bajo hasta que las verduras estén tiernas, el líquido se reduzca y los sabores se mezclen.
+    minutes: 35
+    uses:
+      - maiz
+      - habas
+      - okra
+      - tomate
+      - agua
+      - sal
+      - pimienta
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/succotash/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,12 @@
+.title {
+  color: var(--color-text);
+  font-size: var(--font-size-2);
+}
+
+.icon {
+  font-size: calc(var(--font-size-0) * 2);
+}
+
+.inherited {
+  font-size: inherit;
+}

@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 10,
+  "description": "Esta guarnición de col china con ajo es fácil de preparar y está lista en 20 minutos. Con solo cuatro ingredientes, col china, ajo, aceite y sal; es perfecta acompañada con arroz y su proteína favorita.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_garlicbokchoy_fb.jpg",
+  "ingredients": [
+    "1 libra de col china (unos 450 gramos)",
+    "4 o 6 dientes de ajo finamente picados",
+    "2 cucharaditas de aceite vegetal",
+    "1/2 cucharadita de sal"
+  ],
+  "instructions": [
+    "Corte la col china transversalmente en trozos fáciles de comer.",
+    "En una cacerola mediana sobre fuego alto, saltee el ajo en el aceite hasta sienta su olor.",
+    "Añada la col china y revuelva rápidamente. Agregue la sal. Revuelva hasta que las hojas verdes se marchiten y los pedazos de tallo estén suaves pero crujientes. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "b0df0c9e81794bcf587fa16128967f02eb5a7ec8443cc9bd2e288ef0b3875e42",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "col-china-con-ajo",
+  "title": "Col china con ajo",
+  "url": "https://medlineplus.gov/spanish/recetas/col-china-con-ajo/"
+}

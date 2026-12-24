@@ -1,0 +1,44 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 6,
+  "cookMinutes": 40,
+  "description": "Los filetes de coliflor rostizados son un platillo vegetariano que puede servirse solo o con salsa. Además, son extremadamente bajos en calorías.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_roastedcauliflowersteaks_fb.jpg",
+  "ingredients": [
+    "1 cabeza de coliflor (mediana a grande)",
+    "1 cucharada de aceite vegetal",
+    "2 cucharadas de jugo de limón",
+    "1 cucharadita de ajo en polvo",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1/2 cucharadita de pimentón (opcional)",
+    "1/4 taza de queso gratinado (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 400 °F.",
+    "Engrase ligeramente una charola para hornear.",
+    "Rebane la coliflor de arriba a abajo desde la cabeza en filetes de 1 a 1 1/2 pulgadas de grosor. Coloque los filetes en la charola para hornear junto con los extremos, con el lado plano hacia abajo.",
+    "En un tazón pequeño, mezcle el resto de los ingredientes, excepto el queso.",
+    "Vierta y unte o cepille la coliflor con la mitad de la mezcla. Rostice por 20 minutos.",
+    "Remueva la charola del horno, voltee los filetes con cuidado y unte el resto de la mezcla. Rostice de 15 a 20 minutos o hasta que la coliflor esté dorada y tierna.",
+    "Espolvoree con queso, si lo desea y sirva.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "815ef89918460d1a1ddddfc64ff54eda7cc9aa8f3d97e441db4d90fc3ef50226",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "filetes-de-coliflor-rostizados",
+  "title": "Filetes de coliflor rostizados",
+  "url": "https://medlineplus.gov/spanish/recetas/filetes-de-coliflor-rostizados/"
+}

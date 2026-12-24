@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 30,
+  "description": "Las coles de bruselas con limón y eneldo son un platillo de fiesta colorido. Combinado con yoguEste puré de manzana con arándanos rojos casero contiene arándanos frescos o congelados, manzanas, canela y un toque cítrico que equilibra los sabores dulces y agrios.",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_cranberryapplesauce_fb.jpg",
+  "ingredients": [
+    "3 1/2 libras de manzanas, peladas, sin corazón, picadas (aproximadamente de 8 a 9 manzanas)",
+    "1 taza de agua",
+    "1 1/2 tazas de arándanos rojos (frescos o congelados)",
+    "1/2 cucharadita de canela",
+    "1/2 cucharadita de sal",
+    "1/3 de taza de azúcar moreno",
+    "2 cucharadas de jugo de limón (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En una cacerola grande, combine todos los ingredientes. Hiérvalos y luego baje la temperatura a fuego lento. Tape la cacerola y cocine de 20 a 30 minutos.",
+    "Retire del fuego y deje enfriar un poco. Utilice un aplastador de papas o un tenedor para machacar la mezcla a la consistencia que usted prefiera. Sirva caliente o frío.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "924a5bd5e58f1e8cb87df9b9418ff8073ed5a1f6d3734e5b8c31b33ec7148c8f",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "pure-de-manzana-con-arandanos-rojos",
+  "title": "Puré de manzana con arándanos rojos",
+  "url": "https://medlineplus.gov/spanish/recetas/pure-de-manzana-con-arandanos-rojos/"
+}

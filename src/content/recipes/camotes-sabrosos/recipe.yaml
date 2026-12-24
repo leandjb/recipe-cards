@@ -1,0 +1,75 @@
+title: Batatas sabrosas
+summary: Cubitos de batata asados con hierbas italianas, dorados por fuera y blandos por dentro.
+photo:
+  file: ./photo.jpg
+  alt: Cubitos de batata asados y dorados con hierbas secas sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_savorysweetpotatoes_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - herbal
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 15
+    text: Ase los cubitos en la freidora de aire a 190 °C y sacúdalos a la mitad.
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: batata
+    quantity: 58
+    unit: g
+    name: batata pelada
+    household: media taza
+    preparation: en cubitos
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: azucar
+    unit: pinch
+    name: azúcar
+  - id: hierbas
+    unit: pinch
+    name: hierbas italianas secas
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Precaliente el horno a 200 °C. Forre una bandeja con papel aluminio.
+  - text: En un tazón, revuelva la batata con el resto de los ingredientes hasta que quede bien cubierta.
+    uses:
+      - batata
+      - aceite
+      - sal
+      - azucar
+      - hierbas
+      - pimienta
+  - text: Extienda los cubitos en una sola capa sobre la bandeja.
+  - text: Hornéelos hasta que estén dorados y tiernos. Voltéelos a los diez minutos.
+    minutes: 20
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/camotes-sabrosos/
+  retrievedAt: 2026-12-24

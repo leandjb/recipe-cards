@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 0,
+  "description": "Esta enlsada de repollo con fruta y nueces es una versión fácil y divertida de una ensalada clásica. Las frutas secas, zanahorias, repollo y cualquier nuez que prefieras le da un sabor agridulce.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_fruitandnutslaw_fb.jpg",
+  "ingredients": [
+    "5 tazas de repollo cortado finamente (alrededor de 1 1/2 libras o 1/2 repollo; pruebe una mezcla de repollo morado y verde)",
+    "1/2 taza de fruta seca (pruebe pasas o arándanos)",
+    "1 zanahoria rallada",
+    "1/3 taza de vinagre",
+    "2 cucharadas de azúcar",
+    "2 cucharaditas de aceite vegetal",
+    "3/4 cucharadita de sal",
+    "1/2 cucharadita de pimienta",
+    "2 1/4 tazas de manzana cortada finamente (alrededor de 1 1/3 de manzanas medianas)",
+    "1/4 taza de nueces picadas, tostadas"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un tazón grande, mezcle el repollo, la fruta seca y la zanahoria.",
+    "En un tazón pequeño, mezcle el vinagre, el azúcar, el aceite, la sal y la pimienta.",
+    "Vierta la mezcla del vinagre sobre la mezcla del repollo.",
+    "Agregue la manzana y las nueces justo antes de servir. Mezcle bien.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "snack",
+    "side"
+  ],
+  "photoSha256": "8bbc0413b0cc05bd4c2a21b58db7b10c217c69fa1736cb284876e92c35f139ef",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "ensalada-de-repollo-con-frutas-y-nueces",
+  "title": "Ensalada de repollo con fruta y nueces",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-repollo-con-frutas-y-nueces/"
+}

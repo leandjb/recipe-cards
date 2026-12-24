@@ -1,0 +1,86 @@
+title: Guisado de pescado y espinacas
+summary: Filete de pescado horneado sobre espinaca, con tomate, cebollín y condimento criollo.
+photo:
+  file: ./photo.jpg
+  alt: Filete de pescado blanco horneado sobre espinaca, cubierto de tomate picado y cebollín.
+  source: https://medlineplus.gov/images/recipe_fishandspinachbake_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spiced
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: espinaca
+    quantity: 71
+    unit: g
+    name: espinaca congelada
+    household: media taza
+    preparation: descongelada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: pescado
+    quantity: 113
+    unit: g
+    name: filete de pescado
+    household: 1 filete mediano
+  - id: condimento
+    unit: pinch
+    name: condimento criollo o cajún
+  - id: tomate
+    quantity: 45
+    unit: g
+    name: tomate
+    household: un cuarto de tomate grande
+    preparation: picado
+  - id: cebollin
+    quantity: 1
+    unit: unit
+    name: cebollín
+    preparation: en rodajas
+steps:
+  - text: Precaliente el horno a 180 °C.
+  - text: Exprima la espinaca para sacarle casi toda el agua. Póngala en el fondo de un recipiente pequeño y sazone con sal y pimienta.
+    uses:
+      - espinaca
+      - sal
+      - pimienta
+  - text: Ponga el pescado sobre la espinaca y espolvoree el condimento. Cubra con el tomate y el cebollín.
+    uses:
+      - pescado
+      - condimento
+      - tomate
+      - cebollin
+  - text: Tape con papel aluminio y hornee.
+    minutes: 15
+  - text: Destape y hornee hasta que el pescado se desmorone fácil.
+    minutes: 20
+    note:
+      type: food-safety
+      text: El pescado está listo cuando por dentro llega a 63 °C.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar pescado crudo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/guisado-de-pescado-y-espinacas/
+  retrievedAt: 2026-12-24

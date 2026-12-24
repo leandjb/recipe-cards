@@ -1,0 +1,71 @@
+title: Espárragos rostizados
+summary: Espárragos asados en el horno con aceite, sal y pimienta, hasta dorarse un poquito.
+photo:
+  file: ./photo.jpg
+  alt: Espárragos enteros asados y ligeramente dorados sobre una bandeja con papel.
+  source: https://medlineplus.gov/images/recipe_roastedasparagus_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - toasted
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 8
+    text: Ase los espárragos en la freidora de aire a 200 °C y sacúdalos a la mitad.
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: esparragos
+    quantity: 227
+    unit: g
+    name: espárragos frescos
+    household: unos 12 espárragos
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Precaliente el horno a 200 °C.
+  - text: Lave los espárragos y quíteles la punta dura de abajo. Déjelos enteros o córtelos más cortos.
+    uses:
+      - esparragos
+  - text: Revuelva los espárragos con el aceite, la sal y la pimienta.
+    uses:
+      - esparragos
+      - aceite
+      - sal
+      - pimienta
+  - text: Extiéndalos en una sola capa sobre una bandeja forrada con papel.
+  - text: Áselos hasta que estén un poco dorados. Los gruesos tardan un poco más.
+    minutes: 13
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/esparragos-rostizados/
+  retrievedAt: 2026-12-24

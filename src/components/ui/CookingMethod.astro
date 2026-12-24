@@ -1,0 +1,31 @@
+---
+import { copy } from '../../lib/copy/es-co';
+import { cookingMethods, type CookingMethodId } from '../../lib/domain/cooking-methods';
+import Icon from './Icon.astro';
+
+interface Props {
+  // Content may come from recipe files, so the id is checked at build time.
+  method: CookingMethodId | (string & {});
+}
+
+const { method } = Astro.props;
+const entry = cookingMethods.find((candidate) => candidate.id === method);
+if (entry === undefined) {
+  throw new Error(
+    `Unknown cooking method "${method}": expected one of the cooking method catalog ids`,
+  );
+}
+---
+
+<span class="cooking-method">
+  <Icon name={entry.icon} />
+  <span>{copy.cookingMethods[entry.id]}</span>
+</span>
+
+<style>
+  .cooking-method {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+  }
+</style>

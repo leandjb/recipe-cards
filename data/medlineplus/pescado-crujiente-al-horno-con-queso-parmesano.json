@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 9,
+  "cookMinutes": 15,
+  "description": "Esta receta de pescado crujiente al horno con queso parmesano es una forma más saludable de servir productos del mar para la cena. ¡Pruébalo con tilapia, bacalao, eglefino o cualquier otro pescado blanco!",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_crispyparmesanbakedfish_fb.jpg",
+  "ingredients": [
+    "3/4 taza de migas de pan sin sabor",
+    "1/4 taza de queso parmesano finamente rallado",
+    "1/4 cucharadita de tomillo molido",
+    "1/4 cucharadita de cebolla en polvo",
+    "1/8 cucharadita de pimentón",
+    "3/4 taza leche 1% o descremada",
+    "2 libras de pescado (puede probar cualquier pescado blanco)"
+  ],
+  "instructions": [
+    "Precaliente el horno a 500 °F. Unte una bandeja de hornear ligeramente con aceite líquido o en espray.",
+    "En un recipiente pequeño, mezcle las migas de pan, el queso parmesano, el tomillo, la cebolla en polvo y el pimentón.",
+    "Coloque las migas de pan en un plato plano o en una hoja de papel mantequilla.",
+    "Remoje los filetes de pescado en leche, luego presione en la mezcla de migas para cubrir todos los extremos. Deseche el exceso de migas y leche.",
+    "Ponga el pescado en la bandeja de hornear en una sola capa. Hornee en la rejilla superior del horno hasta que el pescado esté opaco y se desmorone fácilmente en la parte más gruesa, por unos 15 minutos dependiendo del grosor del pescado.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "1ca10c34c9ce94785ebdd7d5b087a25813dad39b1ee02ab46670aed5cb29372a",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "pescado-crujiente-al-horno-con-queso-parmesano",
+  "title": "Pescado crujiente al horno con queso parmesano",
+  "url": "https://medlineplus.gov/spanish/recetas/pescado-crujiente-al-horno-con-queso-parmesano/"
+}

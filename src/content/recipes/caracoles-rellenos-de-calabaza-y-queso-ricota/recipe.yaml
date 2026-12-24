@@ -1,0 +1,102 @@
+title: Caracoles rellenos de calabaza y queso ricota
+summary: Caracoles de pasta rellenos de ricota y ahuyama, horneados sobre salsa de tomate.
+photo:
+  file: ./photo.jpg
+  alt: Dos caracoles de pasta rellenos de crema anaranjada sobre salsa de tomate, con queso gratinado.
+  source: https://medlineplus.gov/images/recipe_pumpkinricottastuffedshells_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - sweet
+  - umami
+  - dairy
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 45
+methods:
+  - boiled
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+  - low-fat
+ingredients:
+  - id: caracoles
+    quantity: 2
+    unit: unit
+    name: caracoles de pasta grandes
+  - id: ricota
+    quantity: 51
+    unit: g
+    name: queso ricota sin grasa
+    household: 3 cucharadas y media
+  - id: ahuyama
+    quantity: 31
+    unit: g
+    name: puré de ahuyama
+    household: 2 cucharadas
+  - id: parmesano
+    quantity: 7.5
+    unit: g
+    name: queso parmesano rallado
+    household: 1 cucharada y media
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: albahaca
+    unit: pinch
+    name: albahaca seca
+  - id: salvia
+    unit: pinch
+    name: salvia molida
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: salsa
+    quantity: 40
+    unit: ml
+    name: salsa de tomate para pasta
+    household: 2 cucharadas y media
+steps:
+  - text: Cocine los caracoles en agua hirviendo como indica el paquete. Escúrralos y déjelos enfriar separados.
+    minutes: 10
+    uses:
+      - caracoles
+  - text: Mezcle la ricota, la ahuyama, casi todo el parmesano y los condimentos. Guarde una pizca de parmesano para el final.
+    uses:
+      - ricota
+      - ahuyama
+      - parmesano
+      - ajo
+      - albahaca
+      - salvia
+      - sal
+      - pimienta
+  - text: Precaliente el horno a 180 °C. Unte la salsa en el fondo de un recipiente pequeño para hornear.
+    uses:
+      - salsa
+  - text: Rellene cada caracol con la mezcla y acomódelos juntos sobre la salsa.
+    uses:
+      - caracoles
+  - text: Tape con papel aluminio y hornee.
+    minutes: 25
+  - text: Destape, espolvoree el parmesano guardado y hornee hasta que gratine.
+    minutes: 10
+    uses:
+      - parmesano
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/caracoles-rellenos-de-calabaza-y-queso-ricota/
+  retrievedAt: 2026-12-24

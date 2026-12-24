@@ -1,0 +1,89 @@
+title: Filetes de coliflor rostizados
+summary: Gruesos filetes de coliflor asados con limón, ajo y páprika, dorados por ambos lados.
+photo:
+  file: ./photo.jpg
+  alt: Filete grueso de coliflor asado y dorado, espolvoreado con queso rallado.
+  source: https://medlineplus.gov/images/recipe_roastedcauliflowersteaks_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - toasted
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 40
+methods:
+  - oven-baked
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: coliflor
+    quantity: 100
+    unit: g
+    name: coliflor
+    household: un filete grueso
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: limon
+    quantity: 5
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: paprika
+    unit: pinch
+    name: páprika
+  - id: queso
+    quantity: 4.5
+    unit: g
+    name: queso rallado
+    household: 2 cucharaditas
+steps:
+  - text: Precaliente el horno a 200 °C y engrase un poquito una bandeja.
+  - text: Corte la coliflor de arriba abajo en un filete de tres centímetros de grueso y póngalo plano en la bandeja.
+    uses:
+      - coliflor
+  - text: En una taza, mezcle el aceite, el limón, el ajo, la sal, la pimienta y la páprika.
+    uses:
+      - aceite
+      - limon
+      - ajo
+      - sal
+      - pimienta
+      - paprika
+  - text: Unte la coliflor con la mitad de la mezcla y ásela.
+    minutes: 20
+  - text: Voltee el filete con cuidado, úntelo con el resto y áselo hasta que esté dorado y tierno.
+    minutes: 17
+  - text: Espolvoree el queso si quiere y sirva.
+    uses:
+      - queso
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/filetes-de-coliflor-rostizados/
+  retrievedAt: 2026-12-24

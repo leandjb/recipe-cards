@@ -1,0 +1,96 @@
+title: Barras de avena y frambuesa
+summary: Avena crocante con relleno de frambuesa, hecha en un recipiente individual.
+photo:
+  file: ./photo.jpg
+  alt: Barra de avena dorada con una capa de frambuesas rojas en el centro.
+  source: https://medlineplus.gov/images/recipe_raspberryoatmealbars_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - toasted
+times:
+  prepMinutes: 20
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - breakfast
+  - dessert
+diets:
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: harina
+    quantity: 5.5
+    unit: g
+    name: harina de trigo
+    household: 2 cucharaditas
+  - id: azucar
+    quantity: 5.5
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita y media
+  - id: avena
+    quantity: 7.5
+    unit: g
+    name: avena de cocción rápida
+    household: 1 cucharada
+  - id: mantequilla
+    quantity: 3.5
+    unit: g
+    name: mantequilla o margarina
+    household: 1 cucharadita
+  - id: pure-manzana
+    quantity: 2.5
+    unit: g
+    name: puré de manzana sin endulzar
+    household: media cucharadita
+  - id: jugo-naranja
+    quantity: 1.5
+    unit: ml
+    name: jugo de naranja
+    household: unas gotas
+  - id: frambuesas
+    quantity: 25
+    unit: g
+    name: frambuesas frescas o congeladas
+    household: un puñado pequeño
+steps:
+  - text: Precaliente el horno a 190 °C. Engrase un poquito un recipiente individual para hornear.
+  - text: Para la masa, mezcle casi toda la harina y el azúcar. Desmorone la mantequilla con los dedos hasta que parezca arena.
+    uses:
+      - harina
+      - azucar
+      - mantequilla
+  - text: Agregue la avena y guarde la mitad de la mezcla para cubrir.
+    uses:
+      - avena
+  - text: A la otra mitad, agregue el puré de manzana y casi todo el jugo. Presiónela en el fondo del recipiente.
+    uses:
+      - pure-manzana
+      - jugo-naranja
+  - text: Para el relleno, mezcle las frambuesas con el resto de la harina, del azúcar y del jugo.
+    uses:
+      - frambuesas
+      - harina
+      - azucar
+      - jugo-naranja
+  - text: Extienda el relleno sobre la masa y cúbralo con la mezcla guardada.
+  - text: Hornee hasta que esté dorada. Déjela enfriar antes de servir.
+    minutes: 25
+notes:
+  - type: grandma-secret
+    text: Use la mantequilla bien fría. Así la cubierta queda crocante.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guárdela en un recipiente bien tapado en la nevera.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/barras-de-avena-y-frambuesas/
+  retrievedAt: 2026-12-24

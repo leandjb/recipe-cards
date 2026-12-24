@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 12,
+  "cookMinutes": 5,
+  "description": "¿Qué tiene de saludable la col rizada? Está llena de vitaminas como A, C y K y minerales como el calcio y el potasio. ¡Agregue estos nutrientes a su dieta con esta receta de sofrito de col rizada y arándanos rojos!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_kaleandcranberrystirfry_fb.jpg",
+  "ingredients": [
+    "1 cucharadita de aceite vegetal",
+    "1/4 taza de cebolla picada (1/4 de cebolla mediana)",
+    "1/4 taza de arándanos rojos secos",
+    "1 diente de ajo finamente picado o 1/4 de cucharadita de ajo en polvo",
+    "6 tazas de col rizada (kale) picada (solo la hoja, no los tallos)",
+    "1/4 taza de jugo de naranja (una 1/2 naranja)"
+  ],
+  "instructions": [
+    "Add oil and onion to large skillet. Stir and sauté over medium-high heat (350 °F in an electric skillet) until onion is clear.",
+    "Añada los arándanos secos y el ajo. Siga friendo por unos 2 a 3 minutos.",
+    "Añada la col rizada. Agregue el jugo de naranja (puede exprimir la naranja sobre la col rizada). Continúe salteando por otros 5 minutos o hasta que la col rizada esté suave y caliente.",
+    "Sirva inmediatamente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "14182b17d929ee3fd4f0892fcaf96e50a16ff7afd4222066b238e91b9e982cef",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "sofrito-de-col-rizada-y-arandanos-rojos",
+  "title": "Sofrito de col rizada y arándanos rojos",
+  "url": "https://medlineplus.gov/spanish/recetas/sofrito-de-col-rizada-y-arandanos-rojos/"
+}

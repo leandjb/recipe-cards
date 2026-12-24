@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 0,
+  "description": "Los rábanos y los pepinos frescos hacen de esta ensalada saludable un almuerzo o acompañamiento perfecto. ¡Pruébela!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_radishandcucumbersalad_fb.jpg",
+  "ingredients": [
+    "1/4 taza de yogur sin sabor",
+    "1/4 cucharadita de ajo en polvo",
+    "1/4 cucharadita de sal y pimienta",
+    "10 rábanos lavados y cortados en rodajas finas (aproximadamente 1 manojo)",
+    "1 pepino lavado y cortado en rebanadas delgadas"
+  ],
+  "instructions": [
+    "En un tazón grande, mezcle el yogur, el ajo, la sal y la pimienta. Añada los rábanos y el pepino. Revuelva para mezclar.",
+    "Cúbralo y refrigere al menos por 15 minutos antes de servir.",
+    "Refrigere las sobras durante las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "70f7d40deb355c0e406fd327e7d2c63766ca37da292c1119e30262b1bb9095b9",
+  "prepMinutes": 25,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "ensalada-de-rabano-y-pepino",
+  "title": "Ensalada de rábano y pepino",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-rabano-y-pepino/"
+}

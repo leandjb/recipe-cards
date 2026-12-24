@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 3,
+  "cookMinutes": 0,
+  "description": "Busque en su mercado de agricultores local (o en su propio jardín) los ingredientes de esta salsa: Maíz, frijoles, tomates, cebolla y pimiento verde.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_farmersmarketsalsa_fb.jpg",
+  "ingredients": [
+    "12 taza de maíz (enlatado y escurrido, congelado o recién cocinado)",
+    "1 lata (15 onzas) de frijoles negros escurridos y enjuagados",
+    "1 taza de tomate fresco picados en cubitos",
+    "12 taza de cebolla picada",
+    "12 taza de pimiento morrón verde (chile campana verde), sin semillas y picado (aproximadamente 3/4 pimiento morrón pequeño)",
+    "2 cucharadas de jugo de limón verde",
+    "2 dientes de ajo finamente picado o 1/2 cucharadita de ajo en polvo",
+    "1/2 taza de salsa picante tipo pico de gallo"
+  ],
+  "instructions": [
+    "Mezcle todos los ingredientes en un recipiente grande. Déjelo reposar hasta el momento de servir.",
+    "Escurra antes de servir.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "sauce"
+  ],
+  "photoSha256": "5ce114b5aeba26978e5bf3c37d222ebe001dd05f5a4b0c5836816d45ab79a725",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 32,
+  "slug": "salsa-del-mercado-de-agricultores",
+  "title": "Salsa del mercado de agricultores",
+  "url": "https://medlineplus.gov/spanish/recetas/salsa-del-mercado-de-agricultores/"
+}

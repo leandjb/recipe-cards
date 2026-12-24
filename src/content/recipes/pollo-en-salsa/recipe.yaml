@@ -1,0 +1,59 @@
+title: Pollo en salsa
+summary: Pollo que se cocina solo en salsa roja o verde hasta quedar desmechado.
+photo:
+  file: ./photo.jpg
+  alt: Pollo desmechado en salsa roja dentro de una olla de cocción lenta.
+  source: https://medlineplus.gov/images/recipe_salsachicken_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+times:
+  prepMinutes: 5
+  cookMinutes: 360
+methods:
+  - stewed
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: pollo
+    quantity: 76
+    unit: g
+    name: pollo deshuesado y sin piel
+    household: 1 trozo mediano
+  - id: salsa
+    quantity: 40
+    unit: ml
+    name: salsa roja o verde
+    household: 3 cucharadas
+steps:
+  - text: Ponga el pollo en una olla de cocción lenta. Vierta la salsa encima y revuelva hasta cubrir los trozos.
+    uses:
+      - pollo
+      - salsa
+  - text: Tape la olla y cocine a temperatura alta 4 horas, o a temperatura baja de 6 a 8 horas. El pollo queda listo cuando se desmecha fácil.
+    minutes: 240
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Desmeche el pollo con 2 tenedores dentro de la olla y revuelva.
+  - text: Sirva enseguida.
+notes:
+  - type: important
+    text: En la olla de cocción lenta rinde mejor una cantidad grande. Prepare varias porciones a la vez.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera hasta 4 días, o congélelas hasta 6 meses.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pollo-en-salsa/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 26,
+  "cookMinutes": 30,
+  "description": "¿Cansado de los mismos macarrones con queso? ¡Pruebe este pollo con brócoli y queso a la sartén! Un plato de pasta con salsa cremosa de queso, pollo y brócoli. ¡Seguro será el nuevo favorito de su familia!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_chickenbroccoliandcheeseskillet_fb.jpg",
+  "ingredients": [
+    "1 libra de pechuga de pollo, sin hueso ni piel (2-3 mitades)",
+    "2 cucharaditas de aceite",
+    "1 1/4 taza de agua",
+    "1 cucharadita de caldo de pollo",
+    "1 lata (10.5 onzas) de sopa condensada de crema de pollo",
+    "1 cucharadita de pimienta",
+    "2 dientes de ajo finamente picado o 1/2 cucharadita de ajo en polvo",
+    "2 tazas de pasta de concha pequeña, sin cocer",
+    "2 1/2 tazas de brócoli picado (fresco o congelado)",
+    "1 taza (4 onzas) de queso cheddar rallado"
+  ],
+  "instructions": [
+    "Corte la pechuga de pollo en pedazos del tamaño de un bocado. Saltee los pedazos en aceite en una sartén mediana a fuego medio alto (350 °F en una sartén eléctrica) hasta que apenas se doren, unos 2 a 3 minutos.",
+    "Agregue el agua, el caldo de pollo, la sopa, la pimienta y el ajo a la sartén. Revuelva hasta que esté suave. Añade la pasta y el brócoli.",
+    "Cocine hasta que hierva. Cubra y reduzca el calor a fuego medio bajo. Cocine a fuego lento por 15 a 20 minutos o hasta que la pasta quede tierna. Si es necesario, añada una pequeña cantidad de agua al final de la cocción para evitar que se pegue.",
+    "Agregue el queso durante los últimos dos minutos de cocción.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "02b1d1a7cc47049e7e2f47e5d1642dd0b564fa2c44636681d7e817f226b931a0",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "pollo-con-brocoli-y-queso-a-la-sarten",
+  "title": "Pollo con brócoli y queso a la sartén",
+  "url": "https://medlineplus.gov/spanish/recetas/pollo-con-brocoli-y-queso-a-la-sarten/"
+}

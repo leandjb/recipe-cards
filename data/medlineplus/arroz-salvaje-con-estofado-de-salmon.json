@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 40,
+  "description": "Este estofado de arroz salvaje y salmón está lleno de sabor. Con un alto contenido de proteínas y vitaminas y un bajo contenido de sodio, es una comida cálida y sustanciosa que la familia disfrutará.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_wildricewithsalmonstew_fb.jpg",
+  "ingredients": [
+    "1 cucharada de aceite vegetal",
+    "1 taza de cebolla picada",
+    "2 dientes de ajo, picados o 1/2 cucharada de ajo en polvo",
+    "3/4 taza de zanahoria picada",
+    "2 tallos de apio, picados",
+    "2 tazas de camote, papa blanca o calabaza de invierno en cubitos del tamaño de un bocado",
+    "4 a 5 tazas de caldo vegetal bajo en sodio",
+    "3/4 taza de maíz, fresco, congelado o enlatado (escurrido y enjuagado)",
+    "1 lata (16 onzas) de salmón rosado, escurrido (triture los huesos y la piel)",
+    "1/2 cucharadita de pimiento",
+    "3/4 cucharadita de eneldo seco",
+    "1 cucharadita de jugo de limón",
+    "2 a 3 tazas de arroz salvaje cocido o mezcla de arroz salvaje, calentado",
+    "Perejil picado (opcional)",
+    "Rebanadas de limón (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén a fuego medio, sofría la cebolla en aceite de 2 a 3 minutos. Agregue el ajo, las zanahorias, el apio y cocine hasta que las verduras estén tiernas.",
+    "Agregue la papa y el caldo vegetal. Hierva, luego reduzca la temperatura y cocine a fuego lento de 10 a 15 minutos hasta que la papa esté tierna.",
+    "Agregue el maíz, salmón, pimienta, eneldo y jugo de limón. Vuelva a cocinar a fuego lento hasta que se caliente por completo.",
+    "Coloque de 1/4 a 1/3 taza de arroz salvaje cocido en el fondo de un tazón y sirva el estofado sobre el arroz. Agregue perejil picado y una rebanada de limón encima si así lo desea.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "28a5845d435d7b7f808dd7f975ffb3ee0a50ce37c9ff6d13afc2583dd59cb3ed",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "arroz-salvaje-con-estofado-de-salmon",
+  "title": "Arroz salvaje con estofado de salmón",
+  "url": "https://medlineplus.gov/spanish/recetas/arroz-salvaje-con-estofado-de-salmon/"
+}

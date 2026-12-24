@@ -1,0 +1,50 @@
+title: Trigo bulgur en la estufa
+summary: Trigo bulgur suelto y esponjoso, cocido en una olla.
+photo:
+  file: ./photo.jpg
+  alt: Plato de trigo bulgur cocido, suelto y de color dorado claro.
+  source: https://medlineplus.gov/images/recipe_stovetopbulgur_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - earthy
+times:
+  prepMinutes: 0
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - side
+diets:
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: bulgur
+    quantity: 35
+    unit: g
+    name: trigo bulgur
+    household: 3 cucharadas
+  - id: agua
+    quantity: 120
+    unit: ml
+    name: agua
+    household: media taza
+steps:
+  - text: En una olla combine el bulgur y el agua. Deje que hierva.
+    uses:
+      - bulgur
+      - agua
+  - text: Tape, baje el fuego y cocine a fuego lento hasta que esté tierno.
+    minutes: 12
+  - text: Escurra el exceso de líquido, esponje con un tenedor y sirva como quiera.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/trigo-bulgur-en-la-estufa/
+  retrievedAt: 2026-12-24

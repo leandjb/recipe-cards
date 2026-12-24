@@ -1,0 +1,60 @@
+title: Yogur de fresa congelado
+summary: Helado ligero de fresa, yogur y azúcar, licuado sin cocinar.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de yogur congelado de fresa, de color rosado, servido con cuchara.
+  source: https://medlineplus.gov/images/recipe_frozenstrawberryyogurt_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - dessert
+diets:
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: fresas
+    quantity: 86
+    unit: g
+    name: fresas congeladas sin endulzar
+    household: dos tercios de taza
+  - id: yogur
+    quantity: 35
+    unit: g
+    name: yogur natural descremado
+    household: 2 cucharadas y media
+  - id: azucar
+    quantity: 5.5
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+steps:
+  - text: Ponga las fresas, el yogur y el azúcar en una licuadora.
+    uses:
+      - fresas
+      - yogur
+      - azucar
+  - text: Licue hasta que esté completamente batido, unos 2 a 4 minutos.
+    minutes: 3
+  - text: Sírvalo en un tazón con una cuchara.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Sírvalo enseguida, o congélelo en un recipiente hermético hasta por 1 mes.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/yogur-de-fresa-congelado/
+  retrievedAt: 2026-12-24

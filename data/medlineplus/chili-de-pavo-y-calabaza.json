@@ -1,0 +1,45 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 29,
+  "cookMinutes": 90,
+  "description": "Este saludable chile de pavo y de calabaza es un clásico de otoño hecho con puré de calabaza, pavo molido (o sobras de un pavo), frijoles y condimentos. Dulce y picante, tiene el toque perfecto del chile otoñal.",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_turkeypumpkinchili_fb.jpg",
+  "ingredients": [
+    "1 cucharadita de aceite",
+    "1 libra de pavo molido magra (15% de grasa)",
+    "2/3 taza de cebolla picada (2/3 cebolla mediana)",
+    "1/2 taza de pimiento morrón verde, sin las semillas y picado (aproximadamente 1 pimiento morrón pequeño)",
+    "2 dientes de ajo, finamente picados o 1/2 cucharadita de ajo en polvo",
+    "1 lata (15 onzas) de frijoles rojos, escurridos y enjuagados (aproximadamente 1 3/4 tazas)",
+    "1 lata (15 onzas) de frijoles blancos, escurridos y enjuagados (aproximadamente 1 3/4 tazas)",
+    "1 lata (15 onzas) de calabaza tipo 'pumpkin' entera (aproximadamente 1 3/4 tazas)",
+    "1 lata (15 onzas) de tomates cortados (aproximadamente 1 3/4 tazas)",
+    "2 tazas de caldo de pollo bajo en sodio",
+    "1/2 taza de agua",
+    "2 cucharadas de azúcar morena",
+    "1 paquete (1.25 onzas) de condimento para tacos"
+  ],
+  "instructions": [
+    "Ponga el aceite en una olla grande (4 quarts o más).",
+    "Agregue el pavo picado, la cebolla, el pimiento verde y el ajo.",
+    "Cocine y mezcle, separando la carne hasta que esté dorada y los vegetales estén suaves.",
+    "Mezcle los frijoles, la calabaza tipo 'pumpkin', los tomates, el caldo de pollo, el agua, la azúcar morena y el condimento para tacos.",
+    "Deje que hierva. Baje la temperatura, cubra y deje que se cocine a fuego lento por 1 hora.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "4158be0a6ddf23443768c45f0a9c26a78e74648497156be129a6056023891cf6",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "chili-de-pavo-y-calabaza",
+  "title": "Chili de pavo y calabaza",
+  "url": "https://medlineplus.gov/spanish/recetas/chili-de-pavo-y-calabaza/"
+}

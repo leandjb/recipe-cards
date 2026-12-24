@@ -1,0 +1,37 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 15,
+  "description": "¡Esta no es su típica sopa de tomate! Esta receta rápida puede servir como un plato principal ligero o una entrada.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_zestytomatosoup_fb.jpg",
+  "ingredients": [
+    "1 lata (14 y 1/2 onzas) de tomates sin sal agregada cortados en cubos",
+    "1 taza de pimientos rojos asados, escurridos (o sustituir con pimientos rojos frescos asados)",
+    "1 taza de leche evaporada descremada",
+    "1 cup peach nectar",
+    "1 cucharadita de ajo en polvo",
+    "1/4 cucharadita de pimienta negra molida",
+    "2 cucharadas de albahaca fresca, enjuagada y picada (o 2 cucharaditas secas)"
+  ],
+  "instructions": [
+    "Combine los tomates y los pimientos rojos en una licuadora o procesadora de alimentos. Haga un puré suave.",
+    "Ponga la mezcla de tomate en una olla mediana y deje hervir a fuego medio.",
+    "Agregue leche evaporada, ajo en polvo y pimienta. Vuelva a hervir y cocine a fuego lento suavemente por cinco minutos.",
+    "Agregue albahaca y sirva.",
+    "Paso opcional: Sirva con crutones de pan integral."
+  ],
+  "mealTypes": [
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "0e9781b319d3fd0c5b9723eec06cf229bcd74807c237d899bde6c7165f2ee6c0",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "sabrosa-sopa-de-tomate",
+  "title": "Sabrosa sopa de tomate",
+  "url": "https://medlineplus.gov/spanish/recetas/sabrosa-sopa-de-tomate/"
+}

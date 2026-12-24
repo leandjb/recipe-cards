@@ -1,0 +1,122 @@
+title: Atún a la parrilla con ensalada de garbanzos y espinacas
+summary: Un filete de atún marinado con limón y orégano, con ensalada de garbanzos y espinaca.
+photo:
+  file: ./photo.jpg
+  alt: Filete de atún asado con marcas de parrilla junto a una ensalada de garbanzos, espinaca y tomate.
+  source: https://medlineplus.gov/images/recipe_grilledtuna_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - umami
+  - herbal
+  - citrusy
+times:
+  prepMinutes: 25
+  cookMinutes: 20
+methods:
+  - grilled
+alternatives:
+  - replaces: grilled
+    method: griddled
+    minutes: 7
+    text: Ase el atún en una plancha bien caliente, unos tres minutos por cada lado.
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 4
+    unit: ml
+    name: aceite de oliva
+    household: 1 cucharadita
+  - id: ajo
+    quantity: 2
+    unit: g
+    name: ajo
+    household: medio diente
+    preparation: picado
+  - id: limon-marinada
+    quantity: 7.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharada
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+  - id: atun
+    quantity: 85
+    unit: g
+    name: filete de atún
+    household: 1 filete pequeño
+  - id: garbanzos
+    quantity: 32
+    unit: g
+    name: garbanzos de lata bajos en sodio
+    household: 3 cucharadas
+    preparation: escurridos y enjuagados
+  - id: espinaca
+    quantity: 35
+    unit: g
+    name: hojas de espinaca
+    household: 1 taza
+    preparation: lavadas y secas
+  - id: limon-ensalada
+    quantity: 4
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+  - id: tomate
+    quantity: 30
+    unit: g
+    name: tomate
+    household: un cuarto de tomate
+    preparation: en trozos
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra molida
+steps:
+  - text: Caliente bien la parrilla o el asador del horno.
+  - text: Mezcle el aceite, el ajo, el limón y el orégano, y úntelo sobre el atún. Déjelo marinar.
+    minutes: 10
+    uses:
+      - aceite
+      - ajo
+      - limon-marinada
+      - oregano
+      - atun
+  - text: Mientras tanto, mezcle los garbanzos, la espinaca, el limón, el tomate, la sal y la pimienta.
+    uses:
+      - garbanzos
+      - espinaca
+      - limon-ensalada
+      - tomate
+      - sal
+      - pimienta
+  - text: Ase el atún a fuego alto hasta que esté opaco y se separe fácil con un tenedor.
+    minutes: 7
+    uses:
+      - atun
+    note:
+      type: food-safety
+      text: El pescado está listo cuando por dentro llega a 63 °C.
+  - text: Sirva el atún con la ensalada al lado.
+notes:
+  - type: grandma-secret
+    text: Voltee el atún una sola vez. Si lo mueve mucho, se rompe y se seca.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/atun-a-la-parrilla-con-ensalada-de-garbanzos-y-espinacas/
+  retrievedAt: 2026-12-24

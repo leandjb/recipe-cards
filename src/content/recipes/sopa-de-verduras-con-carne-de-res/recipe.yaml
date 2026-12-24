@@ -1,0 +1,122 @@
+title: Sopa de verduras con carne de res
+summary: Sopa espesa de carne molida, fríjoles, tomate y verduras, cocinada en una olla.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa de verduras con carne molida, fríjoles rojos, maíz y zanahoria.
+  source: https://medlineplus.gov/images/recipe_vegetablebeefsoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - earthy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+  - soup
+diets:
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: carne
+    quantity: 38
+    unit: g
+    name: carne molida magra de res
+    household: 3 cucharadas
+  - id: cebolla
+    quantity: 13
+    unit: g
+    name: cebolla en cuadritos
+    household: 1 cucharada
+  - id: apio
+    quantity: 4
+    unit: g
+    name: apio en rodajas
+    household: 1 cucharadita
+  - id: zanahoria
+    quantity: 9.5
+    unit: g
+    name: zanahoria en cuadritos
+    household: 1 cucharada
+  - id: repollo
+    quantity: 9
+    unit: g
+    name: repollo en pedazos pequeños
+    household: 2 cucharadas
+  - id: frijoles
+    quantity: 22
+    unit: g
+    name: fríjoles rojos cocidos
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 71
+    unit: g
+    name: tomate en trozos con su líquido
+    household: 5 cucharadas
+  - id: salsa
+    quantity: 35
+    unit: ml
+    name: salsa de tomate
+    household: 2 cucharadas y media
+  - id: habichuelas
+    quantity: 22
+    unit: g
+    name: habichuelas cortadas y cocidas
+    household: 2 cucharadas
+  - id: maiz
+    quantity: 14
+    unit: g
+    name: maíz tierno
+    household: 1 cucharada
+  - id: agua
+    quantity: 40
+    unit: ml
+    name: agua
+    household: 3 cucharadas
+  - id: caldo
+    unit: pinch
+    name: caldo de res en polvo bajo en sodio
+  - id: condimentos
+    unit: pinch
+    name: ajo en polvo, perejil, orégano, albahaca y pimienta
+steps:
+  - text: Dore la carne en una sartén a fuego medio alto, separándola mientras se cocina. Escurra la grasa y páselas a una olla.
+    minutes: 6
+    uses:
+      - carne
+    note:
+      type: food-safety
+      text: La carne molida está lista cuando por dentro llega a 71 °C.
+  - text: En la misma sartén sofría la cebolla, el apio y la zanahoria hasta que ablanden, sin dorar. Páselos a la olla.
+    minutes: 4
+    uses:
+      - cebolla
+      - apio
+      - zanahoria
+  - text: Añada a la olla el repollo, los fríjoles, el tomate, la salsa de tomate, las habichuelas, el maíz, el agua, el caldo y los condimentos.
+    uses:
+      - repollo
+      - frijoles
+      - tomate
+      - salsa
+      - habichuelas
+      - maiz
+      - agua
+      - caldo
+      - condimentos
+  - text: Deje que hierva, baje el fuego y tape. Cocine a fuego lento.
+    minutes: 30
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-verduras-con-carne-de-res/
+  retrievedAt: 2026-12-24

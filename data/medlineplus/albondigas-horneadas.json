@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 6,
+  "cookMinutes": 15,
+  "description": "Esta receta rápida de albóndigas horneadas deliciosas y sazonadas pueden usarse en muchos platos para la cena.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedmeatballs_fb.jpg",
+  "ingredients": [
+    "1/2 taza de zanahorias ralladas finamente",
+    "1 huevo",
+    "1/2 taza de avena (tradicional en hojuelas o instantánea)",
+    "1/4 taza de leche desgrasada o del 1%",
+    "1/2 cucharadita de sal",
+    "1/2 cucharadita de pimienta",
+    "1/2 cucharadita de ajo en polvo",
+    "1/2 cucharadita de cebolla en polvo",
+    "1/2 cucharadita de orégano",
+    "1 libra de carne molida magra (cualquier tipo, 15% de grasa o menos"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 425 °F. Engrase ligeramente la charola para hornear.",
+    "En un tazón grande, revuelva todos los ingredientes, excepto la carne molida",
+    "Agregue la carne molida y mezcle de manera uniforme.",
+    "Utilice sus manos para formar 21 albóndigas (de aproximadamente 2 pulgadas cada una) con la mezcla. Coloque las albóndigas en la charola para hornear con espacio entre cada una. Hornee en 2 lotes o en 2 charolas para hornear, si es necesario. Lávese las manos con agua y con jabón después de tocar carne cruda y huevos.",
+    "Hornee de 12 a 15 minutos o hasta que las albóndigas se hayan cocido (165 °F con un termómetro para alimentos) y la parte exterior esté dorada.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "8eeb52d4715ca45fe70892a389c6ae82c6c7c679e4a59714860bb4514a00038b",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "albondigas-horneadas",
+  "title": "Albóndigas horneadas",
+  "url": "https://medlineplus.gov/spanish/recetas/albondigas-horneadas/"
+}

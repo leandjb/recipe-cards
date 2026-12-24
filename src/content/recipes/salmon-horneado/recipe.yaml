@@ -1,0 +1,64 @@
+title: Salmón Horneado
+summary: Filete de salmón horneado con aceite, sal y pimienta, listo en 15 minutos.
+photo:
+  file: ./photo.jpg
+  alt: Filete de salmón rosado horneado, con la piel abajo, sobre papel aluminio.
+  source: https://medlineplus.gov/images/recipe_ovenbakedsalmon_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+times:
+  prepMinutes: 5
+  cookMinutes: 15
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 8
+    text: Cocine el salmón en la freidora de aire a 200 °C hasta que esté opaco por fuera.
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 3.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: salmon
+    quantity: 100
+    unit: g
+    name: filete de salmón fresco o descongelado
+    household: 1 filete pequeño
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+steps:
+  - text: Caliente el horno a 230 °C.
+  - text: Ponga el salmón con la piel hacia abajo en un molde forrado con papel aluminio. Rocíe el aceite y espolvoree la sal y la pimienta.
+    uses:
+      - salmon
+      - aceite
+      - condimentos
+  - text: Hornee de 10 a 15 minutos, según el grosor. Está listo cuando está opaco por fuera y se desmorona con un tenedor.
+    minutes: 12
+    note:
+      type: food-safety
+      text: El pescado está listo cuando por dentro llega a 63 °C.
+  - text: Saque el molde del horno y sirva el salmón con la piel hacia abajo.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salmon-horneado/
+  retrievedAt: 2026-12-24

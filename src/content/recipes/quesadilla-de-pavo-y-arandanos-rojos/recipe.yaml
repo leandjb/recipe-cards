@@ -1,0 +1,70 @@
+title: Quesadilla de pavo y arándanos rojos
+summary: Tortilla integral rellena de pavo, queso, espinaca y salsa de arándanos, dorada en sartén.
+photo:
+  file: ./photo.jpg
+  alt: Quesadilla integral doblada, dorada por fuera, con pavo, espinaca y queso por dentro.
+  source: https://medlineplus.gov/images/recipe_turkeycranberryquesadilla_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - fruity
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 5
+methods:
+  - griddled
+mealTypes:
+  - lunch
+diets: []
+ingredients:
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de harina integral de 20 cm
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso mozzarella rallado
+    household: 2 cucharadas
+  - id: arandanos
+    quantity: 30
+    unit: g
+    name: salsa de arándanos rojos o arándanos secos
+    household: 2 cucharadas
+  - id: pavo
+    quantity: 17
+    unit: g
+    name: pavo cocido picado
+    household: 2 cucharadas
+  - id: espinaca
+    quantity: 10
+    unit: g
+    name: espinaca
+    household: un puñado
+  - id: aceite
+    unit: to-taste
+    name: aceite en aerosol
+steps:
+  - text: Esparza el queso sobre la mitad de la tortilla. Agregue los arándanos, el pavo y la espinaca. Doble la tortilla sobre el relleno.
+    uses:
+      - tortilla
+      - queso
+      - arandanos
+      - pavo
+      - espinaca
+  - text: Rocíe ligeramente una sartén con aceite y caliéntela a fuego medio. Ponga la quesadilla.
+    uses:
+      - aceite
+  - text: Cocine por cada lado hasta que esté dorada por fuera y caliente por dentro.
+    minutes: 5
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/quesadilla-de-pavo-y-arandanos-rojos/
+  retrievedAt: 2026-12-24

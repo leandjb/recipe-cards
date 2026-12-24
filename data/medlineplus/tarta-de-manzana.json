@@ -1,0 +1,40 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": null,
+  "cookMinutes": 40,
+  "description": "Las manzanas y pasas hacen de esta tarta una delicia.",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_applecoffeecake_fb.jpg",
+  "ingredients": [
+    "5 tazas de manzanas, sin corazón, peladas y picadas",
+    "1 taza de azúcar",
+    "1 taza de pasas de uvas oscuras",
+    "1/2 taza de pacanas picadas",
+    "1/4 de taza de aceite vegetal",
+    "2 cucharadas de esencia de vainilla",
+    "1 huevo batido",
+    "2 y 1/2 taza de harina tamizada",
+    "1 y 1/2 cucharadita de bicarbonato de sodio",
+    "2 cucharaditas de canela molida"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350° F. Enmanteque ligeramente un molde de 13 × 9 × 2 pulgadas.",
+    "En un tazón grande, combine las manzanas con el azúcar, pasas y nueces. Mezcle bien. Deje reposar durante 30 minutos.",
+    "Agregue el aceite, la vainilla y el huevo. Mezcle la harina, el bicarbonato de sodio y la canela; agregue la mezcla de manzana aproximadamente un tercio a la vez, revolviendo lo suficiente para humedecer los ingredientes secos.",
+    "Vierta la mezcla en el molde. Hornee de 35 a 40 minutos, hasta que un palillo insertado en el centro de la tarta salga limpio.",
+    "Sirva la tarta tibia."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "fa148bdac7f6202f24127e9f9074543befce3e3a058ff251fe0867541f6f110e",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 20,
+  "slug": "tarta-de-manzana",
+  "title": "Tarta de manzana",
+  "url": "https://medlineplus.gov/spanish/recetas/tarta-de-manzana/"
+}

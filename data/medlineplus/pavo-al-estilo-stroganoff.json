@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 35,
+  "cookMinutes": 30,
+  "description": "Este pavo al estilo Stroganoff es una versión más ligera de un clásico plato. Pruebe esta receta fácil para la cena cualquier día de la semana.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_turkeystroganoff_fb.jpg",
+  "ingredients": [
+    "2 cucharaditas de aceite",
+    "1 cebolla pequeña picada",
+    "2 dientes de ajo picado o 1/2 cucharadita de ajo en polvo",
+    "2 tazas de pavo cocido, en trozos 1/2 pulgada de tamaño",
+    "2 tazas de agua",
+    "1 taza de leche 1% o descremada",
+    "1 lata (10.75 onzas) de sopa de crema de hongos",
+    "1 paquete (10 onzas) de chícharos (arvejas) congelados",
+    "2 tazas (8 onzas) de macarrón crudo",
+    "2 cucharaditas de hojas de eneldo (dill weed)",
+    "1/4 cucharadita de pimienta negra",
+    "1 taza de cereal de hojuelas de maíz",
+    "1/2 taza de crema agria descremada"
+  ],
+  "instructions": [
+    "Caliente el aceite en una sartén grande a fuego medio-alto (350 °F en una sartén eléctrica) y sofría la cebolla hasta que esté transparente.",
+    "Añada el ajo y cocine brevemente por unos 30 segundos.",
+    "Añada el pavo, el agua, la leche, la sopa, y los chícharos. Ponga todo a hervir.",
+    "Añada el macarrón, el eneldo y la pimienta. Revuelva para que se mezcle todo.",
+    "Reduzca el calor a bajo (225 °F si es una sartén eléctrica) y cocine de 10 a 15 minutos, o hasta que la pasta esté tierna. Revuelva ocasionalmente para prevenir que se pegue.",
+    "Mientras la mezcla está cocinándose, muela el cereal en un recipiente pequeño, añada el ajo y ponga la mezcla a un lado.",
+    "Antes de servir el Stroganoff, añada la crema agria y rocíe con la mezcla del cereal.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "635282f0f9c54a45beee71cb019c8ba5182f4f9c15c9664b8bf75675bb3086f5",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "pavo-al-estilo-stroganoff",
+  "title": "Pavo al estilo Stroganoff",
+  "url": "https://medlineplus.gov/spanish/recetas/pavo-al-estilo-stroganoff/"
+}

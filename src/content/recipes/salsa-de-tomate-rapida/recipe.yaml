@@ -1,0 +1,75 @@
+title: Salsa de tomate rápida
+summary: Salsa fresca de tomate, cebolla y ají verde, licuada en un minuto.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de salsa roja de tomate licuada con trocitos de cilantro.
+  source: https://medlineplus.gov/images/recipe_quicktomatosalsa_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - salty
+  - spicy
+  - herbal
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - snack
+  - sauce
+diets:
+  - vegetarian
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: tomate
+    quantity: 27
+    unit: g
+    name: tomate picado
+    household: 2 cucharadas
+  - id: cebolla
+    quantity: 2.5
+    unit: g
+    name: cebolla picada
+    household: 1 cucharadita
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: limon
+    quantity: 2
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: aji
+    quantity: 7
+    unit: g
+    name: ají verde picado
+    household: 1 cucharada
+  - id: cilantro
+    unit: pinch
+    name: hojas de cilantro
+steps:
+  - text: Licue el tomate, la cebolla, el ajo, el limón y el ají hasta la consistencia que desee.
+    uses:
+      - tomate
+      - cebolla
+      - ajo
+      - limon
+      - aji
+  - text: Pique finamente el cilantro y mézclelo con lo demás.
+    uses:
+      - cilantro
+  - text: Sirva enseguida o refrigere.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Sírvala enseguida, o guárdela en la nevera en un recipiente cerrado hasta por una semana.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-de-tomate-rapida/
+  retrievedAt: 2026-12-24

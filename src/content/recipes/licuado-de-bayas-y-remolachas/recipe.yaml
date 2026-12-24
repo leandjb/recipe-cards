@@ -1,0 +1,68 @@
+title: Licuado de bayas y remolachas
+summary: Un licuado rosado de fresas, arándanos, remolacha y yogur con jugo de piña.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con licuado de color rosado intenso junto a fresas y una rodaja de remolacha.
+  source: https://medlineplus.gov/images/recipe_unbeetableberrysmoothie_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - earthy
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: jugo-pina
+    quantity: 60
+    unit: ml
+    name: jugo de piña
+    household: un cuarto de taza
+  - id: yogur
+    quantity: 61
+    unit: g
+    name: yogur de vainilla bajo en grasa
+    household: un cuarto de taza
+  - id: fresas
+    quantity: 38
+    unit: g
+    name: fresas frescas o congeladas
+    household: 4 fresas
+  - id: arandanos
+    quantity: 19
+    unit: g
+    name: arándanos frescos o congelados
+    household: 2 cucharadas
+  - id: remolacha
+    quantity: 21
+    unit: g
+    name: remolacha de lata escurrida
+    household: 1 cucharada y media
+    preparation: en rodajas
+steps:
+  - text: Ponga todos los ingredientes en la licuadora.
+    uses:
+      - jugo-pina
+      - yogur
+      - fresas
+      - arandanos
+      - remolacha
+  - text: Licúe hasta que quede suave y sírvalo de una vez.
+notes:
+  - type: storage
+    text: Tómelo recién hecho. Si sobra, guárdelo en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/licuado-de-bayas-y-remolachas/
+  retrievedAt: 2026-12-24

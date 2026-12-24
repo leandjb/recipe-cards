@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 10,
+  "description": "Las coles de Bruselas no son las favoritas de todo el mundo, ¡pero pruébelas con esta receta de coles de Bruselas tostadas con mostaza y miel! No se arrepentirá.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_roastedhoneymustardbrusselssprouts_fb.jpg",
+  "ingredients": [
+    "2 tazas de coles de Bruselas cortadas en mitades",
+    "2 cucharaditas de margarina o mantequilla derretida",
+    "3 cucharaditas de miel",
+    "1 cucharadita de mostaza preparada",
+    "1/2 cucharadita de cebolla en polvo"
+  ],
+  "instructions": [
+    "Precaliente el horno a 425 °F.",
+    "Mezcle la margarina, la miel, la mostaza y la cebolla en polvo en un tazón grande. Luego déjelo a un lado.",
+    "Coloque las coles en una bandeja para hornear y áselas por 10 a 15 minutos o hasta que estén suaves.",
+    "Añada la mezcla de mostaza a las coles y revuelva hasta que estén cubiertas uniformemente. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "0ebc85d4b934b87bd01bd8faf1793c3af9679f390870130f50b5e557e3f2bac4",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "coles-de-bruselas-tostadas-con-miel-y-mostaza",
+  "title": "Coles de Bruselas tostadas con miel y mostaza",
+  "url": "https://medlineplus.gov/spanish/recetas/coles-de-bruselas-tostadas-con-miel-y-mostaza/"
+}

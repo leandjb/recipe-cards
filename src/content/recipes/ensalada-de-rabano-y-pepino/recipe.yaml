@@ -1,0 +1,75 @@
+title: Ensalada de rábano y pepino
+summary: Rábano y pepino en rodajas finas con un aderezo de yogur y ajo.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas finas de rábano rojo y pepino mezcladas con yogur en un tazón.
+  source: https://medlineplus.gov/images/recipe_radishandcucumbersalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - salty
+  - spicy
+  - cooling
+  - dairy
+times:
+  prepMinutes: 25
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: yogur
+    quantity: 10
+    unit: g
+    name: yogur natural
+    household: 2 cucharaditas
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: rabanos
+    quantity: 15
+    unit: g
+    name: rábanos
+    household: 2 rábanos
+    preparation: en rodajas finas
+  - id: pepino
+    quantity: 50
+    unit: g
+    name: pepino
+    household: media taza
+    preparation: en rodajas delgadas
+steps:
+  - text: Mezcle el yogur, el ajo, la sal y la pimienta en un tazón. Agregue el rábano y el pepino y revuelva.
+    uses:
+      - yogur
+      - ajo
+      - sal
+      - pimienta
+      - rabanos
+      - pepino
+  - text: Tápela y déjela en la nevera antes de servir.
+    minutes: 15
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-rabano-y-pepino/
+  retrievedAt: 2026-12-24

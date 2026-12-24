@@ -1,0 +1,101 @@
+title: Brócoli en ajonjolí
+summary: Brócoli salteado en una salsa agridulce de soya, con ajonjolí tostado por encima.
+photo:
+  file: ./photo.jpg
+  alt: Brócoli verde brillante salteado con salsa y semillas de ajonjolí tostadas en un plato.
+  source: https://medlineplus.gov/images/recipe_sesamebroccoli_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - sour
+  - umami
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: ajonjoli
+    quantity: 2
+    unit: g
+    name: semillas de ajonjolí
+    household: media cucharadita
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite de ajonjolí o vegetal
+    household: un cuarto de cucharadita
+  - id: brocoli
+    quantity: 68
+    unit: g
+    name: brócoli fresco o congelado
+    household: tres cuartos de taza
+    preparation: picado
+  - id: agua
+    quantity: 7.5
+    unit: ml
+    name: agua
+    household: media cucharada
+  - id: vinagre
+    quantity: 4
+    unit: ml
+    name: vinagre
+    household: 1 cucharadita
+  - id: salsa-soya
+    quantity: 2.5
+    unit: ml
+    name: salsa de soya
+    household: media cucharadita
+  - id: azucar
+    quantity: 3
+    unit: g
+    name: azúcar
+    household: 1 cucharadita rasa
+  - id: maicena
+    quantity: 1
+    unit: g
+    name: maicena
+    household: un cuarto de cucharadita
+  - id: aji
+    unit: pinch
+    name: ají rojo seco molido
+steps:
+  - text: Tueste el ajonjolí en un sartén seco a fuego medio hasta que esté dorado. Resérvelo.
+    minutes: 3
+    uses:
+      - ajonjoli
+  - text: Saltee el brócoli con el aceite en el mismo sartén a fuego medio.
+    minutes: 3
+    uses:
+      - aceite
+      - brocoli
+  - text: En una taza, mezcle el agua, el vinagre, la salsa de soya, el azúcar, la maicena y el ají.
+    uses:
+      - agua
+      - vinagre
+      - salsa-soya
+      - azucar
+      - maicena
+      - aji
+  - text: Vierta la salsa sobre el brócoli y revuelva hasta que el brócoli esté tierno y la salsa espese.
+    minutes: 4
+  - text: Espolvoree el ajonjolí tostado y sirva.
+    uses:
+      - ajonjoli
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/brocoli-en-ajonjoli/
+  retrievedAt: 2026-12-24

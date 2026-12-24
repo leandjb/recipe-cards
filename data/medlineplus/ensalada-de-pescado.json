@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 30,
+  "description": "Usted puede hacer esta receta fácil y ligera de ensalada de pescado en un sartén, horno o parrilla. Pruebe con bacalao, tilapia o pargo. ¡También funciona muy bien para tacos de pescado!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_fishsalad_fb.jpg",
+  "ingredients": [
+    "2 libras de filete de pescado (bacalao, tilapia, huachinango u otros)",
+    "1/4 cucharadita de sal y pimienta (cada una)",
+    "2 tazas de repollo o lechuga rallada",
+    "2 tazas de verdura picada (pruebe tomate, pepino, zanahorias, maíz, cebolla verde, apio, aguacate)",
+    "1/2 taza de aderezo ranch bajo en grasa",
+    "1/2 taza de salsa"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Sazone el pescado con sal y pimienta. Cocine utilizando su método favorito, hasta que el pescado aparezca opaco y se desmenuce fácilmente.",
+    "En un sartén: Engrase el sartén ligeramente. Agregue el pescado sazonado y cocine a fuego medio (300 °F en una parrilla eléctrica) hasta que empiece a verse blanco. Voltee el pescado y cocine hasta que se desmenuce fácilmente.",
+    "En el horno: Coloque el pescado sazonado en un recipiente para hornear y tape con aluminio. Hornee a 350 °F hasta que el pescado se desmorone.",
+    "En la parrilla: Coloque el pescado sazonado en un recipiente para hornear a la parrilla. Hornee a varias pulgadas del calor hasta que el pescado esté opaco y se desmenuce fácilmente.",
+    "Mezcle el repollo o la lechuga con otras verduras de su elección. Agregue pedazos de pescado. Rocíe con aderezo y salsa.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "salad"
+  ],
+  "photoSha256": "d48fa27e26c1148323c70ad314d9aba315efe1fd7b145116347a32930e7b2415",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "ensalada-de-pescado",
+  "title": "Ensalada de pescado",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-pescado/"
+}

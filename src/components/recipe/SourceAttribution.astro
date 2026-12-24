@@ -1,0 +1,41 @@
+---
+import { copy } from '../../lib/copy/es-co';
+import { buildIssueUrl } from '../../lib/format/issue-url';
+
+interface Recipe {
+  readonly title: string;
+  readonly source: {
+    readonly publisher: string;
+    readonly author: string;
+    readonly url: string;
+  };
+}
+
+interface Props {
+  recipe: Recipe;
+  slug: string;
+  pageUrl: string;
+}
+
+const { recipe, slug, pageUrl } = Astro.props;
+const reportUrl = buildIssueUrl({
+  repository: 'leandjb/recipe-cards',
+  title: recipe.title,
+  pageUrl,
+});
+---
+
+<section class="source-attribution" data-recipe-slug={slug}>
+  <p>{copy.recipe.sourcePrefix}.</p>
+  <p>
+    {copy.recipe.authorPrefix} {recipe.source.author}.
+  </p>
+  <p>
+    <a href={recipe.source.url}>{copy.recipe.sourceLink}</a>
+  </p>
+  <p>
+    <a href={reportUrl} target="_blank" rel="noopener noreferrer">
+      {copy.recipe.reportLink}
+    </a>
+  </p>
+</section>

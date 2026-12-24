@@ -1,0 +1,94 @@
+title: Burritos de desayuno
+summary: Un burrito pequeño de huevo revuelto, fríjoles refritos, queso y tomate.
+photo:
+  file: ./photo.jpg
+  alt: Burrito partido por la mitad que deja ver huevo revuelto, fríjoles, queso y tomate.
+  source: https://medlineplus.gov/images/recipe_breakfastburritos_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - sauteed
+mealTypes:
+  - breakfast
+diets:
+  - low-fat
+ingredients:
+  - id: huevo
+    quantity: 1
+    unit: unit
+    name: huevo pequeño
+  - id: leche
+    quantity: 7.5
+    unit: ml
+    name: leche descremada
+    household: media cucharada
+  - id: condimentos
+    unit: to-taste
+    name: sal
+    preparation: con pimienta y ají en polvo
+  - id: aceite
+    quantity: 0.5
+    unit: ml
+    name: aceite vegetal
+    household: unas gotas
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de harina pequeña
+  - id: frijoles
+    quantity: 31
+    unit: g
+    name: fríjoles refritos sin grasa
+    household: 2 cucharadas
+  - id: queso
+    quantity: 7
+    unit: g
+    name: queso cheddar
+    household: 1 cucharada
+    preparation: rallado
+  - id: tomate
+    quantity: 15
+    unit: g
+    name: tomate
+    household: 1 cucharada
+    preparation: picado
+steps:
+  - text: Bata el huevo con la leche y los condimentos en un tazón.
+    uses:
+      - huevo
+      - leche
+      - condimentos
+  - text: Caliente el aceite en un sartén a fuego medio. Vierta el huevo y revuélvalo hasta que esté firme.
+    uses:
+      - aceite
+      - huevo
+  - text: Caliente la tortilla en un sartén seco o envuelta en papel aluminio en el horno.
+    uses:
+      - tortilla
+  - text: Caliente los fríjoles en otro sartén pequeño.
+    uses:
+      - frijoles
+  - text: Ponga sobre la tortilla los fríjoles, el huevo, el queso y el tomate. Enróllela y pártala por la mitad.
+    uses:
+      - tortilla
+      - frijoles
+      - huevo
+      - queso
+      - tomate
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/burritos-de-desayuno/
+  retrievedAt: 2026-12-24

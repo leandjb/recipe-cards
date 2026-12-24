@@ -1,0 +1,87 @@
+title: Salteado de pollo y col
+summary: Tiras de pollo y repollo salteadas en una salsa ligera de jengibre y soya.
+photo:
+  file: ./photo.jpg
+  alt: Tiras de pollo con repollo verde salteados en una sartén, con salsa brillante.
+  source: https://medlineplus.gov/images/recipe_chickencabbagestirfry_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - sauteed
+mealTypes:
+  - dinner
+diets:
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: pollo
+    quantity: 113
+    unit: g
+    name: pechuga de pollo en tiras
+    household: media pechuga
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite
+    household: un chorrito
+  - id: repollo
+    quantity: 35
+    unit: g
+    name: repollo verde rallado
+    household: media taza
+  - id: maicena
+    quantity: 1.5
+    unit: g
+    name: maicena
+    household: media cucharadita
+  - id: condimentos
+    unit: pinch
+    name: jengibre molido y ajo en polvo
+  - id: agua
+    quantity: 20
+    unit: ml
+    name: agua
+    household: 1 cucharada y media
+  - id: soya
+    quantity: 2.5
+    unit: ml
+    name: salsa de soya baja en sodio
+    household: media cucharadita
+steps:
+  - text: Caliente el aceite en una sartén a fuego medio alto. Añada las tiras de pollo y saltéelas, revolviendo, hasta que estén cocidas.
+    minutes: 6
+    uses:
+      - aceite
+      - pollo
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Añada el repollo y saltee hasta que esté tierno pero todavía crujiente.
+    minutes: 2
+    uses:
+      - repollo
+  - text: En un tazón pequeño mezcle la maicena y los condimentos. Agregue el agua y la salsa de soya y revuelva sin grumos.
+    uses:
+      - maicena
+      - condimentos
+      - agua
+      - soya
+  - text: Añada la salsa al pollo con repollo y revuelva. Cocine hasta que espese y cubra el pollo.
+    minutes: 1
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salteado-de-pollo-y-col/
+  retrievedAt: 2026-12-24

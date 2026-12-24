@@ -1,0 +1,95 @@
+title: Arroz con fríjoles y salchichón
+summary: Arroz con fríjoles negros, salchichón y pimentón, todo en un solo sartén.
+photo:
+  file: ./photo.jpg
+  alt: Arroz con fríjoles negros, trozos de salchichón y pimentón rojo en un sartén.
+  source: https://medlineplus.gov/images/recipe_ricewithblackbeansandsausage_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - smoky
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - dinner
+diets:
+  - dairy-free
+ingredients:
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: salchichon
+    quantity: 28
+    unit: g
+    name: salchichón bajo en grasa
+    household: 4 rodajas
+    preparation: en trozos pequeños
+  - id: cebolla
+    quantity: 19
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: pimenton
+    quantity: 15
+    unit: g
+    name: pimentón rojo
+    household: 2 cucharadas
+    preparation: picado
+  - id: comino
+    unit: pinch
+    name: comino molido
+  - id: arroz
+    quantity: 23
+    unit: g
+    name: arroz crudo
+    household: 2 cucharadas
+  - id: frijoles
+    quantity: 32
+    unit: g
+    name: fríjoles negros de lata
+    household: 3 cucharadas
+    preparation: escurridos y enjuagados
+  - id: agua
+    quantity: 60
+    unit: ml
+    name: agua
+    household: un cuarto de taza
+steps:
+  - text: Caliente el aceite en un sartén pequeño a fuego medio alto. Sofría el salchichón y la cebolla hasta que la cebolla se vea transparente.
+    uses:
+      - aceite
+      - salchichon
+      - cebolla
+  - text: Agregue el ajo, el pimentón, el comino, el arroz, los fríjoles y el agua.
+    uses:
+      - ajo
+      - pimenton
+      - comino
+      - arroz
+      - frijoles
+      - agua
+  - text: Deje que hierva a fuego alto. Luego baje a fuego bajo, tape el sartén y cocine hasta que el arroz esté blando.
+    minutes: 20
+notes:
+  - type: grandma-secret
+    text: No destape el sartén mientras el arroz se cocina. El vapor es el que lo ablanda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/arroz-con-frijoles-y-salchichon/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,72 @@
+title: Mezcla de ensalada de salmón
+summary: Salmón desmenuzado con yogur, pepino y limón, listo sin cocinar.
+photo:
+  file: ./photo.jpg
+  alt: Salmón desmenuzado con pepino y yogur en un tazón, listo para servir sobre ensalada verde.
+  source: https://medlineplus.gov/images/recipe_salmonsaladmix_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - umami
+  - sour
+  - citrusy
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - lunch
+  - dinner
+  - salad
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: salmon
+    quantity: 70
+    unit: g
+    name: salmón enlatado escurrido
+    household: 5 cucharadas
+  - id: pepino
+    quantity: 10
+    unit: g
+    name: pepino picado
+    household: 1 cucharada
+  - id: yogur
+    quantity: 10
+    unit: g
+    name: yogur natural bajo en grasa
+    household: 2 cucharaditas
+  - id: mayonesa
+    quantity: 5
+    unit: ml
+    name: mayonesa
+    household: 1 cucharadita
+  - id: limon
+    quantity: 5
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+steps:
+  - text: Desmenuce el salmón en un tazón y machaque los huesos pequeños con un tenedor.
+    uses:
+      - salmon
+  - text: Agregue el pepino, el yogur, la mayonesa y el jugo de limón. Mezcle bien.
+    uses:
+      - pepino
+      - yogur
+      - mayonesa
+      - limon
+  - text: Refrigere antes de servir. Sírvalo sobre ensalada verde o como relleno de un sándwich.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/mezcla-de-ensalada-de-salmon/
+  retrievedAt: 2026-12-24

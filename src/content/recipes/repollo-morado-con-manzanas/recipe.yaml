@@ -1,0 +1,81 @@
+title: Repollo morado con manzanas
+summary: Repollo morado cocinado despacio con manzana, cebolla y un toque de vinagre.
+photo:
+  file: ./photo.jpg
+  alt: Repollo morado cocido con trozos de manzana en un plato, de color violeta oscuro.
+  source: https://medlineplus.gov/images/recipe_dutchredcabbageapples_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 7
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: repollo
+    quantity: 38
+    unit: g
+    name: repollo morado en rodajas finas
+    household: media taza
+  - id: vinagre
+    quantity: 5.5
+    unit: ml
+    name: vinagre
+    household: 1 cucharadita
+  - id: azucar
+    quantity: 4.5
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: manzana
+    quantity: 0.25
+    unit: unit
+    name: manzana picada
+steps:
+  - text: Caliente el aceite en una olla a fuego medio. Añada la cebolla y cocine, revolviendo seguido, hasta que esté transparente.
+    minutes: 4
+    uses:
+      - aceite
+      - cebolla
+  - text: Añada el repollo, el vinagre, el azúcar y la sal. Mezcle bien y agregue la manzana.
+    uses:
+      - repollo
+      - vinagre
+      - azucar
+      - sal
+      - manzana
+  - text: Baje el fuego. Siga cocinando, revolviendo de vez en cuando, hasta que el repollo esté suave. Sirva caliente.
+    minutes: 30
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/repollo-morado-con-manzanas/
+  retrievedAt: 2026-12-24

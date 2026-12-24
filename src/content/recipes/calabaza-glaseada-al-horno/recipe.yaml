@@ -1,0 +1,76 @@
+title: Calabaza glaseada al horno
+summary: Rodajas de calabaza horneadas con un glaseado de azúcar morena y pimienta.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de calabaza horneadas con bordes caramelizados sobre papel aluminio.
+  source: https://medlineplus.gov/images/recipe_glazedsquash_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - toasted
+  - earthy
+times:
+  prepMinutes: 5
+  cookMinutes: 20
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 15
+    text: Cocine las rodajas en la freidora de aire a 190 °C y voltéelas a la mitad.
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+ingredients:
+  - id: aceite
+    unit: to-taste
+    name: aceite vegetal en aerosol
+  - id: calabaza
+    quantity: 151
+    unit: g
+    name: ahuyama o calabaza de invierno
+    household: 2 rodajas gruesas
+  - id: azucar
+    quantity: 7
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita y media
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Precaliente el horno a 200 °C. Forre una bandeja con papel aluminio y rocíelo con un poco de aceite.
+    uses:
+      - aceite
+  - text: Lave la calabaza, sáquele las semillas y córtela en rodajas de dos dedos de grueso. Póngalas en la bandeja.
+    uses:
+      - calabaza
+  - text: Mezcle el azúcar, la sal y la pimienta. Espolvoree la mitad sobre la calabaza.
+    uses:
+      - azucar
+      - sal
+      - pimienta
+  - text: Hornee hasta que el azúcar se derrita.
+    minutes: 5
+  - text: Voltee las rodajas, espolvoree el resto de la mezcla y hornee hasta que estén tiernas. Sírvalas calientes.
+    minutes: 17
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/calabaza-glaseada-al-horno/
+  retrievedAt: 2026-12-24

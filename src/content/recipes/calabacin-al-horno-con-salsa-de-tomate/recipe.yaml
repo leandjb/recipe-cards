@@ -1,0 +1,68 @@
+title: Calabacín al horno con salsa de tomate
+summary: Rodajas de calabacín horneadas en tomate con ajo y un toque de queso parmesano.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de calabacín horneadas bajo una capa de tomate en trozos y queso parmesano.
+  source: https://medlineplus.gov/images/recipe_bakedzucchiniwithtomatosauce_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - umami
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: calabacin
+    quantity: 0.25
+    unit: unit
+    name: calabacín mediano
+  - id: tomate
+    quantity: 51
+    unit: g
+    name: tomate en trozos con su jugo
+    household: un cuarto de taza
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: parmesano
+    quantity: 0.5
+    unit: g
+    name: queso parmesano
+    household: una pizca
+steps:
+  - text: Precaliente el horno a 190 °C.
+  - text: Corte el calabacín en rodajas de un dedo de grueso y póngalas en un recipiente pequeño. Vierta el tomate encima.
+    uses:
+      - calabacin
+      - tomate
+  - text: Espolvoree el ajo, la sal y el queso.
+    uses:
+      - ajo
+      - sal
+      - parmesano
+  - text: Hornee sin tapar hasta que el calabacín esté tierno.
+    minutes: 35
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/calabacin-al-horno-con-salsa-de-tomate/
+  retrievedAt: 2026-12-24

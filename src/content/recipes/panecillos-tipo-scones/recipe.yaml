@@ -1,0 +1,83 @@
+title: Panecillos tipo 'scones'
+summary: Un scone con pasas, hecho con harina integral y suero de leche.
+photo:
+  file: ./photo.jpg
+  alt: Scone dorado con pasas visibles, servido sobre una rejilla.
+  source: https://medlineplus.gov/images/recipe_buttermilkscones_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - dairy
+  - toasted
+times:
+  prepMinutes: 20
+  cookMinutes: 20
+methods:
+  - oven-baked
+mealTypes:
+  - bread
+diets: []
+ingredients:
+  - id: harina-integral
+    quantity: 13
+    unit: g
+    name: harina de trigo integral
+    household: 1 cucharada colmada
+  - id: harina
+    quantity: 10
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+  - id: azucar
+    quantity: 7.5
+    unit: g
+    name: azúcar
+    household: 2 cucharaditas
+  - id: leudantes
+    unit: pinch
+    name: polvo de hornear y bicarbonato de sodio
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pasas
+    quantity: 16
+    unit: g
+    name: uvas pasas
+    household: 2 cucharadas
+  - id: mantequilla
+    quantity: 6.5
+    unit: g
+    name: mantequilla derretida
+    household: 1 cucharadita
+  - id: suero
+    quantity: 18
+    unit: ml
+    name: suero de leche
+    household: 1 cucharada y media
+steps:
+  - text: Caliente el horno a 200 °C. Mezcle las harinas, el azúcar, los polvos de hornear y la sal en un recipiente.
+    uses:
+      - harina-integral
+      - harina
+      - azucar
+      - leudantes
+      - sal
+  - text: Añada las pasas y mezcle suavemente.
+    uses:
+      - pasas
+  - text: En otro recipiente combine la mantequilla derretida y el suero de leche. Viértalos sobre la harina y revuelva suavemente.
+    uses:
+      - mantequilla
+      - suero
+  - text: Ponga la masa en un montículo sobre una bandeja engrasada. Hornee hasta que esté dorado.
+    minutes: 19
+  - text: Sírvalo caliente o a temperatura ambiente. Sabe mejor el mismo día.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/panecillos-tipo-scones/
+  retrievedAt: 2026-12-24

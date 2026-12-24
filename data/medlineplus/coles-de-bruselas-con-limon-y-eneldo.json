@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 12,
+  "cookMinutes": 10,
+  "description": "Las coles de bruselas con limón y eneldo son un platillo de fiesta colorido. Combinado con yogurt griego y mantequilla, ¡estas verduras asadas son sabrosas y deliciosas!",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_lemondillbrusselssprouts_fb.jpg",
+  "ingredients": [
+    "1 taza de yogurt griego",
+    "1 cucharadita de eneldo",
+    "1 cucharadita de jugo de limón",
+    "1/2 cucharadita de sal",
+    "1 libra (2 tazas) de coles de Bruselas (cortadas a la mitad a lo largo)",
+    "2 cucharaditas de margarina o mantequilla",
+    "1/4 de taza de agua"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En un tazón pequeño, mezcle el yogurt, eneldo, jugo de limón y sal. Ponga a un lado.",
+    "En un sartén grande a fuego medio, sofría las coles (el lado cortado hacia abajo) en margarina o mantequilla, hasta que empiecen a dorarse.",
+    "Revuelva las coles y agregue agua. Tape el sartén y cocine a vapor hasta que el agua desaparezca y las coles estén medias tiernas y crujientes; de 3 a 5 minutos.",
+    "Mezcle las coles con la salsa de eneldo y limón. Sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "28d0df1188736f816919d2a973d5969c0d57b13b0aa2e5f1d768a632b898cab6",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "coles-de-bruselas-con-limon-y-eneldo",
+  "title": "Coles de bruselas con limón y eneldo",
+  "url": "https://medlineplus.gov/spanish/recetas/coles-de-bruselas-con-limon-y-eneldo/"
+}

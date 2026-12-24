@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 15,
+  "description": "¿Necesita un refrigerio rápido para después de la escuela? Pruebe estas pizzas personales. Listas en 15 minutos y fáciles de preparar, estas minipizzas son un refrigerio saludable y entretenidas para los niños.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_mypersonalpizza_fb.jpg",
+  "ingredients": [
+    "1/2 panecillo inglés (tipo english muffin)",
+    "1 1/2 cucharada de salsa de espagueti o salsa de pizza",
+    "1 cucharada de queso rallado",
+    "4 cucharadas de vegetales, frutas y/o carne cocida picados"
+  ],
+  "instructions": [
+    "Precaliente el horno a 400 °F.",
+    "Ponga a tostar el panecillo inglés.",
+    "Esparza la salsa de espagueti o de pizza sobre el panecillo inglés.",
+    "Añada el queso y los demás ingredientes sobre el panecillo.",
+    "Hornee de 5 a 7 minutos hasta que el panecillo inglés esté ligeramente dorado y el queso derretido.",
+    "Deje enfriar un poco antes de consumir.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "snack"
+  ],
+  "photoSha256": "254da130e0dbac918928ab15ef2172c8f88bfc484a3a050e40443f083aa2ad27",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "mi-pizza-personal",
+  "title": "Mi pizza personal",
+  "url": "https://medlineplus.gov/spanish/recetas/mi-pizza-personal/"
+}

@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 38,
+  "cookMinutes": 0,
+  "description": "Le encantará esta sabrosa ensalada de pasta y tomate. El brócoli, las aceitunas negras y el aderezo italiano, junto a las especias y queso parmesano, brindan todo el color a la pasta rotini.",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_tomatopastasalad_fb.jpg",
+  "ingredients": [
+    "4 tazas de pasta tipo rotini cocida",
+    "2 tazas de tomates picados",
+    "1 taza de brócoli picado",
+    "1/4 taza de aceitunas negras en rodajas",
+    "2 cucharaditas de hierbas italianas secas",
+    "2 cucharadas de queso parmesano rallado",
+    "8 onzas de aderezo italiano para ensaladas bajo en grasa (cerca de 1 taza)"
+  ],
+  "instructions": [
+    "Mezcle la pasta cocida, los tomates, el brócoli y las aceitunas negras en un recipiente.",
+    "Agregue las hierbas, el queso y el aderezo para ensaladas. Mezcle todo y refrigere hasta que esté lista para servir.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "12b998d3e619d4b69438b44c30bf3c2ad8dd251f0fbfa6a3ddcfb29924cade88",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "ensalada-de-pasta-y-tomate",
+  "title": "Ensalada de pasta y tomate",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-pasta-y-tomate/"
+}

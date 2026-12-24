@@ -1,0 +1,49 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 26,
+  "cookMinutes": 30,
+  "description": "Estas enchiladas de tofu vegetarianas son deliciosas y valen la pena prepararlas. Las sobras saben bien recalentadas y sus sabores son exquisitos.",
+  "diets": [
+    "vegetarian",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_vegetariantofuenchiladas_fb.jpg",
+  "ingredients": [
+    "2 cucharadas de aceite vegetal",
+    "12 tortillas de maíz (5 a 6 pulgadas)",
+    "2 1/2 tazas de salsa de tomate bajo en sodio o salsa para enchiladas (roja o verde)",
+    "2 paquetes de tofu extra firme (14 a 16 onzas cada una)",
+    "1/2 cucharadita de sal",
+    "1 cucharadita de cebolla en polvo",
+    "1 cucharadita de ajo en polvo",
+    "2 cucharaditas de albahaca",
+    "1 cucharadita de hojuelas de chile rojo (opcional)",
+    "1/2 taza de levadura nutricional fortificada",
+    "ingredient 5",
+    "1/2 taza de aceitunas en rodajas (de cualquier tipo)",
+    "1/2 taza de champiñones en rodajas (de cualquier tipo)"
+  ],
+  "instructions": [
+    "Precaliente el horno a 250 °F.",
+    "Unte aceite en cada lado de las tortillas y colóquelas en una charola para hornear. Hornee por 10 minutos.",
+    "Mientras las tortillas se hornean, escurra el tofu y colóquelo en un plato o bandeja. Con una toalla de tela o papel, presione el tofu para remover el líquido extra. Desmenuce el tofu en un tazón grande.",
+    "Remueva las tortillas del horno y póngalas a un lado. Prenda el horno a 350 °F.",
+    "Agregue al tofu la sal, cebolla en polvo, ajo en polvo, albahaca, levadura nutricional y hojuelas de chile rojo, si lo desea. Mezcle bien.",
+    "Unte media taza de salsa en la parte inferior de un molde para hornear de 8x11 pulgadas. Coloque 6 tortillas encima de la salsa. Unte media taza de salsa sobre las tortillas.",
+    "Coloque la mitad de la mezcla de tofu sobre las tortillas. Vierta 1/2 taza de salsa sobre las tortillas y distribuya de manera uniforme.",
+    "Coloque el resto de la mezcla del tofu encima. Vierta la última 1/2 taza de salsa sobre el tofu.",
+    "Coloque los champiñones y aceitunas encima. Hornee por 30 minutos.",
+    "Deje reposar por 5 minutos antes de cortar y servir."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "fd05c4e6d9521ce277e30da101cc9e889fcd6f30a3a65875e70cfa443daff7cf",
+  "prepMinutes": 30,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "enchiladas-vegetarianas-de-tofu",
+  "title": "Enchiladas vegetarianas de tofu",
+  "url": "https://medlineplus.gov/spanish/recetas/enchiladas-vegetarianas-de-tofu/"
+}

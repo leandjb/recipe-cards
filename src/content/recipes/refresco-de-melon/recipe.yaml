@@ -1,0 +1,53 @@
+title: Refresco de melón
+summary: Licuado frío de melón, yogur de limón y jugo de naranja.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con refresco de melón de color naranja claro, cremoso y espumoso.
+  source: https://medlineplus.gov/images/recipe_meloncooler_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - citrusy
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: melon
+    quantity: 105
+    unit: g
+    name: melón en cubitos
+    household: dos tercios de taza
+  - id: yogur
+    quantity: 80
+    unit: g
+    name: yogur de limón bajo en grasa
+    household: un tercio de taza
+  - id: naranja
+    quantity: 80
+    unit: ml
+    name: jugo de naranja
+    household: un tercio de taza
+steps:
+  - text: Licue todos los ingredientes hasta que no queden grumos.
+    uses:
+      - melon
+      - yogur
+      - naranja
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/refresco-de-melon/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,140 @@
+title: Chili vegetariano
+summary: Un chili sin carne de fríjoles pintos, champiñones, maíz y trigo bulgur, con queso.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de chili rojo con fríjoles, maíz y champiñones, cubierto con queso rallado.
+  source: https://medlineplus.gov/images/recipe_vegetarianchili_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - spiced
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - lunch
+  - dinner
+  - soup
+diets:
+  - vegetarian
+  - low-fat
+ingredients:
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: ajo
+    quantity: 1.5
+    unit: g
+    name: ajo
+    household: un cuarto de diente
+    preparation: picado muy fino
+  - id: cebolla
+    quantity: 14
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: pimenton
+    quantity: 15
+    unit: g
+    name: pimentón verde
+    household: 2 cucharadas
+    preparation: picado
+  - id: champinones
+    quantity: 18
+    unit: g
+    name: champiñones frescos
+    household: un cuarto de taza
+    preparation: en rodajas
+  - id: maiz
+    quantity: 21
+    unit: g
+    name: maíz tierno
+    household: 2 cucharadas
+  - id: frijoles
+    quantity: 32
+    unit: g
+    name: fríjoles pintos de lata
+    household: 3 cucharadas
+    preparation: escurridos y enjuagados
+  - id: salsa-tomate
+    quantity: 28
+    unit: g
+    name: salsa de tomate
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 51
+    unit: g
+    name: tomate condimentado de lata con su jugo
+    household: un cuarto de taza
+  - id: bulgur
+    quantity: 9
+    unit: g
+    name: trigo bulgur sin cocinar
+    household: 1 cucharada
+  - id: agua
+    quantity: 30
+    unit: ml
+    name: agua
+    household: 2 cucharadas
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+  - id: comino
+    unit: pinch
+    name: comino molido
+  - id: chile
+    unit: pinch
+    name: ají en polvo
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso cheddar
+    household: 2 cucharadas
+    preparation: rallado
+steps:
+  - text: Caliente el aceite en un sartén a fuego medio alto.
+    uses:
+      - aceite
+  - text: Agregue el ajo, la cebolla, el pimentón y los champiñones. Sofría hasta que todo esté tierno.
+    minutes: 7
+    uses:
+      - ajo
+      - cebolla
+      - pimenton
+      - champinones
+  - text: Agregue el resto de los ingredientes, menos el queso.
+    uses:
+      - maiz
+      - frijoles
+      - salsa-tomate
+      - tomate
+      - bulgur
+      - agua
+      - oregano
+      - comino
+      - chile
+  - text: Baje a fuego bajo, tape y cocine hasta que el trigo bulgur esté tierno.
+    minutes: 12
+  - text: Espolvoree el queso y sirva.
+    uses:
+      - queso
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/chili-vegetariano/
+  retrievedAt: 2026-12-24

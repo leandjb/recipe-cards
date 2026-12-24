@@ -1,0 +1,110 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
+import { getImage } from 'astro:assets';
+import PageLayout from '../../../layouts/PageLayout.astro';
+import RecipeHero from '../../../components/recipe/RecipeHero.astro';
+import RecipeFacts from '../../../components/recipe/RecipeFacts.astro';
+import RecipeOrigin from '../../../components/recipe/RecipeOrigin.astro';
+import IngredientChecklist from '../../../components/recipe/IngredientChecklist.astro';
+import RecipeSteps from '../../../components/recipe/RecipeSteps.astro';
+import RecipeNotes from '../../../components/recipe/RecipeNotes.astro';
+import SourceAttribution from '../../../components/recipe/SourceAttribution.astro';
+import CookingEntry from '../../../components/cooking/CookingEntry.astro';
+import { absoluteUrl } from '../../../lib/site/paths';
+
+export const getStaticPaths = async () => {
+  const entries = await getCollection('recipes');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { recipe: entry.data, slug: entry.id },
+  }));
+};
+
+interface Props {
+  recipe: CollectionEntry<'recipes'>['data'];
+  slug: string;
+}
+
+const { recipe, slug } = Astro.props;
+const shareImage = await getImage({
+  src: recipe.photo.file,
+  width: 600,
+  height: 315,
+  format: 'jpg',
+});
+const site = import.meta.env.SITE;
+const base = import.meta.env.BASE_URL;
+const pageUrl = absoluteUrl(site, base, Astro.url.pathname);
+---
+
+<PageLayout
+  title={recipe.title}
+  description={recipe.summary}
+  image={shareImage.src}
+  ogType="article"
+>
+  <article class="recipe-page" data-recipe-slug={slug}>
+    <header class="recipe-page__heading">
+      <h1>{recipe.title}</h1>
+      <p>{recipe.summary}</p>
+    </header>
+
+    <div class="recipe-page__layout">
+      <div class="recipe-page__left">
+        <RecipeHero recipe={recipe} />
+        <RecipeFacts recipe={recipe} />
+        <CookingEntry slug={slug} />
+        <RecipeOrigin origin={recipe.origin} />
+        <IngredientChecklist ingredients={recipe.ingredients} slug={slug} />
+      </div>
+      <div class="recipe-page__right">
+        <RecipeSteps steps={recipe.steps} />
+        <RecipeNotes notes={recipe.notes} />
+        <SourceAttribution recipe={recipe} slug={slug} pageUrl={pageUrl} />
+      </div>
+    </div>
+  </article>
+</PageLayout>
+
+<script>
+  import { initIngredientChecklist } from '../../../client/ingredient-checklist';
+
+  const slug = document.querySelector<HTMLElement>('article[data-recipe-slug]')?.dataset.recipeSlug;
+  if (slug !== undefined) {
+    initIngredientChecklist(slug, document);
+  }
+</script>
+
+<style>
+  .recipe-page__heading {
+    margin-block-end: var(--space-xl);
+  }
+
+  .recipe-page__heading h1,
+  .recipe-page__heading p {
+    margin-block: 0;
+  }
+
+  .recipe-page__heading p {
+    margin-block-start: var(--space-s);
+  }
+
+  .recipe-page__layout {
+    display: grid;
+    gap: var(--space-xl);
+  }
+
+  .recipe-page__left,
+  .recipe-page__right {
+    display: grid;
+    align-content: start;
+    gap: var(--space-xl);
+  }
+
+  @media (min-width: 64rem) {
+    .recipe-page__layout {
+      grid-template-columns: minmax(0, 32rem) minmax(0, 1fr);
+    }
+  }
+</style>

@@ -1,0 +1,110 @@
+title: Pastel de polenta con queso
+summary: Relleno de carne, fríjoles rojos y maíz, cubierto con una capa de polenta y queso.
+photo:
+  file: ./photo.jpg
+  alt: Pastel con relleno de carne y fríjoles rojos bajo una cubierta amarilla de polenta con queso.
+  source: https://medlineplus.gov/images/recipe_cheesypolentapie_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - spicy
+  - earthy
+times:
+  prepMinutes: 30
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets: []
+ingredients:
+  - id: carne
+    quantity: 28
+    unit: g
+    name: carne molida de res magra
+    household: 2 cucharadas
+  - id: cebolla
+    quantity: 10
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: frijoles
+    quantity: 33
+    unit: g
+    name: fríjoles rojos cocidos
+    household: 3 cucharadas
+  - id: tomate
+    quantity: 51
+    unit: g
+    name: tomate en trozos
+    household: un cuarto de taza
+  - id: maiz
+    quantity: 31
+    unit: g
+    name: maíz tierno cocido
+    household: 3 cucharadas
+  - id: especias
+    unit: pinch
+    name: chile en polvo, comino, ajo en polvo, orégano y pimienta
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: harina-maiz
+    quantity: 19
+    unit: g
+    name: harina de maíz amarilla
+    household: 2 cucharadas
+  - id: azucar
+    unit: pinch
+    name: azúcar
+  - id: agua
+    quantity: 75
+    unit: ml
+    name: agua
+    household: 5 cucharadas
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso cheddar rallado
+    household: 2 cucharadas
+steps:
+  - text: Dore la carne con la cebolla en una sartén a fuego medio alto. Escurra la grasa.
+    minutes: 8
+    uses:
+      - carne
+      - cebolla
+    note:
+      type: food-safety
+      text: La carne molida está lista cuando por dentro llega a 71 °C.
+  - text: Agregue los fríjoles, el tomate, el maíz, las especias y la mitad de la sal. Baje el fuego y tape.
+    minutes: 10
+    uses:
+      - frijoles
+      - tomate
+      - maiz
+      - especias
+      - sal
+  - text: En una olla pequeña mezcle la harina de maíz, el azúcar, la otra mitad de la sal y el agua.
+    uses:
+      - harina-maiz
+      - azucar
+      - agua
+  - text: Cocine a fuego medio, revolviendo sin parar, hasta que espese. Agregue el queso.
+    minutes: 2
+    uses:
+      - queso
+  - text: Esparza la mezcla sobre el relleno. Cocine con la sartén medio tapada hasta que la cubierta esté firme.
+    minutes: 10
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pastel-de-polenta-con-queso/
+  retrievedAt: 2026-12-24

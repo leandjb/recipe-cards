@@ -1,0 +1,95 @@
+title: Ensalada de pescado
+summary: Pescado blanco desmenuzado sobre repollo y verduras, con aderezo ranch y salsa.
+photo:
+  file: ./photo.jpg
+  alt: Plato de repollo rallado con verduras picadas y trozos de pescado blanco con aderezo.
+  source: https://medlineplus.gov/images/recipe_fishsalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - umami
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 30
+methods:
+  - griddled
+alternatives:
+  - replaces: griddled
+    method: oven-baked
+    minutes: 15
+    text: Hornee el pescado tapado con papel aluminio a 180 °C hasta que se desmenuce fácil.
+mealTypes:
+  - lunch
+  - dinner
+  - salad
+diets:
+  - low-carb
+ingredients:
+  - id: pescado
+    quantity: 76
+    unit: g
+    name: filete de pescado blanco
+    household: 1 filete pequeño
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: repollo
+    quantity: 12
+    unit: g
+    name: repollo o lechuga
+    household: 3 cucharadas
+    preparation: rallado
+  - id: verduras
+    quantity: 23
+    unit: g
+    name: verduras picadas
+    household: 3 cucharadas
+    preparation: como tomate y pepino
+  - id: ranch
+    quantity: 10
+    unit: ml
+    name: aderezo ranch bajo en grasa
+    household: 2 cucharaditas
+  - id: salsa
+    quantity: 10
+    unit: ml
+    name: salsa mexicana
+    household: 2 cucharaditas
+steps:
+  - text: Sazone el pescado con la sal y la pimienta.
+    uses:
+      - pescado
+      - sal
+      - pimienta
+  - text: Engrase un poquito un sartén y cocine el pescado a fuego medio hasta que se vea blanco. Voltéelo y cocine hasta que se desmenuce fácil.
+    minutes: 8
+    uses:
+      - pescado
+    note:
+      type: food-safety
+      text: El pescado está listo cuando por dentro llega a 63 °C.
+  - text: Mezcle el repollo con las verduras y ponga encima el pescado en trozos.
+    uses:
+      - repollo
+      - verduras
+      - pescado
+  - text: Rocíe el aderezo y la salsa.
+    uses:
+      - ranch
+      - salsa
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar pescado crudo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-pescado/
+  retrievedAt: 2026-12-24

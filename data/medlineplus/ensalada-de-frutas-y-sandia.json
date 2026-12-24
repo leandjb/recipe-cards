@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 10,
+  "cookMinutes": 0,
+  "description": "Rápida, fresca y deliciosa es la mejor manera de describir esta receta de ensalada de frutas y sandía. Tiene un delicioso aderezo de dos ingredientes.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_watermelonandfruitsalad_fb.jpg",
+  "ingredients": [
+    "1 taza de sandía en cubitos",
+    "2 tazas de fresas en rodajas",
+    "1 taza de arándanos azules (frescos o congelados/descongelados)",
+    "1/2 taza de fruta en cubitos. Pruebe manzana, plátano o pera",
+    "2 cucharaditas de jugo de limón",
+    "2 cucharaditas de miel* o azúcar moreno"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un tazón para servir, mezcle delicadamente la fruta.",
+    "En un tazón pequeño, combine el jugo de limón y la miel. Vierta sobre la fruta y revuelva suavemente para que cubra la fruta.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "snack",
+    "salad",
+    "dessert"
+  ],
+  "photoSha256": "c9e038d86e6478485caaf42107dd9a631074a2a05b05b1b52e8d17d08eb4e9f5",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "ensalada-de-frutas-y-sandia",
+  "title": "Ensalada de frutas y sandía",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-frutas-y-sandia/"
+}

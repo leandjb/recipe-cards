@@ -1,0 +1,76 @@
+title: Ensalada verde con arvejas
+summary: Hojas verdes con arveja y pepino, terminadas con queso feta desmenuzado.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de hojas verdes con arveja, pepino picado y queso feta blanco.
+  source: https://medlineplus.gov/images/recipe_greensaladwithpeas_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - sour
+  - herbal
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - lunch
+  - side
+  - salad
+diets:
+  - vegetarian
+  - low-fat
+  - low-carb
+ingredients:
+  - id: arveja
+    quantity: 24
+    unit: g
+    name: arveja fresca o descongelada
+    household: 2 cucharadas y media
+  - id: hojas
+    quantity: 30
+    unit: g
+    name: hojas verdes
+    household: 1 taza
+    preparation: en trozos
+  - id: pepino
+    quantity: 9
+    unit: g
+    name: pepino
+    household: 1 cucharada
+    preparation: picado
+  - id: aderezo
+    quantity: 20
+    unit: ml
+    name: aderezo para ensalada bajo en grasa
+    household: 1 cucharada y media
+  - id: feta
+    quantity: 12
+    unit: g
+    name: queso feta bajo en grasa
+    household: 1 cucharada y media
+    preparation: desmenuzado
+steps:
+  - text: Si la arveja es congelada o de lata, descongélela y escúrrala.
+    uses:
+      - arveja
+  - text: Mezcle la arveja, las hojas y el pepino en un tazón.
+    uses:
+      - arveja
+      - hojas
+      - pepino
+  - text: Justo antes de servir, agregue el aderezo y mezcle. Espolvoree el queso feta.
+    uses:
+      - aderezo
+      - feta
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-verde-con-arvejas/
+  retrievedAt: 2026-12-24

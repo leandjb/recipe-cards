@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 9,
+  "cookMinutes": 15,
+  "description": "Use pimientos morrones crujientes en lugar de chips de tortilla para hacer estos nachos picantes de pimientos al horno. Son sabrosos, fáciles y están listos en menos de 20 minutos.",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bellpeppernachos_fb.jpg",
+  "ingredients": [
+    "4 pimientos morrón verdes",
+    "1 taza de salsa",
+    "2 cucharaditas de condimento (pruebe uno o más, chile en polvo, ajo en polvo, comino molido o pimienta)",
+    "2 tazas de carne cocida (picada o deshebrada), frijoles o tofu",
+    "1 taza de queso rallado bajo en grasa"
+  ],
+  "instructions": [
+    "Caliente el horno a 350 °F.",
+    "Lave los pimientos morrón (también llamados chiles campana), quíteles las semillas y córtelos en pedazos del tamaño de un bocado. Organice los pedazos uno junto al otro en una sola capa, en una bandeja para hornear grande, cubierta con papel de aluminio.",
+    "En un tazón mediano, mezcle la salsa, los condimentos y la carne, los frijoles o el tofu. Ponga cucharadas de la mezcla uniformemente sobre los pedazos de chile y cubra con queso.",
+    "Hornee durante 15 minutos, o hasta que los pimientos estén completamente calientes y el queso se haya derretido. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "7a895cc9a9da5a3e770262793d6d0765537e5ff154f21a8f8d0b417846be3fce",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "nachos-con-pimiento-morron",
+  "title": "Nachos con pimiento morrón",
+  "url": "https://medlineplus.gov/spanish/recetas/nachos-con-pimiento-morron/"
+}

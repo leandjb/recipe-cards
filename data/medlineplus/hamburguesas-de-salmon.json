@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 6,
+  "cookMinutes": 15,
+  "description": "Esta receta rápida y fácil de hamburguesas de salmón utiliza salmón en lata. Haga pan rallado casero con el pan sobrante y cocine en una sartén hasta que esté crujiente y dorado.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_salmonpatties_fb.jpg",
+  "ingredients": [
+    "1 lata (14.75 onzas) de salmón con huesos, escurrido",
+    "1 rebanada de pan cortada en trocitos",
+    "1 cucharada de mayonesa",
+    "1 cucharada de jugo de limón amarillo",
+    "1 huevo ligeramente batido",
+    "1/2 taza de apio finamente picado",
+    "1/2 taza de zanahoria finamente picada o rallada",
+    "1/2 taza de cebolla finamente picada"
+  ],
+  "instructions": [
+    "Lávese las manos con jabón y agua.",
+    "En un tazón mediano, rompa el salmón y triture los huesos con un tenedor. Si lo desea, quite la piel del salmón.",
+    "Añada el resto de los ingredientes y mezcle bien.",
+    "Rocíe ligeramente o engrase con aceite vegetal una sartén grande y caliente sobre fuego medio.",
+    "Presione firmemente aproximadamente 1/2 taza de la mezcla para formar una hamburguesa con un grosor de 1 pulgada. Repita para hacer 3 hamburguesas más.",
+    "Añada las hamburguesas y cocine hasta que estén doradas, por unos 5 a 7 minutos por lado.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "26576887854e9b97c37b8343c0749a31597d44c008003b0f6fd1db8af4257c23",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "hamburguesas-de-salmon",
+  "title": "Hamburguesas de salmón",
+  "url": "https://medlineplus.gov/spanish/recetas/hamburguesas-de-salmon/"
+}

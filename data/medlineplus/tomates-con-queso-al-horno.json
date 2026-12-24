@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 10,
+  "description": "Los tomates con queso al horno son el bocadillo perfecto cuando tienes poco tiempo e ingredientes. ¡El queso parmesano o cheddar brindan una consistencia cremosa irresistible!",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedtomatoeswithcheese_fb.jpg",
+  "ingredients": [
+    "2 tomates grandes cortados en rodajas gruesas (aproximadamente 1 pulgada)",
+    "1/3 taza de queso rallado (pruebe con queso parmesano, suizo o cheddar)",
+    "1 cucharadita de orégano",
+    "1/4 cucharadita de sal y pimienta",
+    "1/4 cucharadita de ajo en polvo o 1 diente de ajo picado"
+  ],
+  "instructions": [
+    "Caliente el horno a 400 °F. Coloque las rodajas de tomate en una sola capa en un bandeja para hornear.",
+    "En un tazón pequeño, mezcle el queso, el orégano, la sal, la pimienta y el ajo en polvo. Esparza la mezcla sobre los tomates.",
+    "Hornéelos de 5 a 10 minutos o hasta que el queso dore y empiece a hacer burbujas. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "snack"
+  ],
+  "photoSha256": "883ff14e7fc587f0bb8fc2232b1d346d4d12463d4ba96ed431b22ed245494559",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "tomates-con-queso-al-horno",
+  "title": "Tomates con queso al horno",
+  "url": "https://medlineplus.gov/spanish/recetas/tomates-con-queso-al-horno/"
+}

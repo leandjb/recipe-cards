@@ -1,0 +1,32 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 0,
+  "description": "¿Quién necesita comprar aderezo para ensalada cuando puede hacerlo usted mismo? Este aderezo de mostaza y miel dulce y picante es rápido, fácil y ¡excelente para ensaladas y salsas!",
+  "diets": [
+    "gluten-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_honeymustarddressing_fb.jpg",
+  "ingredients": [
+    "1/2 taza de yogur bajo en grasas sin sabor",
+    "3 cucharadas de leche sin grasa o del 1%",
+    "1 cucharada de miel",
+    "2 cucharaditas de mostaza preparada (cualquier tipo)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Combine todos los ingredientes en un tazón pequeño hasta que estén suaves. Cubra y enfríe por 30 minutos antes de servir.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "salad"
+  ],
+  "photoSha256": "d300e00e3d2c9df60b172f1a4618c3290168ec7517f725477d3976ba25ced31a",
+  "prepMinutes": 35,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "aderezo-de-mostaza-y-miel",
+  "title": "Aderezo de mostaza y miel",
+  "url": "https://medlineplus.gov/spanish/recetas/aderezo-de-mostaza-y-miel/"
+}

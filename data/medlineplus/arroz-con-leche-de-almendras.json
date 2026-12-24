@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 37,
+  "cookMinutes": 30,
+  "description": "Pruebe este sencillo postre de arroz con leche de almendras sin lácteos. ¡Es exquisito!",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_almondricepudding_fb.jpg",
+  "ingredients": [
+    "3 tazas de leche de almendras",
+    "1 taza de arroz blanco o integral, sin cocinar",
+    "1/4 taza de azúcar",
+    "1 cucharadita de vainilla",
+    "1/4 cucharadita de extracto de almendras",
+    "Canela a gusto",
+    "1/4 taza de almendras tostadas (opcionales)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Mezcle la leche de almendras y el arroz en una cacerola de 2 a 3 cuartos y caliente hasta que hierva.",
+    "Reduzca el calor y cocine a fuego lento por media hora con la tapadera puesta hasta que el arroz quede suave.",
+    "Agregue el azúcar, la vainilla, el extracto de almendras y la canela. Revuelva y sirva caliente. Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "b8e1451922e3ca77da38193f644e366073ef308dde7fbe94aea2ec322f7e0c53",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "arroz-con-leche-de-almendras",
+  "title": "Arroz con leche de almendras",
+  "url": "https://medlineplus.gov/spanish/recetas/arroz-con-leche-de-almendras/"
+}

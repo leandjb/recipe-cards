@@ -1,0 +1,86 @@
+title: Cacerola de macarrones con queso
+summary: Macarrones con queso cocinados en una sola olla, sin escurrir el agua.
+photo:
+  file: ./photo.jpg
+  alt: Macarrones cubiertos de una salsa espesa de queso cheddar en un tazón.
+  source: https://medlineplus.gov/images/recipe_skilletmacandcheese_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 20
+methods:
+  - boiled
+mealTypes:
+  - lunch
+diets: []
+ingredients:
+  - id: agua
+    quantity: 120
+    unit: ml
+    name: agua
+    household: media taza
+  - id: macarrones
+    quantity: 40
+    unit: g
+    name: macarrones sin cocinar
+    household: un tercio de taza
+  - id: mantequilla
+    quantity: 1
+    unit: g
+    name: mantequilla o margarina
+    household: un cuarto de cucharadita
+  - id: harina
+    quantity: 4
+    unit: g
+    name: harina de trigo
+    household: 1 cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: mostaza
+    unit: pinch
+    name: mostaza en polvo
+  - id: leche
+    quantity: 75
+    unit: ml
+    name: leche descremada
+    household: un tercio de taza
+  - id: queso
+    quantity: 35
+    unit: g
+    name: queso cheddar
+    household: un tercio de taza
+    preparation: rallado
+steps:
+  - text: Ponga a hervir el agua en una olla pequeña que no se pegue.
+    uses:
+      - agua
+  - text: Agregue los macarrones y la mantequilla, y revuelva para que no se peguen.
+    uses:
+      - macarrones
+      - mantequilla
+  - text: Tape la olla, baje a fuego bajo y cocine sin escurrir el agua.
+    minutes: 5
+  - text: Mientras tanto, mezcle la harina, la sal y la mostaza. Agregue un poco de leche y revuelva hasta que no queden grumos. Luego agregue el resto.
+    uses:
+      - harina
+      - sal
+      - mostaza
+      - leche
+  - text: Destape la olla y cocine hasta que casi toda el agua se evapore.
+  - text: Agregue la mezcla de leche y el queso. Revuelva hasta que el queso se derrita y la salsa espese.
+    uses:
+      - queso
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/cacerola-de-macarrones-con-queso/
+  retrievedAt: 2026-12-24

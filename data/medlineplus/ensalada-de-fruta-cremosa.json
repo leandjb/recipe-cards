@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 0,
+  "description": "Esta ensalada de fruta cremosa tiene fruta fresca y un cremoso aderezo de yogur de piña colada. Es muy simple de preparar y perfecta como acompañamiento o postre. ¡Pruébela!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_creamyfruitsalad_fb.jpg",
+  "ingredients": [
+    "1 taza de piña en trozos, escurrido",
+    "1 manzana grande, picada (3 1/4 pulgadas de diámetro)",
+    "1 plátano cortado en rodajas",
+    "1 naranja picada",
+    "3/4 taza de yogur de piña colada descremado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Ponga los pedazos de piña en un recipiente hondo mediano.",
+    "Prepare la manzana, el plátano, y la naranja como está indicado en la lista de ingredientes, y añádalas al recipiente.",
+    "Añada el yogur al recipiente y mezcle delicadamente con una cuchara, hasta que la fruta esté bien cubierta.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad",
+    "dessert"
+  ],
+  "photoSha256": "10082de748b58091f0ed66772f0b33c9272ccbfa5fa142510a5f4542afd56610",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "ensalada-de-fruta-cremosa",
+  "title": "Ensalada de fruta cremosa",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-fruta-cremosa/"
+}

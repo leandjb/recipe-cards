@@ -1,0 +1,71 @@
+title: Avena de la noche a la mañana
+summary: Avena remojada en yogur y leche durante la noche, con arándanos y manzana.
+photo:
+  file: ./photo.jpg
+  alt: Frasco de vidrio con avena cremosa, arándanos y trocitos de manzana por encima.
+  source: https://medlineplus.gov/images/recipe_overnightoatmeal_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - dairy
+times:
+  prepMinutes: 375
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+diets:
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: avena
+    quantity: 22
+    unit: g
+    name: avena en hojuelas sin cocinar
+    household: un cuarto de taza
+  - id: yogur
+    quantity: 61
+    unit: g
+    name: yogur descremado
+    household: un cuarto de taza
+  - id: leche
+    quantity: 30
+    unit: ml
+    name: leche descremada
+    household: 2 cucharadas
+  - id: arandanos
+    quantity: 19
+    unit: g
+    name: arándanos frescos o congelados
+    household: 2 cucharadas
+  - id: manzana
+    quantity: 16
+    unit: g
+    name: manzana
+    household: 2 cucharadas
+    preparation: en trocitos
+steps:
+  - text: Mezcle la avena, el yogur y la leche en un frasco o tazón pequeño.
+    uses:
+      - avena
+      - yogur
+      - leche
+  - text: Agregue la fruta ahora o justo antes de comer.
+    uses:
+      - arandanos
+      - manzana
+  - text: Tape el frasco y déjelo en la nevera toda la noche, entre 6 y 12 horas.
+notes:
+  - type: grandma-secret
+    text: Prepare varios frascos el domingo y tendrá el desayuno listo para varios días.
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/avena-de-la-noche-a-la-manana/
+  retrievedAt: 2026-12-24

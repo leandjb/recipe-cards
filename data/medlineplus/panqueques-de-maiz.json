@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 27,
+  "cookMinutes": 5,
+  "description": "¡Estos panqueques de maíz ligeros y crujientes son una opción ideal para el desayuno! Use maíz cocido enlatado, congelado o fresco. Puede prepararlos dulces con salsa de manzana o salados con salsa.",
+  "diets": [
+    "vegetarian",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_cornpancakes_fb.jpg",
+  "ingredients": [
+    "1/2 taza de harina de maíz (cornmeal, diferente a la Maseca)",
+    "1/2 taza de harina blanca",
+    "1 cucharada de polvo de hornear",
+    "1/2 cucharadita de sal",
+    "2 huevos grandes",
+    "1/2 taza de leche 1% o descremada",
+    "2 tazas de maíz cocido (enlatado y escurrido, congelado o recién cocinado)",
+    "Aceite para cocinar en spray para sartén"
+  ],
+  "instructions": [
+    "Mezcle la harina de maíz, la harina blanca, el polvo de hornear y la sal.",
+    "Bata los huevos y la leche juntos y añada a la mezcla de harina.",
+    "Añada el maíz (también conocido como elote) y mezcle bien.",
+    "Unte la sartén ligeramente con aceite líquido o en espray. Caliente la sartén a fuego medio (300 °F en una sartén eléctrica). Para cada panqueque, vierta un poco de mezcla en la sartén para hacer panqueques individuales.",
+    "Cocine por ambos lados hasta que estén dorados.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "snack",
+    "side"
+  ],
+  "photoSha256": "25c0f1ca429adca2bc5229661d8df7dbce09803fee2f5d244b4b6fe70dbed587",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "panqueques-de-maiz",
+  "title": "Panqueques de maíz",
+  "url": "https://medlineplus.gov/spanish/recetas/panqueques-de-maiz/"
+}

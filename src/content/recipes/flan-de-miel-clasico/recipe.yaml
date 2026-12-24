@@ -1,0 +1,95 @@
+title: Flan de miel clásico
+summary: Un flan suave endulzado con miel, con su capa de miel y canela, horneado en baño de María.
+photo:
+  file: ./photo.jpg
+  alt: Flan individual desmoldado sobre un plato, bañado en miel con canela.
+  source: https://medlineplus.gov/images/recipe_classichoneyflan_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 3
+flavors:
+  - sweet
+  - dairy
+  - citrusy
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 45
+methods:
+  - oven-baked
+mealTypes:
+  - dessert
+diets:
+  - gluten-free
+ingredients:
+  - id: aceite
+    unit: to-taste
+    name: aceite antiadherente en aerosol
+  - id: huevo
+    quantity: 12
+    unit: ml
+    name: huevo batido
+    household: 2 cucharaditas y media
+  - id: sustituto
+    quantity: 30
+    unit: ml
+    name: sustituto de huevo
+    household: 2 cucharadas
+  - id: leche
+    quantity: 90
+    unit: ml
+    name: leche descremada
+    household: un tercio de taza largo
+  - id: miel-mezcla
+    quantity: 19
+    unit: ml
+    name: miel
+    household: 1 cucharada y 1 cucharadita
+  - id: ralladura
+    unit: to-taste
+    name: ralladura de limón
+    household: una pizca
+  - id: vainilla
+    quantity: 1
+    unit: ml
+    name: esencia de vainilla
+    household: un cuarto de cucharadita
+  - id: miel-fondo
+    quantity: 7.5
+    unit: ml
+    name: miel
+    household: media cucharada
+  - id: canela
+    unit: pinch
+    name: canela molida
+steps:
+  - text: Precaliente el horno a 160 °C. Rocíe una flanera o un pocillo para horno con aceite.
+    uses:
+      - aceite
+  - text: Ponga a hervir agua en una olla para el baño de María.
+  - text: Bata el huevo, el sustituto, la leche, la miel, la ralladura y la vainilla hasta mezclar, sin hacer espuma.
+    uses:
+      - huevo
+      - sustituto
+      - leche
+      - miel-mezcla
+      - ralladura
+      - vainilla
+  - text: Mezcle la miel del fondo con la canela y póngala en la flanera. Vierta encima la mezcla del flan.
+    uses:
+      - miel-fondo
+      - canela
+  - text: Ponga la flanera en un molde más grande, métalo al horno y vierta agua hirviendo hasta que suba dos dedos. Hornee hasta que un cuchillo salga limpio.
+    minutes: 45
+  - text: Sírvalo tibio o frío. Despegue los bordes con un cuchillo y voltéelo sobre un plato.
+notes:
+  - type: grandma-secret
+    text: Vierta el agua con cuidado para que no salpique el flan. Si le cae agua, se le hacen huecos.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/flan-de-miel-clasico/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,83 @@
+title: Zanahorias y arándanos rojos glaseados
+summary: Zanahorias tiernas con brillo de azúcar, mantequilla, arándanos rojos secos y limón.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de zanahoria glaseadas con arándanos rojos secos en un plato.
+  source: https://medlineplus.gov/images/recipe_glazedcarrotsandcranberries_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: zanahoria
+    quantity: 113
+    unit: g
+    name: zanahoria pelada y en rodajas diagonales
+    household: 1 zanahoria grande
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: azucar
+    quantity: 9
+    unit: g
+    name: azúcar
+    household: 2 cucharaditas
+  - id: caldo
+    quantity: 60
+    unit: ml
+    name: caldo de verduras
+    household: un cuarto de taza
+  - id: mantequilla
+    quantity: 3.5
+    unit: g
+    name: mantequilla
+    household: media cucharadita
+  - id: arandanos
+    quantity: 15
+    unit: g
+    name: arándanos rojos secos
+    household: 2 cucharadas
+  - id: limon
+    quantity: 2.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+steps:
+  - text: En una sartén a fuego medio alto ponga las zanahorias, la sal, la mitad del azúcar y el caldo. Deje que hierva. Tape, baje el fuego y cocine hasta que estén casi suaves.
+    minutes: 7
+    uses:
+      - zanahoria
+      - sal
+      - caldo
+  - text: Destape y suba el fuego. Revuelva hasta que el líquido se reduzca a unas 2 cucharadas.
+    minutes: 2
+  - text: Añada la mantequilla y el resto del azúcar. Revuelva hasta cubrir las zanahorias. Añada los arándanos y cocine, revolviendo, hasta que estén tiernas y la cubierta tome un color dorado.
+    minutes: 3
+    uses:
+      - mantequilla
+      - azucar
+      - arandanos
+  - text: Retire del fuego y añada el jugo de limón. Sirva caliente.
+    uses:
+      - limon
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/zanahorias-y-arandanos-rojos-glaseados/
+  retrievedAt: 2026-12-24

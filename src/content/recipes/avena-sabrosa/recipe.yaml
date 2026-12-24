@@ -1,0 +1,80 @@
+title: Avena sabrosa
+summary: Avena salada cocida en caldo, con queso, cebollín y tomate fresco.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de avena cremosa con queso derretido, cebollín picado y tomate en cubitos.
+  source: https://medlineplus.gov/images/recipe_savoryoatmeal_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - boiled
+mealTypes:
+  - breakfast
+diets:
+  - vegetarian
+  - low-carb
+ingredients:
+  - id: leche
+    quantity: 24
+    unit: ml
+    name: leche descremada
+    household: 1 cucharada y media
+  - id: caldo
+    quantity: 72
+    unit: ml
+    name: caldo de verduras bajo en sodio
+    household: un tercio de taza
+  - id: avena
+    quantity: 18
+    unit: g
+    name: avena cortada en trozos
+    household: 2 cucharadas
+  - id: queso
+    quantity: 7.5
+    unit: g
+    name: queso cheddar bajo en grasa
+    household: 1 cucharada
+    preparation: rallado
+  - id: cebollin
+    quantity: 2.5
+    unit: g
+    name: cebollín
+    household: 1 cucharadita
+    preparation: picado fino
+  - id: tomate
+    quantity: 18
+    unit: g
+    name: tomate
+    household: 2 cucharadas
+    preparation: picado fino
+steps:
+  - text: Ponga la leche y el caldo en una olla pequeña a fuego alto hasta que empiece a hervir.
+    uses:
+      - leche
+      - caldo
+  - text: Agregue la avena y baje a fuego lento. Revuelva de vez en cuando hasta que absorba el líquido y esté tierna.
+    minutes: 25
+    uses:
+      - avena
+  - text: Agregue el queso y el cebollín, y cubra con el tomate.
+    uses:
+      - queso
+      - cebollin
+      - tomate
+notes:
+  - type: substitution
+    text: La receta original usa caldo de pollo. Aquí lleva caldo de verduras para que sea vegetariana.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/avena-sabrosa/
+  retrievedAt: 2026-12-24

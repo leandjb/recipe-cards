@@ -1,0 +1,95 @@
+title: Sopa tipo 'chowder' de jamón y verduras
+summary: Sopa espesa de repollo, papa, maíz cremoso y jamón, con queso cheddar encima.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa cremosa de maíz con repollo, papa, jamón y queso cheddar.
+  source: https://medlineplus.gov/images/recipe_hamandvegetablechowder_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+  - smoky
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - soup
+diets:
+  - gluten-free
+ingredients:
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla pequeña picada
+  - id: repollo
+    quantity: 42
+    unit: g
+    name: repollo picado
+    household: media taza
+  - id: papa
+    quantity: 0.25
+    unit: unit
+    name: papa grande pelada y en cuadritos
+  - id: caldo
+    quantity: 85
+    unit: ml
+    name: caldo de pollo bajo en sodio
+    household: 6 cucharadas
+  - id: maiz
+    quantity: 85
+    unit: g
+    name: maíz estilo cremoso
+    household: 6 cucharadas
+  - id: jamon
+    quantity: 14
+    unit: g
+    name: jamón magro picado
+    household: 2 cucharadas
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: queso
+    quantity: 5.5
+    unit: g
+    name: queso cheddar rallado
+    household: 1 cucharada
+steps:
+  - text: Caliente el aceite en una olla. Sofría la cebolla, el repollo y la papa a fuego medio, revolviendo seguido, hasta que estén tiernos.
+    minutes: 10
+    uses:
+      - aceite
+      - cebolla
+      - repollo
+      - papa
+  - text: Agregue el caldo, el maíz, el jamón y la pimienta.
+    uses:
+      - caldo
+      - maiz
+      - jamon
+      - pimienta
+  - text: Tape la olla y cocine hasta que la papa esté tierna.
+    minutes: 10
+  - text: Sirva caliente y espolvoree el queso.
+    uses:
+      - queso
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-tipo-chowder-de-jamon-y-verduras/
+  retrievedAt: 2026-12-24

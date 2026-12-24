@@ -1,0 +1,75 @@
+title: Papas rellenas al estilo del sudoeste
+summary: Media papa al microondas con fríjoles negros, maíz tierno, salsa y queso.
+photo:
+  file: ./photo.jpg
+  alt: Papa partida por la mitad, rellena de fríjoles negros, maíz y queso derretido.
+  source: https://medlineplus.gov/images/recipe_southwesternstuffedpotatoes_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - earthy
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 10
+methods:
+  - microwaved
+alternatives:
+  - replaces: microwaved
+    method: oven-baked
+    minutes: 50
+    text: Hornee la papa entera a 200 °C hasta que se deje pinchar fácilmente.
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+ingredients:
+  - id: papa
+    quantity: 0.5
+    unit: unit
+    name: papa mediana
+  - id: frijoles
+    quantity: 44
+    unit: g
+    name: fríjoles negros cocidos
+    household: 4 cucharadas
+  - id: salsa
+    quantity: 45
+    unit: ml
+    name: salsa de tomate
+    household: 3 cucharadas
+  - id: maiz
+    quantity: 41
+    unit: g
+    name: maíz tierno cocido y escurrido
+    household: 3 cucharadas
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso rallado
+    household: 2 cucharadas
+steps:
+  - text: Lave bien la papa y pínchela 2 o 3 veces con un tenedor. Cocínela en el microondas a máxima potencia hasta que se deje pinchar fácilmente. Voltéela a la mitad del tiempo.
+    minutes: 5
+    uses:
+      - papa
+  - text: En un tazón para microondas mezcle los fríjoles, la salsa y el maíz. Caliente revolviendo de vez en cuando.
+    minutes: 2
+    uses:
+      - frijoles
+      - salsa
+      - maiz
+  - text: Parta la papa por la mitad a lo largo y aplánela con un tenedor. Ponga encima la mezcla de fríjoles y el queso. Sirva caliente.
+    uses:
+      - queso
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/papas-rellenas-al-estilo-del-sudoeste/
+  retrievedAt: 2026-12-24

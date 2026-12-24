@@ -1,0 +1,101 @@
+title: Lentejas y pasta al estilo indio
+summary: Lentejas y pasta pequeña cocidas en tomate con comino, cúrcuma y ají seco.
+photo:
+  file: ./photo.jpg
+  alt: Plato de lentejas y pasta pequeña en salsa de tomate amarilla, con cilantro fresco.
+  source: https://medlineplus.gov/images/recipe_indianlentilsandpasta_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - spicy
+  - earthy
+  - spiced
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+  - dairy-free
+ingredients:
+  - id: pasta
+    quantity: 15
+    unit: g
+    name: pasta pequeña tipo arroz
+    household: 1 cucharada y media
+  - id: lentejas
+    quantity: 16
+    unit: g
+    name: lentejas secas
+    household: 2 cucharadas
+    preparation: enjuagadas
+  - id: cebolla
+    quantity: 25
+    unit: g
+    name: cebolla
+    household: 3 cucharadas
+    preparation: picada
+  - id: tomate
+    quantity: 71
+    unit: g
+    name: tomate en trozos con su jugo
+    household: un tercio de taza
+  - id: ajo
+    quantity: 1.5
+    unit: g
+    name: ajo
+    household: un cuarto de diente
+    preparation: picado fino
+  - id: comino
+    unit: pinch
+    name: comino molido
+  - id: curcuma
+    unit: pinch
+    name: cúrcuma
+  - id: aji
+    unit: to-taste
+    name: ají rojo seco entero
+    household: un pedacito
+  - id: agua
+    quantity: 120
+    unit: ml
+    name: agua
+    household: media taza
+  - id: cilantro
+    unit: to-taste
+    name: cilantro fresco
+    preparation: picado
+steps:
+  - text: Ponga todo, menos el cilantro, en una olla pequeña.
+    uses:
+      - pasta
+      - lentejas
+      - cebolla
+      - tomate
+      - ajo
+      - comino
+      - curcuma
+      - aji
+      - agua
+  - text: Cuando hierva a fuego medio alto, tape y baje a fuego bajo. Cocine hasta que la pasta y las lentejas estén tiernas.
+    minutes: 35
+  - text: Saque el ají, agregue el cilantro y sirva.
+    uses:
+      - aji
+      - cilantro
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/lentejas-y-pasta-al-estilo-indio/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,93 @@
+title: Pudín de pan cocinado en microondas
+summary: Pudín de pan con pasas, canela y vainilla, cocinado en el microondas.
+photo:
+  file: ./photo.jpg
+  alt: Pudín de pan dorado con pasas y canela, servido en un pocillo.
+  source: https://medlineplus.gov/images/recipe_breadpuddinginthemicrowave_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - dairy
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 10
+methods:
+  - microwaved
+alternatives:
+  - replaces: microwaved
+    method: oven-baked
+    minutes: 25
+    text: Hornee el pudín en un molde individual a 160 °C, hasta que el centro esté casi firme.
+mealTypes:
+  - dessert
+diets: []
+ingredients:
+  - id: mantequilla
+    quantity: 2.5
+    unit: g
+    name: mantequilla o margarina
+    household: media cucharadita
+  - id: pan
+    quantity: 0.5
+    unit: unit
+    name: rebanada de pan integral
+  - id: azucar
+    quantity: 18
+    unit: g
+    name: azúcar morena
+    household: 1 cucharada y media
+  - id: pasas
+    quantity: 12
+    unit: g
+    name: uvas pasas
+    household: 1 cucharada
+  - id: huevo
+    quantity: 0.5
+    unit: unit
+    name: huevo ligeramente batido
+  - id: leche
+    quantity: 50
+    unit: ml
+    name: leche descremada
+    household: 3 cucharadas
+  - id: canela
+    unit: pinch
+    name: canela
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+steps:
+  - text: Unte el pan con la mantequilla y córtelo en cubitos.
+    uses:
+      - pan
+      - mantequilla
+  - text: Póngalos con el azúcar y las pasas en un pocillo apto para microondas.
+    uses:
+      - azucar
+      - pasas
+  - text: En otro pocillo mezcle el huevo, la leche, la canela, la sal y la vainilla. Caliente a temperatura alta hasta que esté caliente, sin hervir.
+    minutes: 1
+    uses:
+      - huevo
+      - leche
+      - canela
+      - sal
+      - vainilla
+  - text: Vierta la mezcla sobre el pan y revuelva con suavidad.
+  - text: Caliente sin tapar a temperatura media hasta que los bordes estén firmes y el centro casi cocido. Déjelo reposar 10 minutos antes de comer.
+    minutes: 3
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pudin-de-pan-cocinado-en-el-microondas/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,110 @@
+title: Waffles panqueques de avena con pacanas
+summary: Waffle de avena y harina integral con pacanas, servido con moras, fresas y arándanos.
+photo:
+  file: ./photo.jpg
+  alt: Waffle dorado con fresas, moras y arándanos azules encima, espolvoreado con azúcar.
+  source: https://medlineplus.gov/images/recipe_oatmealwaffles_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 3
+flavors:
+  - sweet
+  - fruity
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - griddled
+mealTypes:
+  - breakfast
+diets: []
+ingredients:
+  - id: harina
+    quantity: 30
+    unit: g
+    name: harina de trigo integral
+    household: un cuarto de taza
+  - id: avena
+    quantity: 11
+    unit: g
+    name: avena de cocción rápida
+    household: 1 cucharada colmada
+  - id: polvo-hornear
+    quantity: 2
+    unit: g
+    name: polvo de hornear
+    household: media cucharadita
+  - id: azucar
+    quantity: 1
+    unit: g
+    name: azúcar
+    household: un cuarto de cucharadita
+  - id: pacanas
+    quantity: 7.5
+    unit: g
+    name: pacanas picadas sin sal
+    household: 1 cucharada
+  - id: huevo
+    quantity: 0.5
+    unit: unit
+    name: huevo grande
+    preparation: separada la yema de la clara
+  - id: leche
+    quantity: 90
+    unit: ml
+    name: leche descremada
+    household: un tercio de taza
+  - id: aceite
+    quantity: 3.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: fresas
+    quantity: 25
+    unit: g
+    name: fresas frescas cortadas por la mitad
+    household: 2 fresas
+  - id: moras
+    quantity: 38
+    unit: g
+    name: moras frescas
+    household: 3 cucharadas
+  - id: arandanos
+    quantity: 38
+    unit: g
+    name: arándanos frescos
+    household: 3 cucharadas
+  - id: azucar-polvo
+    unit: pinch
+    name: azúcar en polvo
+steps:
+  - text: Precaliente la waflera. Mezcle en un tazón la harina, la avena, el polvo de hornear, el azúcar y las pacanas.
+    uses:
+      - harina
+      - avena
+      - polvo-hornear
+      - azucar
+      - pacanas
+  - text: En otro recipiente mezcle la yema, la leche y el aceite. Revuelva bien.
+    uses:
+      - huevo
+      - leche
+      - aceite
+  - text: Agregue los líquidos a los ingredientes secos. No revuelva de más; la mezcla debe quedar un poco grumosa.
+  - text: Bata la clara hasta que tenga una consistencia media y agréguela a la masa con movimientos envolventes.
+  - text: Vierta la mezcla en la waflera caliente. Cocine hasta que esté crujiente y bien dorado por fuera y esponjoso por dentro.
+    minutes: 5
+  - text: Ponga encima las frutas y el azúcar en polvo, y sirva.
+    uses:
+      - fresas
+      - moras
+      - arandanos
+      - azucar-polvo
+notes:
+  - type: substitution
+    text: Si no tiene waflera, haga panqueques con la misma masa en una sartén.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/waffles-panqueques-de-avena-con-pacanas/
+  retrievedAt: 2026-12-24

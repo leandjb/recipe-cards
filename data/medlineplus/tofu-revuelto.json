@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 10,
+  "cookMinutes": 10,
+  "description": "Esta receta de tofu revuelto puede ser una gran alternativa a los huevos revueltos. Un rico desayuno vegetariano lleno de cebolla, pimientos, espinacas y cubierto con queso.",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_tofuscramble_fb.jpg",
+  "ingredients": [
+    "14 onzas de tofu extra firme",
+    "1 taza de cebolla picada",
+    "1 taza de pimiento morrón picado (de cualquier color)",
+    "1 cucharadita de aceite",
+    "10 onzas de espinacas picadas congeladas, descongeladas/escurridas",
+    "1 cucharadita de ajo en polvo o 4 dientes de ajo finamente picados",
+    "1/2 cucharadita de sal",
+    "1/2 cucharadita de pimienta",
+    "1 onza (1/4 de taza) de queso cheddar"
+  ],
+  "instructions": [
+    "Escurra y presione el tofu para eliminar el líquido extra. Desmenúcelo y póngalo a un lado.",
+    "En una sartén mediana a fuego medio, saltee la cebolla y el pimiento morrón en aceite hasta que estén tiernos, por unos 5 a 7 minutos.",
+    "Añada las espinacas, el ajo, la sal y la pimienta. Revuelva bien.",
+    "Agregue el tofu, cocine y revuelva hasta que esté caliente. Agregue el queso encima. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "bf6121990cfdf12e6e1375a45515ebffd5100f84057f84c723cc88fac952158e",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "tofu-revuelto",
+  "title": "Tofu revuelto",
+  "url": "https://medlineplus.gov/spanish/recetas/tofu-revuelto/"
+}

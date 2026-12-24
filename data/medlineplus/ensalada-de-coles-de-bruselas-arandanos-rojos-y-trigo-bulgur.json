@@ -1,0 +1,44 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 26,
+  "cookMinutes": 0,
+  "description": "Esta receta de ensalada de coles de Bruselas, arándanos rojos y trigo bulgur es una guarnición rápida y colorida con un aderezo ligero y sabroso que es muy fresco.",
+  "diets": [
+    "vegetarian",
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_brusselssproutscranberryandbulgursalad_fb.jpg",
+  "ingredients": [
+    "1/3 taza de trigo bulgur seco",
+    "1 taza agua hirviendo",
+    "1/2 libra de coles de Bruselas (2 tazas)",
+    "1/2 taza arándanos rojos secos",
+    "1/4 de taza de nueces, picadas",
+    "1/4 de taza de jugo de naranja",
+    "2 cucharadas de aceite vegetal",
+    "2 cucharadas de vinagre",
+    "1/4 de cucharadita de sal",
+    "1/4 de cucharadita de pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Cubra el trigo quebrado bulgur con agua hirviendo y deje reposar hasta que quede suave, aproximadamente 30 minutos. Vierta el exceso de agua.",
+    "Enjuague y corte las coles de Bruselas. Corte a la mitad, a lo largo, luego corte transversalmente en tiras delgadas.",
+    "Combine el trigo bulgur, las tiras de coles de Bruselas, los arándanos rojos y las nueces en un tazón grande.",
+    "En un tazón pequeño o un tarro con tapa, combine el jugo de naranja, el aceite, el vinagre, la sal y pimienta. Mezcle bien. Vierta el aderezo sobre la ensalada y sirva.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "8d2bb4d0ae0a4e2c7c10d1d2fd590020f78625c65c125fd5b7704e4bc7c21842",
+  "prepMinutes": 45,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "ensalada-de-coles-de-bruselas-arandanos-rojos-y-trigo-bulgur",
+  "title": "Ensalada de coles de Bruselas, arándanos rojos y trigo bulgur",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-coles-de-bruselas-arandanos-rojos-y-trigo-bulgur/"
+}

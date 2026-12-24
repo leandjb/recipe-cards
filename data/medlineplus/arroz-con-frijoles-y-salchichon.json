@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 31,
+  "cookMinutes": 30,
+  "description": "Este arroz es un plato abundante. Los frijoles negros y salchichón se pueden preparar con arroz blanco o integral. ¿Le gusta la comida picante? Pruébelo con pimienta de cayena o chile en polvo.",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_ricewithblackbeansandsausage_fb.jpg",
+  "ingredients": [
+    "2 cucharaditas de aceite",
+    "8 onzas de salchichón polaco 'Kielbasa' bajo en grasa, cortado en trozos pequeños",
+    "1 cebolla grande picada",
+    "1 diente de ajo picado o 1/4 de cucharadita de ajo en polvo",
+    "1 pimiento morrón rojo cortado en trozos pequeños",
+    "1 cucharadita de comino molido",
+    "1 taza de arroz crudo",
+    "1 lata (15 onzas) de frijoles negros, escurridos y enjuagados",
+    "2 tazas de agua"
+  ],
+  "instructions": [
+    "Caliente el aceite a fuego medio-alto (350 °F en una sartén eléctrica), saltee el salchichón y la cebolla hasta que la cebolla tenga un aspecto transparente.",
+    "Añada los demás ingredientes.",
+    "Cocine a fuego alto hasta que hierva, luego reduzca a fuego bajo, cubra la sartén y déjela reposar por 20 minutos.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "2bc8e73bfb4149dbebf3bf4c3d884e071835060630b729afc1ffe979789649ee",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "arroz-con-frijoles-y-salchichon",
+  "title": "Arroz con frijoles y salchichón",
+  "url": "https://medlineplus.gov/spanish/recetas/arroz-con-frijoles-y-salchichon/"
+}

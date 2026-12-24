@@ -1,0 +1,102 @@
+title: Hamburguesas de salmón
+summary: Una hamburguesa de salmón de lata con verduras, dorada en el sartén.
+photo:
+  file: ./photo.jpg
+  alt: Hamburguesa de salmón dorada por fuera con trocitos de zanahoria y apio.
+  source: https://medlineplus.gov/images/recipe_salmonpatties_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - sour
+times:
+  prepMinutes: 15
+  cookMinutes: 15
+methods:
+  - griddled
+alternatives:
+  - replaces: griddled
+    method: air-fried
+    minutes: 10
+    text: Cocine la hamburguesa en la freidora de aire a 190 °C y voltéela a la mitad.
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: salmon
+    quantity: 85
+    unit: g
+    name: salmón de lata con huesos escurrido
+    household: un tercio de taza
+  - id: pan
+    quantity: 7
+    unit: g
+    name: pan
+    household: un cuarto de tajada
+    preparation: en trocitos
+  - id: mayonesa
+    quantity: 4
+    unit: g
+    name: mayonesa
+    household: 1 cucharadita
+  - id: limon
+    quantity: 4
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+  - id: huevo
+    quantity: 12
+    unit: ml
+    name: huevo batido
+    household: 2 cucharaditas y media
+  - id: apio
+    quantity: 12
+    unit: g
+    name: apio
+    household: 1 cucharada y media
+    preparation: picado fino
+  - id: zanahoria
+    quantity: 14
+    unit: g
+    name: zanahoria
+    household: 2 cucharadas
+    preparation: rallada
+  - id: cebolla
+    quantity: 20
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada fina
+steps:
+  - text: En un tazón, desmenuce el salmón y triture los huesitos con un tenedor. Quite la piel si quiere.
+    uses:
+      - salmon
+  - text: Agregue el resto de los ingredientes y mezcle bien.
+    uses:
+      - pan
+      - mayonesa
+      - limon
+      - huevo
+      - apio
+      - zanahoria
+      - cebolla
+  - text: Engrase un poquito un sartén y caliéntelo a fuego medio.
+  - text: Apriete la mezcla para formar una hamburguesa de dos dedos de gruesa.
+  - text: Cocínela hasta que dore de un lado, voltéela y dórela del otro.
+    minutes: 12
+notes:
+  - type: grandma-secret
+    text: Los huesitos del salmón de lata se deshacen con el tenedor y le dan calcio.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/hamburguesas-de-salmon/
+  retrievedAt: 2026-12-24

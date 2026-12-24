@@ -1,0 +1,81 @@
+title: Espárragos con jengibre y almendras
+summary: Espárragos salteados con almendras y un toque de jengibre, verdes y tiernos.
+photo:
+  file: ./photo.jpg
+  alt: Espárragos verdes cortados en diagonal y salteados con almendras en un sartén.
+  source: https://medlineplus.gov/images/recipe_gingeralmondasparagus_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - toasted
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: esparragos
+    quantity: 85
+    unit: g
+    name: espárragos
+    household: 6 espárragos
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: almendras
+    quantity: 7
+    unit: g
+    name: almendras
+    household: 1 cucharada
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: azucar
+    unit: pinch
+    name: azúcar
+  - id: jengibre
+    unit: pinch
+    name: jengibre molido
+steps:
+  - text: Corte los espárragos en diagonal en trozos de dos centímetros.
+    uses:
+      - esparragos
+  - text: Caliente el aceite en un sartén a fuego medio. Agregue todo y saltee hasta que los espárragos estén verde brillante.
+    minutes: 4
+    uses:
+      - aceite
+      - esparragos
+      - almendras
+      - sal
+      - pimienta
+      - azucar
+      - jengibre
+  - text: Baje a fuego medio bajo, tape y cocine hasta que estén tiernos. Mueva el sartén de vez en cuando para que no se peguen.
+    minutes: 4
+notes:
+  - type: grandma-secret
+    text: No cocine los espárragos de más. Cuando pierden el verde brillante, se ponen blandos.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/esparragos-con-jengibre-y-almendras/
+  retrievedAt: 2026-12-24

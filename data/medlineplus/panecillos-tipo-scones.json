@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 40,
+  "cookMinutes": 20,
+  "description": "Estos panecillos tipo scones son ligeros, esponjosos y perfectos para acompañar una taza de café. Pruebe esta sencilla receta.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_buttermilkscones_fb.jpg",
+  "ingredients": [
+    "1 taza de harina integral",
+    "3/4 taza de harina",
+    "1/3 taza de azúcar",
+    "1 cucharadita de polvo de hornear",
+    "1/2 cucharadita de bicarbonato de soda",
+    "1/4 cucharadita de sal",
+    "1 taza de pasas",
+    "1/4 taza de mantequilla derretida",
+    "2/3 taza de buttermilk (suero de leche)"
+  ],
+  "instructions": [
+    "Precaliente el horno a 400 °F.",
+    "Mezcle la harina integral, la harina, el azúcar, el polvo de hornear, el bicarbonato de soda y la sal en un recipiente hondo. Revuelva bien.",
+    "Añada las pasas y mezcle suavemente.",
+    "En un recipiente hondo y pequeño, combine la mantequilla derretida y el buttermilk. Añada los ingredientes líquidos a la mezcla de harina y revuelva suavemente.",
+    "En una bandeja para hornear engrasada, ponga la masa por cucharadas en 9 montículos iguales. Hornee de 18 a 20 minutos hasta que estén dorados.",
+    "Sirva caliente o a temperatura ambiente. Saben mejor hechos el mismo día.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "bread"
+  ],
+  "photoSha256": "9cabad24c336c0a6aaab9cd7533d8cad15f63a5d696513c8167179b6477f5056",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 9,
+  "slug": "panecillos-tipo-scones",
+  "title": "Panecillos tipo 'scones'",
+  "url": "https://medlineplus.gov/spanish/recetas/panecillos-tipo-scones/"
+}

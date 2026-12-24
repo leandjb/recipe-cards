@@ -1,0 +1,81 @@
+title: Salsa de durazno
+summary: Salsa fresca de durazno, tomate, pimentón y cilantro, con limón.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de salsa picada de durazno, tomate, pimentón y cilantro.
+  source: https://medlineplus.gov/images/recipe_peachsalsa_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - citrusy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - snack
+  - dessert
+  - sauce
+diets:
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: durazno
+    quantity: 10
+    unit: g
+    name: durazno picado
+    household: 1 cucharada
+  - id: tomate
+    quantity: 11
+    unit: g
+    name: tomate picado
+    household: 1 cucharada
+  - id: pimenton
+    quantity: 9.5
+    unit: g
+    name: pimentón picado
+    household: 1 cucharada
+  - id: cebolla
+    quantity: 5
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: cilantro
+    unit: pinch
+    name: cilantro picado
+  - id: limon
+    quantity: 1
+    unit: ml
+    name: jugo de limón
+    household: unas gotas
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+steps:
+  - text: Combine el durazno, el tomate, el pimentón, la cebolla y el cilantro en un tazón.
+    uses:
+      - durazno
+      - tomate
+      - pimenton
+      - cebolla
+      - cilantro
+  - text: Agregue el jugo de limón, la sal y la pimienta. Mezcle con cuidado.
+    uses:
+      - limon
+      - condimentos
+  - text: Tape y refrigere hasta el momento de servir.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-de-durazno/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,11 @@
+openspec/
+pnpm-lock.yaml
+dist/
+.astro/
+coverage/
+tests/e2e/.artifacts/
+.agents/skills/unslop-anything/
+tests/fixtures/
+.agents/skills/openspec-*/
+.agents/skills/apply-design-system/references/tokens.md
+data/

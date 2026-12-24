@@ -1,0 +1,85 @@
+title: Salmón con pasta al sartén
+summary: Pasta integral con salmón, tomate, limón y perejil, mezclada en la sartén.
+photo:
+  file: ./photo.jpg
+  alt: Plato de pasta integral con trozos de salmón, tomate picado y perejil.
+  source: https://medlineplus.gov/images/recipe_salmonpastaskillet_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - citrusy
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 20
+methods:
+  - boiled
+  - sauteed
+mealTypes:
+  - dinner
+diets:
+  - dairy-free
+  - low-fat
+ingredients:
+  - id: pasta
+    quantity: 25
+    unit: g
+    name: pasta integral seca
+    household: un puñado
+  - id: margarina
+    quantity: 2.5
+    unit: g
+    name: margarina
+    household: media cucharadita
+  - id: cebolla
+    quantity: 3
+    unit: g
+    name: cebolla picada
+    household: 1 cucharadita
+  - id: salmon
+    quantity: 24
+    unit: g
+    name: salmón enlatado escurrido
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 0.25
+    unit: unit
+    name: tomate pequeño picado
+  - id: limon
+    quantity: 7.5
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita y media
+  - id: perejil
+    unit: pinch
+    name: perejil picado
+  - id: sal
+    unit: pinch
+    name: sal
+steps:
+  - text: Cocine la pasta en agua hirviendo según el paquete. Escúrrala y déjela a un lado.
+    uses:
+      - pasta
+  - text: Mientras tanto derrita la margarina en una sartén a fuego medio. Añada la cebolla y cocine hasta que esté tierna.
+    minutes: 3
+    uses:
+      - margarina
+      - cebolla
+  - text: Añada la pasta, el salmón, el tomate, el jugo de limón, el perejil y la sal. Cocine hasta que todo esté caliente.
+    minutes: 3
+    uses:
+      - salmon
+      - tomate
+      - limon
+      - perejil
+      - sal
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salmon-con-pasta-al-sarten/
+  retrievedAt: 2026-12-24

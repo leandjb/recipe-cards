@@ -1,0 +1,98 @@
+title: Pasta con carne y queso
+summary: Pasta con salsa de tomate, carne molida y calabacín, gratinada con dos quesos.
+photo:
+  file: ./photo.jpg
+  alt: Plato de pasta rotini con salsa roja, carne molida y queso derretido encima.
+  source: https://medlineplus.gov/images/recipe_cheesybeefpasta_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - herbal
+  - dairy
+times:
+  prepMinutes: 20
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - dinner
+diets: []
+ingredients:
+  - id: carne
+    quantity: 28
+    unit: g
+    name: carne molida de res magra
+    household: 2 cucharadas
+  - id: cebolla
+    quantity: 20
+    unit: g
+    name: cebolla picada
+    household: 2 cucharadas
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: calabacin
+    quantity: 24
+    unit: g
+    name: calabacín picado
+    household: 2 cucharadas
+  - id: salsa
+    quantity: 90
+    unit: ml
+    name: salsa de tomate para pasta
+    household: 6 cucharadas
+  - id: hierbas
+    unit: pinch
+    name: albahaca y orégano secos
+  - id: pasta
+    quantity: 42
+    unit: g
+    name: pasta rotini seca
+    household: media taza
+  - id: cheddar
+    quantity: 7
+    unit: g
+    name: queso cheddar rallado
+    household: 1 cucharada
+  - id: mozzarella
+    quantity: 21
+    unit: g
+    name: queso mozzarella rallado
+    household: 3 cucharadas
+steps:
+  - text: Dore en una sartén la carne con la cebolla, el ajo y el calabacín a fuego medio alto hasta que la carne se desmenuce. Retire el exceso de grasa.
+    minutes: 8
+    uses:
+      - carne
+      - cebolla
+      - ajo
+      - calabacin
+    note:
+      type: food-safety
+      text: La carne molida está lista cuando por dentro llega a 71 °C.
+  - text: Agregue la salsa, la albahaca y el orégano. Baje el fuego y cocine.
+    minutes: 15
+    uses:
+      - salsa
+      - hierbas
+  - text: Mientras tanto cocine la pasta en agua hirviendo según el paquete.
+    uses:
+      - pasta
+  - text: Escurra la pasta y échela a la sartén con la salsa. Agregue los quesos y tape hasta que se derritan.
+    uses:
+      - cheddar
+      - mozzarella
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pasta-con-carne-y-queso/
+  retrievedAt: 2026-12-24

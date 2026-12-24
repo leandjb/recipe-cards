@@ -1,0 +1,103 @@
+title: Ensalada fiesta de cebada
+summary: Cebada con arveja, mandarina, lechuga y uvas pasas, aliñada con vinagre y aceite.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de cebada con gajos de mandarina, arveja verde y lechuga picada.
+  source: https://medlineplus.gov/images/recipe_fiestabarleysalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - boiled
+mealTypes:
+  - lunch
+  - side
+  - salad
+diets:
+  - vegetarian
+  - dairy-free
+ingredients:
+  - id: cebada
+    quantity: 22
+    unit: g
+    name: cebada sin cocinar
+    household: 2 cucharadas
+  - id: agua
+    quantity: 80
+    unit: ml
+    name: agua
+    household: un tercio de taza
+  - id: pasas
+    quantity: 4
+    unit: g
+    name: uvas pasas u otra fruta seca
+    household: 1 cucharadita y media
+  - id: arveja
+    quantity: 16
+    unit: g
+    name: arveja congelada
+    household: 2 cucharadas
+  - id: lechuga
+    quantity: 16
+    unit: g
+    name: lechuga
+    household: un tercio de taza
+    preparation: picada
+  - id: mandarina
+    quantity: 28
+    unit: g
+    name: mandarina en almíbar escurrida
+    household: un cuarto de taza escaso
+  - id: cebollin
+    quantity: 5.5
+    unit: g
+    name: cebollín
+    household: 2 cucharaditas
+    preparation: en rodajas
+  - id: vinagre
+    quantity: 1.5
+    unit: ml
+    name: vinagre de arroz
+    household: un cuarto de cucharadita
+  - id: aceite
+    quantity: 5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+steps:
+  - text: Ponga la cebada con el agua en una olla pequeña. Cuando hierva, baje a fuego bajo, tape y cocine hasta que esté tierna.
+    minutes: 50
+    uses:
+      - cebada
+      - agua
+  - text: Enjuague la cebada con agua fría, escúrrala y pásela a un tazón.
+    uses:
+      - cebada
+  - text: Agregue el resto de los ingredientes y mezcle bien.
+    uses:
+      - pasas
+      - arveja
+      - lechuga
+      - mandarina
+      - cebollin
+      - vinagre
+      - aceite
+notes:
+  - type: grandma-secret
+    text: Revise el agua mientras la cebada se cocina. Si se seca antes de ablandar, agregue un chorrito.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-fiesta-de-cebada/
+  retrievedAt: 2026-12-24

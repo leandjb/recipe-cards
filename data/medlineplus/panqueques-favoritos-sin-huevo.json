@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 37,
+  "cookMinutes": 5,
+  "description": "Esta rica receta de panqueques no contiene huevos. Pero no se preocupe, aún así son ligeros, esponjosos y deliciosos. También puede agregar sus ingredientes favoritos.",
+  "diets": [
+    "vegetarian",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_favoritepancakeswithouteggs_fb.jpg",
+  "ingredients": [
+    "1 1/4 tazas de harina blanca (vea las notas)",
+    "1 cucharada de polvo para hornear",
+    "1 cucharada de azúcar",
+    "1/4 cucharadita de sal",
+    "1 taza de leche desgrasada o del 1%",
+    "2 cucharadas de aceite vegetal",
+    "2 cucharadas de agua",
+    "1 cucharadita de vainilla (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Mezcle la harina, polvo para hornear, azúcar y sal en un tazón mediano.",
+    "Combine la leche, el aceite y agua. Agregue los ingredientes secos.",
+    "Revuelva hasta que la mezcla esté húmeda.",
+    "Engrase ligeramente o un sartén o parrilla con espray para cocinar o unte aceite ligeramente. Caliente el sartén o parrilla a fuego medio (350 °F en una parrilla eléctrica). Para cada panqueque, vierta un cuarto de taza de la mezcla en la parrilla caliente.",
+    "Los panqueques están listos para voltearse cuando tienen burbujas en toda la superficie; algunas burbujas se han reventado y las orillas empiezan a parecer secas. Utilice una espátula ancha para voltear los panqueques rápidamente. Sólo hágalo una vez. Hornee hasta que la parte inferior esté dorada y seca.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "ad751aef9d80dc9f1bdc82f589e7469112a797fe7c8e8bdc75ad734eb566d729",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "panqueques-favoritos-sin-huevo",
+  "title": "Panqueques favoritos sin huevo",
+  "url": "https://medlineplus.gov/spanish/recetas/panqueques-favoritos-sin-huevo/"
+}

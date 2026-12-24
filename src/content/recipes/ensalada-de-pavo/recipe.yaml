@@ -1,0 +1,106 @@
+title: Ensalada de pavo
+summary: Pavo cocido con manzana, nueces, uvas pasas y apio, en un aderezo liviano.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de pavo en trozos con manzana roja, apio, nueces y uvas pasas.
+  source: https://medlineplus.gov/images/recipe_turkeysalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - salty
+  - sour
+  - fruity
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - lunch
+  - salad
+diets:
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: pavo
+    quantity: 26
+    unit: g
+    name: pavo cocido o ahumado
+    household: 3 cucharadas
+    preparation: en trozos
+  - id: nueces
+    quantity: 7.5
+    unit: g
+    name: nueces tostadas
+    household: 1 cucharada
+    preparation: picadas
+  - id: pasas
+    quantity: 9
+    unit: g
+    name: uvas pasas
+    household: 1 cucharada
+  - id: apio
+    quantity: 9.5
+    unit: g
+    name: apio
+    household: 1 cucharada
+    preparation: picado
+  - id: cebolla
+    quantity: 5
+    unit: g
+    name: cebolla
+    household: 2 cucharaditas
+    preparation: picada
+  - id: zanahoria
+    quantity: 4
+    unit: g
+    name: zanahoria
+    household: 1 cucharadita
+    preparation: picada
+  - id: perejil
+    unit: to-taste
+    name: perejil
+    preparation: picado
+  - id: manzana
+    quantity: 27
+    unit: g
+    name: manzana roja
+    household: 3 cucharadas
+    preparation: en cubitos
+  - id: mayonesa
+    quantity: 9
+    unit: g
+    name: mayonesa baja en grasa
+    household: 2 cucharaditas
+  - id: vinagre
+    quantity: 2
+    unit: ml
+    name: vinagre
+    household: media cucharadita
+steps:
+  - text: Mezcle el pavo, las nueces, las uvas pasas, el apio, la cebolla, la zanahoria, el perejil y la manzana en un tazón.
+    uses:
+      - pavo
+      - nueces
+      - pasas
+      - apio
+      - cebolla
+      - zanahoria
+      - perejil
+      - manzana
+  - text: Agregue la mayonesa y el vinagre, y mezcle con suavidad.
+    uses:
+      - mayonesa
+      - vinagre
+  - text: Déjela enfriar en la nevera antes de servir.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-pavo/
+  retrievedAt: 2026-12-24

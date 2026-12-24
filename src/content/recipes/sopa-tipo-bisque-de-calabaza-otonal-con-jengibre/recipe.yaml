@@ -1,0 +1,106 @@
+title: Sopa tipo 'bisque' de calabaza otoñal con jengibre
+summary: Crema suave de calabaza con pera, jengibre y un poco de yogur.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de crema de calabaza anaranjada con una cucharada de yogur encima.
+  source: https://medlineplus.gov/images/recipe_autumnsquashbisquewithginger_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - earthy
+  - spiced
+  - sour
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - soup
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite
+    household: un chorrito
+  - id: cebolla
+    quantity: 32
+    unit: g
+    name: cebolla picada
+    household: 3 cucharadas
+  - id: calabaza
+    quantity: 90
+    unit: g
+    name: calabaza pelada y en cubitos
+    household: media taza
+  - id: pera
+    quantity: 0.25
+    unit: unit
+    name: pera pelada y en cubitos
+  - id: ajo
+    unit: to-taste
+    name: ajo machacado
+  - id: especias
+    unit: pinch
+    name: jengibre fresco picado y tomillo
+  - id: caldo
+    quantity: 95
+    unit: ml
+    name: caldo de verduras
+    household: 6 cucharadas
+  - id: agua
+    quantity: 24
+    unit: ml
+    name: agua
+    household: 1 cucharada y media
+  - id: limon
+    quantity: 1.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: yogur
+    quantity: 12
+    unit: g
+    name: yogur natural descremado
+    household: 1 cucharada
+steps:
+  - text: Caliente el aceite a fuego medio en una olla. Agregue la cebolla y cocínela, revolviendo, hasta que esté tierna.
+    minutes: 4
+    uses:
+      - aceite
+      - cebolla
+  - text: Añada la calabaza, la pera, el ajo, el jengibre y el tomillo. Revuelva y cocine un minuto.
+    minutes: 1
+    uses:
+      - calabaza
+      - pera
+      - ajo
+      - especias
+  - text: Añada el caldo y el agua. Caliente hasta que hierva.
+    uses:
+      - caldo
+      - agua
+  - text: Baje el fuego, tape la olla y cocine hasta que la calabaza esté tierna.
+    minutes: 40
+  - text: Haga puré con el contenido de la olla. Si usa licuadora, siga las instrucciones del fabricante para licuar líquidos calientes.
+  - text: Devuelva el puré a la olla y caliéntelo. Añada el jugo de limón y mezcle. Decore con el yogur.
+    uses:
+      - limon
+      - yogur
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-tipo-bisque-de-calabaza-otonal-con-jengibre/
+  retrievedAt: 2026-12-24

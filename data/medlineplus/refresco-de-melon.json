@@ -1,0 +1,30 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 33,
+  "cookMinutes": 0,
+  "description": "¡Baje la temperatura con este rico refresco de melón! Con apenas tres ingredientes: melón (o puede probar con melón dulce o sandía), yogur y jugo de naranja, solo toma 10 minutos prepararlo.",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_meloncooler_fb.jpg",
+  "ingredients": [
+    "2 tazas de melón cortado en cubitos",
+    "1 taza de yogur de limón bajo en grasa",
+    "1 taza de jugo de naranja"
+  ],
+  "instructions": [
+    "Licue todos los ingredientes hasta que no queden grumos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "cc74a662829fe275c6f27d4b8ab1013e924940e28958f2b1310a59f812c9cf50",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 3,
+  "slug": "refresco-de-melon",
+  "title": "Refresco de melón",
+  "url": "https://medlineplus.gov/spanish/recetas/refresco-de-melon/"
+}

@@ -1,0 +1,101 @@
+title: Ensalada de repollo y ramen
+summary: Repollo, brócoli y zanahoria con fideos crocantes y un aderezo agridulce.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de repollo rallado con brócoli, zanahoria y trocitos de fideos crudos.
+  source: https://medlineplus.gov/images/recipe_ramencabbagesalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - sweet
+  - sour
+  - umami
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - low-carb
+ingredients:
+  - id: repollo
+    quantity: 44
+    unit: g
+    name: repollo
+    household: dos tercios de taza
+    preparation: rallado
+  - id: brocoli
+    quantity: 22
+    unit: g
+    name: brócoli
+    household: un cuarto de taza
+    preparation: picado
+  - id: zanahoria
+    quantity: 14
+    unit: g
+    name: zanahoria
+    household: 2 cucharadas
+    preparation: rallada
+  - id: cebollin
+    quantity: 6
+    unit: g
+    name: cebollín
+    household: 2 cucharaditas
+    preparation: picado
+  - id: fideos
+    quantity: 11
+    unit: g
+    name: fideos instantáneos de pollo
+    household: 2 cucharadas
+    preparation: quebrados
+  - id: sazonador
+    quantity: 1
+    unit: g
+    name: sobre de sazonador de los fideos
+    household: un poquito
+  - id: vinagre
+    quantity: 5.5
+    unit: ml
+    name: vinagre
+    household: 1 cucharadita
+  - id: azucar
+    quantity: 1.5
+    unit: g
+    name: azúcar
+    household: un cuarto de cucharadita
+  - id: aceite
+    quantity: 4
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+steps:
+  - text: En un tazón, mezcle el repollo, el brócoli, la zanahoria, el cebollín y los fideos crudos.
+    uses:
+      - repollo
+      - brocoli
+      - zanahoria
+      - cebollin
+      - fideos
+  - text: En un frasco con tapa, agite el sazonador, el vinagre, el azúcar y el aceite.
+    uses:
+      - sazonador
+      - vinagre
+      - azucar
+      - aceite
+  - text: Vierta el aderezo sobre la ensalada, revuelva y guárdela en la nevera hasta servir.
+notes:
+  - type: important
+    text: El sobre de sazonador trae mucha sal. Use solo un poquito.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-repollo-y-ramen/
+  retrievedAt: 2026-12-24

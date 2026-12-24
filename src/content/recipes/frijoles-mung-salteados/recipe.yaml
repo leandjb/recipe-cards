@@ -1,0 +1,119 @@
+title: Fríjoles mung salteados
+summary: Un guiso de fríjol mung con cerdo, camarones, tomate y espinaca.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de guiso de fríjol mung con camarones, trocitos de cerdo y espinaca.
+  source: https://medlineplus.gov/images/recipe_sauteedmungbeans_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - sour
+  - earthy
+times:
+  prepMinutes: 20
+  cookMinutes: 60
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+  - soup
+diets:
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite de maíz
+    household: media cucharadita
+  - id: ajo
+    quantity: 1.5
+    unit: g
+    name: ajo
+    household: un cuarto de diente
+    preparation: machacado
+  - id: cebolla
+    quantity: 20
+    unit: g
+    name: cebolla blanca
+    household: 2 cucharadas
+    preparation: picada
+  - id: tomate
+    quantity: 22
+    unit: g
+    name: tomate
+    household: 2 cucharadas
+    preparation: picado
+  - id: cerdo
+    quantity: 14
+    unit: g
+    name: carne magra de cerdo
+    household: 1 cucharada y media
+    preparation: en trozos pequeños
+  - id: agua
+    quantity: 120
+    unit: ml
+    name: agua
+    household: media taza
+  - id: frijoles
+    quantity: 88
+    unit: g
+    name: fríjol mung cocido
+    household: un tercio de taza largo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta negra molida
+  - id: camarones
+    quantity: 18
+    unit: g
+    name: camarones pelados
+    household: 2 cucharadas
+  - id: espinaca
+    quantity: 24
+    unit: g
+    name: espinaca congelada
+    household: 2 cucharadas
+steps:
+  - text: Caliente el aceite en un sartén y saltee el ajo hasta que esté apenas dorado.
+    uses:
+      - aceite
+      - ajo
+  - text: Agregue la cebolla y el tomate, y saltee hasta que la piel del tomate empiece a arrugarse.
+    uses:
+      - cebolla
+      - tomate
+  - text: Agregue el cerdo y saltee hasta que dore un poco.
+    uses:
+      - cerdo
+  - text: Agregue el agua y cocine a fuego lento.
+    minutes: 15
+    uses:
+      - agua
+  - text: Agregue el fríjol mung y siga cocinando a fuego lento.
+    minutes: 15
+    uses:
+      - frijoles
+  - text: Sazone con sal y pimienta. Agregue los camarones y la espinaca, y cocine hasta que los camarones estén rosados.
+    minutes: 4
+    uses:
+      - sal
+      - pimienta
+      - camarones
+      - espinaca
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón después de tocar carne y camarones crudos.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/frijoles-mung-salteados/
+  retrievedAt: 2026-12-24

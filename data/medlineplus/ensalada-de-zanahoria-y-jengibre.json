@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 19,
+  "cookMinutes": 0,
+  "description": "Esta ensalada brillante, colorida y crujiente con zanahoria y jengibre es una comida ligera y saludable perfecta para cualquier ocasión.",
+  "diets": [
+    "vegetarian",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_carrotgingersalad_fb.jpg",
+  "ingredients": [
+    "2 tazas de zanahorias ralladas (unas 4 zanahorias medianas)",
+    "1/4 taza de pimiento morrón verde o rojo finamente picado",
+    "1/4 taza de pasas o arándanos secos",
+    "1/4 taza de nueces de la india (castañas de cajú) o de semillas de girasol sin sal",
+    "1/4 taza de jugo de naranja (el jugo de 1/2 naranja)",
+    "1 cucharada de aceite vegetal o de oliva",
+    "1 cucharada de salsa de soja baja en sodio",
+    "1/8 cucharadita de jengibre molido",
+    "1/8 cucharadita de ajo en polvo",
+    "1 cucharadita de miel o azúcar"
+  ],
+  "instructions": [
+    "Mezcle las zanahorias, el pimiento morrón, las pasas y las semillas de girasol en una fuente.",
+    "Mezcle el jugo de naranja, el aceite vegetal, la salsa de soja, el jengibre molido, el ajo en polvo y la miel o el azúcar en un frasco. Tape y sacuda el frasco para mezclar bien todo.",
+    "Agregue el aderezo asiático para ensaladas o su aderezo preferido. Revuelva y mezcle bien.",
+    "Refrigere algunas horas para que los sabores se mezclen.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side",
+    "salad"
+  ],
+  "photoSha256": "c60b578053ca991e842d55fb5469defc399dadd811aa19d35b35bd74af86046a",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "ensalada-de-zanahoria-y-jengibre",
+  "title": "Ensalada de zanahoria y jengibre",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-zanahoria-y-jengibre/"
+}

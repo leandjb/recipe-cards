@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 45,
+  "description": "Este de pollo con pimienta dulce al horno es fácil de preparar y está lleno de sabores frescos. Ase la carne y las verduras en una bandeja para hornear para una cena deliciosa y sabrosa.",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_chickenpepperbake_fb.jpg",
+  "ingredients": [
+    "1 libra (cerca de 500 gramos) de pechuga de pollo sin hueso",
+    "2 pimientos dulces rojos o verdes",
+    "3 tazas de papas pequeñas",
+    "2 cucharadas de aceite vegetal",
+    "1 cucharadita de condimento tipo cajún",
+    "1 cucharadita de hierbas italianas secas",
+    "Sal y pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Corte el pollo, los pimientos dulces y las papas en trozos del tamaño de un bocado.",
+    "Coloque el pollo y las verduras en un recipiente grande. Rocíe con aceite, condimento tipo cajún, hierbas italianas, sal y pimienta. Revuelva para cubrir bien todo.",
+    "Coloque el pollo y las verduras en una bandeja de metal para hornear. Hornee a 425 °F por 35 a 45 minutos o hasta que las papas estén blandas y el pollo ya no esté rosado. Revuelva de vez en cuando mientras hornea.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "02c5b09757576ca686b5e0fab7372e544dd412d7977abca1d5e569d1e5f79c3a",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "pollo-con-pimiento-dulce-al-horno",
+  "title": "Pollo con pimiento dulce al horno",
+  "url": "https://medlineplus.gov/spanish/recetas/pollo-con-pimiento-dulce-al-horno/"
+}

@@ -1,0 +1,136 @@
+title: Pupusas Revueltas
+summary: Dos tortitas de masa de maíz rellenas de pollo y queso, con curtido de repollo.
+photo:
+  file: ./photo.jpg
+  alt: Pupusas doradas de maíz, rellenas de pollo y queso, con curtido de repollo al lado.
+  source: https://medlineplus.gov/images/recipe_pupusasrevueltas_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 4
+flavors:
+  - salty
+  - umami
+  - sour
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - sauteed
+  - griddled
+  - boiled
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+ingredients:
+  - id: pollo
+    quantity: 38
+    unit: g
+    name: pechuga de pollo molida
+    household: 3 cucharadas
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 10
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: pimenton
+    quantity: 0.25
+    unit: unit
+    name: pimentón verde picado
+  - id: tomate
+    quantity: 0.25
+    unit: unit
+    name: tomate pequeño picado
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: masa
+    quantity: 62
+    unit: g
+    name: harina de maíz para masa
+    household: media taza
+  - id: agua
+    quantity: 120
+    unit: ml
+    name: agua
+    household: media taza
+  - id: queso
+    quantity: 19
+    unit: g
+    name: queso mozzarella bajo en grasa rallado
+    household: 3 cucharadas
+  - id: repollo
+    quantity: 65
+    unit: g
+    name: repollo picado para el curtido
+    household: 1 taza
+  - id: zanahoria
+    quantity: 0.25
+    unit: unit
+    name: zanahoria pequeña rallada
+  - id: cebolla-curtido
+    quantity: 0.25
+    unit: unit
+    name: cebolla pequeña en rodajas
+  - id: oregano
+    unit: pinch
+    name: orégano y azúcar morena
+  - id: vinagre
+    quantity: 5
+    unit: ml
+    name: vinagre
+    household: 1 cucharadita
+steps:
+  - text: Caliente el aceite en una sartén antiadherente. Saltee el pollo hasta que se ponga blanco, revolviendo sin parar.
+    minutes: 5
+    uses:
+      - aceite
+      - pollo
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Agregue la cebolla, el ajo, el pimentón, el tomate y la sal. Cocine a fuego medio hasta que esté cocido. Déjelo enfriar en la nevera.
+    minutes: 8
+    uses:
+      - cebolla
+      - ajo
+      - pimenton
+      - tomate
+      - sal
+  - text: Para el curtido, sumerja el repollo en agua hirviendo un minuto y escúrralo. Mézclelo con la zanahoria, la cebolla, el orégano, el vinagre y un poco de agua.
+    minutes: 1
+    uses:
+      - repollo
+      - zanahoria
+      - cebolla-curtido
+      - oregano
+      - vinagre
+  - text: Refrigere el curtido al menos 2 horas antes de servir.
+    minutes: 120
+  - text: Ponga la harina de maíz en un tazón y agregue el agua poco a poco hasta formar una masa firme, como para una tortilla.
+    uses:
+      - masa
+      - agua
+  - text: Cuando el pollo se enfríe, mézclelo con el queso.
+    uses:
+      - queso
+  - text: Divida la masa en 2 bollos. Presione un hueco en cada uno con el pulgar. Ponga una cucharada del relleno y doble la masa para cubrirlo.
+  - text: Aplane cada bollo con las palmas hasta formar una tortilla gruesa.
+  - text: Cocine las pupusas en una sartén de hierro muy caliente, por cada lado, hasta que estén doradas. Sírvalas calientes con el curtido.
+    minutes: 8
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/pupusas-revueltas/
+  retrievedAt: 2026-12-24

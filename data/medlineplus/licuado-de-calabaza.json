@@ -1,0 +1,32 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 38,
+  "cookMinutes": 0,
+  "description": "¡No es necesario que sea el otoño para disfrutar de esta rico licuado de calabaza! Agregue granola si le gusta crujiente o úselo como salsa para la fruta.",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_pumpkinsmoothieinacup_fb.jpg",
+  "ingredients": [
+    "2/3 taza de yogurt con sabor a vainilla, bajo en grasa o 1 frasco de 6 onzas",
+    "1/4 taza de calabaza tipo 'pumpkin' enlatada",
+    "2 cucharaditas de azúcar morena",
+    "1/4 cucharadita de canela",
+    "1/8 cucharadita de nuez moscada (opcional)"
+  ],
+  "instructions": [
+    "Revuelva todos los ingredientes juntos en un tazón. Sirva.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "f57225d0cef0c862d27aeab67fe79778aea8c7a42076d21a2dfcf8a8c846fd08",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "licuado-de-calabaza",
+  "title": "Licuado de calabaza",
+  "url": "https://medlineplus.gov/spanish/recetas/licuado-de-calabaza/"
+}

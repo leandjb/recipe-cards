@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 25,
+  "cookMinutes": 15,
+  "description": "¿Buscas una forma de usar plátanos maduros? Estas galletas de plátano y avena solo tienen cinco ingredientes y pueden estar listas en menos de 30 minutos. ¡Pruébalas!",
+  "diets": [
+    "dairy-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bananaoatmealcookies_fb.jpg",
+  "ingredients": [
+    "2 plátanos bien maduros",
+    "1 taza de avena (instantánea o tradicional)",
+    "1/2 cucharadita de canela molida",
+    "1/2 cucharadita de vainilla",
+    "1/4 taza de pasas"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350° F.",
+    "En un tazón mediano, machuque los plátanos con un tenedor hasta que estén mayormente suaves.",
+    "Añada la avena, la canela, la vainilla y las pasas. Mezcle bien.",
+    "Coloque cucharadas de la masa en una bandeja para hornear ligeramente rociada o engrasada con aceite. Use el reverso de la cuchara o la parte inferior de un vaso para aplanar cada galleta.",
+    "Hornee las galletas de 10 a 15 minutos. Sáquelas del horno y déjelas enfriar antes de servir."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "65e86f68e0fc45a059a4f0f485ccbcd9bae960b8a14167de88527ad56e4c3b11",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "galletas-de-platano-y-avena",
+  "title": "Galletas de plátano y avena",
+  "url": "https://medlineplus.gov/spanish/recetas/galletas-de-platano-y-avena/"
+}

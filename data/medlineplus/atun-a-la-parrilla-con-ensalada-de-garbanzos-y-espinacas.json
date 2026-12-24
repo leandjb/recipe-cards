@@ -1,0 +1,41 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 15,
+  "cookMinutes": 20,
+  "description": "El atún es un pescado delicioso y fácil de cocinar.",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_grilledtuna_fb.jpg",
+  "ingredients": [
+    "1 cucharada de aceite de oliva o canola",
+    "11 cucharada de ajo picado (unos 2 o 3 dientes)",
+    "2 cucharadas de jugo de limón",
+    "11 cucharada de orégano fresco picado (o 1 cucharadita de orégano seco)",
+    "1 filete de atún de 12 oz, cortado en 4 porciones (3 oz cada uno)",
+    "1/2 lata (15 y 1/2 oz) de garbanzos bajos en sodio escurridos y enjuagados",
+    "1/2 bolsa (10 oz) de hojas de espinacas lavadas y secas",
+    "1 cucharada de jugo de limón",
+    "11 tomate mediano cortado en mitades",
+    "1/8 cucharadita de sal",
+    "1/8 cucharadita de pimienta negra molida"
+  ],
+  "instructions": [
+    "Precaliente a alta temperatura su parrilla o el asador del horno (con la bandeja a 3 pulgadas de la fuente de calor).",
+    "Combine el aceite, ajo, jugo de limón y orégano, y espárzalo sobre los filetes de atún. Marínelos durante 5 a 10 minutos.",
+    "Mientras tanto, combine todos los ingredientes de la ensalada (puede prepararse con hasta 2 horas de anticipación y luego refrigerarse).",
+    "Ase a la parrilla o al horno el atún a fuego alto durante 3 a 4 minutos por cada lado hasta que la carne esté opaca y se separe fácilmente con un tenedor (a una temperatura interna mínima de 145 °F).",
+    "Sirva un filete de atún con 1 taza de ensalada mixta."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "192107dca99d7834decf7056132869b487c154062deefc110895f773527f6961",
+  "prepMinutes": 25,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "atun-a-la-parrilla-con-ensalada-de-garbanzos-y-espinacas",
+  "title": "Atún a la parrilla con ensalada de garbanzos y espinacas",
+  "url": "https://medlineplus.gov/spanish/recetas/atun-a-la-parrilla-con-ensalada-de-garbanzos-y-espinacas/"
+}

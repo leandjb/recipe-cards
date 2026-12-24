@@ -1,0 +1,56 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+// TV-style caption bar: an accent band, a label area and an optional actions area.
+type Props = HTMLAttributes<'div'>;
+
+const { class: className, ...attributes } = Astro.props;
+const hasActions = Astro.slots.has('actions');
+---
+
+<div class:list={['lower-third', className]} {...attributes}>
+  <span class="lower-third__band" aria-hidden="true"></span>
+  <div class="lower-third__label">
+    <slot />
+  </div>
+  {hasActions && (
+    <div class="lower-third__actions">
+      <slot name="actions" />
+    </div>
+  )}
+</div>
+
+<style>
+  .lower-third {
+    display: grid;
+    grid-template-columns: var(--size-lower-third-band) minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--space-m);
+    padding-inline-end: var(--space-m);
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border-radius: var(--radius-control);
+  }
+
+  .lower-third__band {
+    align-self: stretch;
+    background-color: var(--color-accent);
+    border-start-start-radius: inherit;
+    border-end-start-radius: inherit;
+  }
+
+  .lower-third__label {
+    padding-block: var(--space-s);
+    font-family: var(--font-display);
+    font-size: var(--font-size-1);
+    font-weight: var(--font-weight-display);
+    line-height: var(--font-line-height-heading);
+  }
+
+  .lower-third__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs);
+    padding-block: var(--space-xs);
+  }
+</style>

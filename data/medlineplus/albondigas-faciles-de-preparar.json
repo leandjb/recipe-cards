@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 19,
+  "cookMinutes": 60,
+  "description": "Estas fáciles albóndigas toman sólo 10 minutos para preparar. Hechas con carne de res molida y arroz blanco o integral, son excelentes para combinarse con espagueti o como entrada.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_easymeatballs_fb.jpg",
+  "ingredients": [
+    "1 libra de carne molida magra (15% de grasa)",
+    "1/2 taza de arroz blanco o integral, sin cocer",
+    "2/3 taza de leche 1% o sin grasa",
+    "1 huevo, ligeramente batido",
+    "1/2 taza de cebolla picada (1/2 cebolla picada)",
+    "1/2 taza de zanahoria rallada",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1 lata (10.5 onzas) de leche condensada (pruebe de tomate, crema de champiñones o diferentes sabores)",
+    "3/4 taza de leche 1% o sin grasa"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Precaliente el horno a 350 °F. Unte una bandeja para hornear de 9x13 pulgadas con aceite líquido o en espray.",
+    "Combine la carne, el arroz, la leche, el huevo, la cebolla, la zanahoria, sal y pimienta. Utilice una cuchara para formar las 24 albóndigas y colóquelas en la bandeja para hornear.",
+    "En un tazón aparte, combine la sopa con la leche para hacer la salsa. Mezcle bien. Ponga la salsa sobre las albóndigas.",
+    "Cubra completamente la bandeja con aluminio. Hornee por 1 hora.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "854f7d0944e426e12ce7d26772ef0b90a40f52304e6e5e62a06eb8e1efdd9c59",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "albondigas-faciles-de-preparar",
+  "title": "Albóndigas fáciles de preparar",
+  "url": "https://medlineplus.gov/spanish/recetas/albondigas-faciles-de-preparar/"
+}

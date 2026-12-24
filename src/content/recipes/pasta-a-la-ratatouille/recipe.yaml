@@ -1,0 +1,99 @@
+title: Pasta a la ratatouille
+summary: Pasta con calabacín, berenjena, pimentón y tomate salteados, cubierta con queso.
+photo:
+  file: ./photo.jpg
+  alt: Plato de pasta con cubos de berenjena, calabacín, pimentón y tomate, con queso rallado.
+  source: https://medlineplus.gov/images/recipe_pastaratatouille_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - herbal
+  - earthy
+times:
+  prepMinutes: 20
+  cookMinutes: 30
+methods:
+  - boiled
+  - sauteed
+mealTypes:
+  - lunch
+  - dinner
+diets: []
+ingredients:
+  - id: pasta
+    quantity: 25
+    unit: g
+    name: pasta seca
+    household: un puñado
+  - id: aceite
+    quantity: 3.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 9
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: pimenton
+    quantity: 0.25
+    unit: unit
+    name: pimentón verde picado
+  - id: calabacin
+    quantity: 0.25
+    unit: unit
+    name: calabacín pequeño en cubos
+  - id: berenjena
+    quantity: 0.25
+    unit: unit
+    name: berenjena pequeña en cubos
+  - id: tomate
+    quantity: 0.25
+    unit: unit
+    name: tomate mediano en cubos
+  - id: condimentos
+    unit: pinch
+    name: sal, pimienta y albahaca
+  - id: queso
+    quantity: 12
+    unit: g
+    name: queso rallado
+    household: 2 cucharadas
+steps:
+  - text: Cocine la pasta en agua hirviendo según el paquete. Escúrrala y déjela a un lado.
+    uses:
+      - pasta
+  - text: Caliente el aceite en una sartén a fuego medio. Agregue la cebolla y el ajo y cocine hasta que ablanden.
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+  - text: Agregue el pimentón, el calabacín y la berenjena. Cocine hasta que ablanden.
+    minutes: 10
+    uses:
+      - pimenton
+      - calabacin
+      - berenjena
+  - text: Añada el tomate y los condimentos. Cocine hasta que se caliente bien.
+    minutes: 3
+    uses:
+      - tomate
+      - condimentos
+  - text: Sirva sobre la pasta y espolvoree el queso.
+    uses:
+      - queso
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pasta-a-la-ratatouille/
+  retrievedAt: 2026-12-24

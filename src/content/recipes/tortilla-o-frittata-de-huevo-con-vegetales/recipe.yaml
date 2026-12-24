@@ -1,0 +1,80 @@
+title: Tortilla o 'frittata' de huevo con vegetales
+summary: Tortilla gruesa de huevo con cebolla, verduras y tomate, cocinada en sartén.
+photo:
+  file: ./photo.jpg
+  alt: Tortilla de huevo en una sartén con verduras mixtas y rodajas de tomate encima.
+  source: https://medlineplus.gov/images/recipe_veggieskilleteggs_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - earthy
+times:
+  prepMinutes: 5
+  cookMinutes: 5
+methods:
+  - sauteed
+mealTypes:
+  - breakfast
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: huevo
+    quantity: 1
+    unit: unit
+    name: huevo
+  - id: condimentos
+    unit: pinch
+    name: pimienta y orégano o albahaca
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite
+    household: media cucharadita
+  - id: cebolla
+    quantity: 18
+    unit: g
+    name: cebolla picada
+    household: 2 cucharadas
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: verduras
+    quantity: 33
+    unit: g
+    name: habichuelas, calabacín, arvejas, maíz, brócoli o champiñones
+    household: un cuarto de taza
+  - id: tomate
+    quantity: 0.25
+    unit: unit
+    name: tomate mediano en tajadas
+steps:
+  - text: Bata el huevo con la pimienta y el orégano en un recipiente.
+    uses:
+      - huevo
+      - condimentos
+  - text: Caliente el aceite en una sartén. Agregue la cebolla, el ajo y las verduras y cocínelos a fuego medio hasta que estén tiernos.
+    minutes: 5
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+      - verduras
+  - text: Vierta el huevo sobre las verduras. Con una espátula, levante los bordes para que la mezcla fluya hacia el fondo de la sartén.
+  - text: Cocine hasta que el huevo esté a su gusto. Ponga encima las tajadas de tomate. Sirva caliente.
+    minutes: 6
+    uses:
+      - tomate
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tortilla-o-frittata-de-huevo-con-vegetales/
+  retrievedAt: 2026-12-24

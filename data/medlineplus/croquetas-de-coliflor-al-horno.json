@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 8,
+  "cookMinutes": 20,
+  "description": "No necesita papas para hacer croquetitas. Pruebe esta receta de croquetas de coliflor al horno para una versión saludable de un bocadillo favorito de los niños.",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedcauliflowertots_fb.jpg",
+  "ingredients": [
+    "2 tazas de coliflor rallada (cerca de la mitad de una cabeza mediana)",
+    "1 huevo",
+    "3 cucharadas de harina",
+    "1/4 taza de queso cheddar bajo en grasa, rallado",
+    "1/4 cucharadita de sal"
+  ],
+  "instructions": [
+    "Precaliente el horno a 400 °F. Coloque sobre la bandeja para hornear papel pergamino o papel de aluminio.",
+    "Ralle la coliflor en los hoyos más grandes de un rallador.",
+    "En un tazón mediano, combine la coliflor, el huevo, la harina, el queso, y la sal. Mezcle bien.",
+    "Presione la mezcla para poder preparar unas 15 bolitas o cilindros. Colóquelos en la bandeja para hornear con suficiente espacio entre cada bola o cilindro.",
+    "Hornee por 20 minutos o hasta que estén cocidas. Para croquetas más crujientes, déjelo en el horno por 2 minutos más. Ponga atención para evitar que se queme.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "snack",
+    "side"
+  ],
+  "photoSha256": "c058ae196d5a6f7972c99bebcb05ab435f517ef10a7f3a0647a6b4b92df3c3c7",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 3,
+  "slug": "croquetas-de-coliflor-al-horno",
+  "title": "Croquetas de coliflor al horno",
+  "url": "https://medlineplus.gov/spanish/recetas/croquetas-de-coliflor-al-horno/"
+}

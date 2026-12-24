@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 26,
+  "cookMinutes": 45,
+  "description": "Esta ensalada de fiesta de cebada es baja en sodio y tiene mucho sabor. Combina la cebada con pasas, mandarinas, cebolla verde en una salsa de vinagre.",
+  "diets": [
+    "vegetarian",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_fiestabarleysalad_fb.jpg",
+  "ingredients": [
+    "1 taza de cebada sin cocer",
+    "3 tazas de agua",
+    "1/4 taza de pasas u otra fruta seca",
+    "1 taza de chicharos congelados u otra verdura (fresca, congelada o enlatada y escurrida)",
+    "3 tazas de lechuga picada",
+    "1 lata (15 onzas) de mandarinas, escurridas",
+    "1/2 taza de cebolla verde en rodajas (pruebe cualquier tipo de cebolla)",
+    "1 cucharada de vinagre (de arroz o cualquier otro)",
+    "3 cucharadas de aceite vegetal"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Coloque la cebada en agua en una olla mediana (de 2 a 3 cuartos). Deje que hierva y luego reduzca la temperatura a fuego bajo. Cubra la olla y deje que se cocine hasta que la cebada esté tierna, de 45 a 60 minutos.",
+    "Enjuague la cebada cocinada en agua fría por poco tiempo. Escurra y coloque en un tazón grande.",
+    "Agregue los ingredientes restantes y mezcle bien.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "side",
+    "salad"
+  ],
+  "photoSha256": "9a5e4b8cffb9bb374069575dba0ea2d27ab963a11db50bafd228e16b320a46ec",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 9,
+  "slug": "ensalada-fiesta-de-cebada",
+  "title": "Ensalada fiesta de cebada",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-fiesta-de-cebada/"
+}

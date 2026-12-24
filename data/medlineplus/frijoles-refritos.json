@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 10,
+  "description": "Estos frijoles refritos están hechos con sólo cinco ingredientes y son más sanos que los que se compran en la tienda. Sirva como acompañamiento, dip o para relleno.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_refriedbeans_fb.jpg",
+  "ingredients": [
+    "1 1/4 taza o 1 lata (15 a 16 onzas) de frijoles cocidos (pinto o de otro tipo)",
+    "1 cucharada de aceite vegetal",
+    "2 cucharadas de cebolla picada",
+    "1 diente de ajo finamente picado o 1/4 cucharada de ajo en polvo",
+    "1/4 cucharadita de comino (o 1/2 cucharadita de chile en polvo)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Escurra los frijoles y conserve el líquido aparte. Si utiliza frijoles enlatados, enjuáguelos para reducir el sodio.",
+    "Caliente el aceite en un sartén a fuego medio. Agregue cebolla y ajo. Sofría la cebolla hasta que esté tierna.",
+    "Machaque los frijoles y el comino en la mezcla de la cebolla en el sartén. Utilice un machacador de papas o el reverso de una cuchara.",
+    "Agregue el líquido de reserva o agua (1 cucharada o más) hasta que la mezcla tenga la textura que desea.",
+    "Cocine y revuelva hasta que esté caliente, de 3 a 5 minutos.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "de23d0d1871b9eb6fef2ce0c6497b88d4b24d392f19b4cf39165ee0e873c5636",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 5,
+  "slug": "frijoles-refritos",
+  "title": "Frijoles refritos",
+  "url": "https://medlineplus.gov/spanish/recetas/frijoles-refritos/"
+}

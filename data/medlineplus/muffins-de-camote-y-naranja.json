@@ -1,0 +1,48 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 20,
+  "description": "Pruebe estos muffins de camote y naranja aprobados por los niños. Ideales para un desayuno, postre o merienda saludable.",
+  "diets": [
+    "vegetarian",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_sweetpotatoandorangemuffins_fb.jpg",
+  "ingredients": [
+    "2/3 taza de harina",
+    "2/3 taza de harina de trigo integral",
+    "1 1/2 cucharaditas de polvos de hornear",
+    "1 1/4 cucharaditas de bicarbonato de sodio",
+    "3/4 cucharadita de canela en polvo",
+    "1/4 cucharadita de nuez moscada en polvo",
+    "3/4 taza de camotes machacados (cocidos o enlatados y escurridos)",
+    "1/3 taza de azúcar morena",
+    "1 huevo",
+    "1/3 taza de jugo de naranja",
+    "1/4 taza zanahoria rallada",
+    "3/4 cucharadita de vainilla"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 400 °F. Engrase ligeramente 12 moldes individuales para muffins.",
+    "En un tazón mediano, combine las harinas, el polvo de hornear, el bicarbonato de sodio, la canela y la nuez moscada. Mezcle bien.",
+    "En un recipiente aparte, agregue el puré de camote, la azúcar morena, el huevo, el jugo de naranja, la zanahoria y la vainilla. Mezcle bien.",
+    "Añada los ingredientes secos a los ingredientes líquidos. Revuelva suavemente hasta que la harina esté algo húmeda.",
+    "En el molde preparado, llene cada molde de masa a 3/4 de su capacidad. Hornéelos por 20 minutos hasta que los panes se doren y recuperen su forma después de ligeramente tocar la superficie en el centro.",
+    "Deje enfriar por 5 minutos y afloje alrededor del borde de cada panecillo para retirarlos de los moldes.",
+    "Deje enfriar completamente y guarde en un recipiente hermético a temperatura ambiente."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "snack",
+    "dessert",
+    "bread"
+  ],
+  "photoSha256": "698c4b133778febc444726a8df27c342620941aff4b4936f10b4ef629bfcc656",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "muffins-de-camote-y-naranja",
+  "title": "Muffins de camote y naranja",
+  "url": "https://medlineplus.gov/spanish/recetas/muffins-de-camote-y-naranja/"
+}

@@ -1,0 +1,95 @@
+---
+import { getCollection } from 'astro:content';
+import PageLayout from '../layouts/PageLayout.astro';
+import RecipeCard from '../components/catalog/RecipeCard.astro';
+import CatalogFilters from '../components/catalog/CatalogFilters.astro';
+import { copy } from '../lib/copy/es-co';
+import { buildFilterIndex } from '../lib/filters/index';
+
+const entries = await getCollection('recipes');
+const recipes = [...entries].sort((a, b) =>
+  a.data.title.localeCompare(b.data.title, 'es', { sensitivity: 'base' }),
+);
+const filterIndex = buildFilterIndex(
+  recipes.map((entry) => ({
+    slug: entry.id,
+    title: entry.data.title,
+    mealTypes: entry.data.mealTypes,
+    diets: entry.data.diets,
+    flavors: entry.data.flavors,
+    difficulty: entry.data.difficulty,
+    methods: entry.data.methods,
+    alternatives: entry.data.alternatives ?? [],
+  })),
+);
+const indexJson = JSON.stringify(filterIndex);
+---
+
+<PageLayout>
+  <section class="catalog">
+    <header class="catalog__heading">
+      <h1>{copy.catalog.title}</h1>
+      <p>{copy.catalog.lead}</p>
+    </header>
+
+    <div class="catalog__layout">
+      <aside class="catalog__filters">
+        <CatalogFilters indexJson={indexJson} total={recipes.length} />
+      </aside>
+      <ul class="catalog__results" aria-label={copy.catalog.title}>
+        {recipes.map((entry, index) => (
+          <li data-result-slug={entry.id}>
+            <RecipeCard recipe={entry.data} slug={entry.id} eager={index < 3} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</PageLayout>
+
+<style>
+  .catalog__heading {
+    margin-block-end: var(--space-xl);
+  }
+
+  .catalog__heading h1,
+  .catalog__heading p {
+    margin-block: 0;
+  }
+
+  .catalog__heading p {
+    margin-block-start: var(--space-s);
+  }
+
+  .catalog__layout {
+    display: grid;
+    gap: var(--space-xl);
+  }
+
+  .catalog__results {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-m);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (min-width: 64rem) {
+    .catalog__layout {
+      grid-template-columns: 20rem minmax(0, 1fr);
+      align-items: start;
+    }
+
+    .catalog__filters {
+      position: sticky;
+      inset-block-start: var(--space-m);
+    }
+  }
+</style>
+
+<script>
+  import { initCatalogFilters } from '../client/catalog-filters';
+
+  initCatalogFilters(document);
+</script>

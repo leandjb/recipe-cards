@@ -1,0 +1,94 @@
+title: Postre crujiente de invierno
+summary: Manzana y arándanos horneados bajo una cubierta crujiente de avena y canela.
+photo:
+  file: ./photo.jpg
+  alt: Postre de manzana y arándanos burbujeante bajo una cubierta dorada de avena.
+  source: https://medlineplus.gov/images/recipe_wintercrisp_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 50
+methods:
+  - oven-baked
+mealTypes:
+  - dessert
+diets: []
+ingredients:
+  - id: azucar
+    quantity: 17
+    unit: g
+    name: azúcar
+    household: 1 cucharada y media
+  - id: harina
+    quantity: 4
+    unit: g
+    name: harina de trigo
+    household: 1 cucharadita colmada
+  - id: limon
+    unit: pinch
+    name: cáscara rallada y jugo de limón
+  - id: manzana
+    quantity: 105
+    unit: g
+    name: manzana con cáscara en rodajas
+    household: 1 manzana pequeña
+  - id: arandanos
+    quantity: 25
+    unit: g
+    name: arándanos
+    household: 2 cucharadas
+  - id: avena
+    quantity: 10
+    unit: g
+    name: avena en hojuelas
+    household: 1 cucharada colmada
+  - id: azucar-morena
+    quantity: 12
+    unit: g
+    name: azúcar morena
+    household: 1 cucharada
+  - id: harina-integral
+    quantity: 5
+    unit: g
+    name: harina de trigo integral
+    household: 1 cucharada
+  - id: canela
+    unit: pinch
+    name: canela molida
+  - id: margarina
+    quantity: 2.5
+    unit: g
+    name: margarina derretida
+    household: media cucharadita
+steps:
+  - text: Caliente el horno a 190 °C.
+  - text: Para el relleno, mezcle en un tazón el azúcar, la harina y la cáscara de limón. Agregue el jugo, la manzana y los arándanos. Revuelva y pase todo a un molde individual.
+    uses:
+      - azucar
+      - harina
+      - limon
+      - manzana
+      - arandanos
+  - text: Para la cobertura, mezcle en un tazón la avena, el azúcar morena, la harina integral y la canela. Añada la margarina y revuelva.
+    uses:
+      - avena
+      - azucar-morena
+      - harina-integral
+      - canela
+      - margarina
+  - text: Espolvoree la cobertura sobre el relleno. Hornee hasta que el relleno burbujee y la cobertura esté dorada. Sirva caliente o a temperatura ambiente.
+    minutes: 25
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/postre-crujiente-de-invierno/
+  retrievedAt: 2026-12-24

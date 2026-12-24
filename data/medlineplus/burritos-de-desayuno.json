@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 23,
+  "cookMinutes": 15,
+  "description": "Esta receta llena de proteína de burritos de desayuno es una gran forma de empezar el día. También puede elegir diferentes rellenos y condimentos.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_breakfastburritos_fb.jpg",
+  "ingredients": [
+    "4 huevos",
+    "1/4 taza de leche sin grasa o del 1%",
+    "Sal, pimienta y chile en polvo al gusto",
+    "1 cucharadita de aceite vegetal",
+    "4 tortillas de harina (de 10 pulgadas de diámetro)",
+    "1 taza de frijoles refritos sin grasa",
+    "1/2 taza (2 onzas) de queso cheddar gratinado",
+    "1 tomate, picado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Mezcle los huevos, leche y condimentos en un tazón.",
+    "Caliente el aceite en un sartén sobre fuego medio (350 °F en una parrilla eléctrica).",
+    "Vierta los huevos en el sartén. Revuelva y cocine hasta que estén firmes.",
+    "Caliente las tortillas en un comal o envuélvalas en aluminio y caliente en el horno.",
+    "Caliente los frijoles refritos en un sartén aparte.",
+    "En cada tortilla, coloque 1/4 de los frijoles refritos, huevo, queso y tomate.",
+    "Enrolle el burrito, corte a la mitad y ¡disfrute!",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "7025e35e7a8ff55fbf45252ff5ec7545f096651ad891594b1c21c162737b2c19",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "burritos-de-desayuno",
+  "title": "Burritos de desayuno",
+  "url": "https://medlineplus.gov/spanish/recetas/burritos-de-desayuno/"
+}

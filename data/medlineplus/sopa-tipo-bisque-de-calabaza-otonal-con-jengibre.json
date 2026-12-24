@@ -1,0 +1,47 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 20,
+  "cookMinutes": 45,
+  "description": "Este bisque de calabaza otoñal con jengibre combina la calabaza de invierno, pera y jengibre en un puré suave y cremoso. ¡Apetitoso, calientito y lleno de vitamina C!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_autumnsquashbisquewithginger_fb.jpg",
+  "ingredients": [
+    "2 cucharaditas de aceite",
+    "2 tazas de cebolla picada",
+    "2 libras de calabaza de invierno, pelada, sin semillas y cortada en cubitos de 2 pulgadas (4 tazas llenas)",
+    "2 peras peladas, sin corazón, cortadas en cubitos o 1 lata (15 onzas) de peras cortadas en rodajas, escurridas y picadas",
+    "2 dientes de ajo, pelados y machacados",
+    "2 cucharaditas de jengibre fresco pelado y picado o 1 cucharadita de jengibre molido",
+    "1/2 cucharadita de tomillo",
+    "4 tazas de consomé de pollo o vegetales",
+    "1 taza de agua",
+    "1 cucharada de jugo de limón",
+    "1/2 taza de yogur descremado de sabor natural"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Caliente aceite a fuego medio en una olla grande.",
+    "Agregue la cebolla picada. Deje que se cocine, revolviendo constantemente por 3 o 4 minutos hasta que estén tiernas.",
+    "Añada la calabaza, peras, ajo, jengibre y tomillo. Revuelva y deje que se cocinen por 1 minuto.",
+    "Añada el caldo y el agua; caliente hasta el primer hervor.",
+    "Reduzca la temperatura a fuego lento, cubra la olla y deje reposar hasta que la calabaza esté tierna, de 35 a 45 minutos.",
+    "Haga puré el contenido de la olla (Si utiliza una licuadora, siga las instrucciones del fabricante respecto a cómo hacer puré con líquidos calientes).",
+    "Regrese el puré a la olla y caliéntelo. Añada jugo de limón y mezcle la sopa.",
+    "Decore el plato con una cucharadita de yogur.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "soup"
+  ],
+  "photoSha256": "45a0ddebc9063fc458e2ec7d8c5f24b62d585110b07ddb7a55377f00a54fb8fd",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "sopa-tipo-bisque-de-calabaza-otonal-con-jengibre",
+  "title": "Sopa tipo 'bisque' de calabaza otoñal con jengibre",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-tipo-bisque-de-calabaza-otonal-con-jengibre/"
+}

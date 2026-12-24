@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 10,
+  "cookMinutes": 45,
+  "description": "El mole es un platillo mexicano tradicional con una rica salsa de cocoa y chile. Esta receta de pollo con mole utiliza crema de cacahuate para hacer una base cremosa. ¡Fácil y deliciosa!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_chickenmole_fb.jpg",
+  "ingredients": [
+    "1 pollo entero (3 a 4 libras)",
+    "1 cebolla picada",
+    "4 dientes de ajo, picados o 1 cucharadita de ajo en polvo",
+    "5 tazas de agua, divididas",
+    "1/4 taza de chile en polvo o chile molido",
+    "1 cucharadita de orégano",
+    "1 cucharada de cacao en polvo sin azúcar (100% cacao)",
+    "1/2 taza de harina blanca",
+    "1/2 cucharadita de sal",
+    "1 cucharadita de pimienta",
+    "1 cucharada de crema de cacahuate"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Saque el pollo entero del paquete y quite los órganos de la cavidad. No lo enjuague; al cocinarlo matará las bacterias.",
+    "Corte el pollo en pedazos: muslos, patas, pechugas, alas y lomo. Quite la grasa y la piel de todo el pollo menos de las alas y el lomo. Guarde las alas y el lomo para hacer caldo, si lo desea. Corte las pechugas a la mitad.",
+    "Lávese las manos, la tabla para cortar y el cuchillo con agua y con jabón después de haber estado en contacto con el pollo crudo.",
+    "En una olla grande, coloque las piezas de pollo, la cebolla, el ajo y 4 1/2 tazas de agua. Deje que hierva, luego baje a temperatura a fuego bajo por 30 minutos o hasta que el pollo esté bien cocido (165 °F en un termómetro para alimentos).",
+    "Mientras se cocina el pollo, mezcle el chile en polvo, el orégano, la cocoa, la harina, el azúcar, la sal y la pimienta en un tazón mediano. Agregue el resto de la 1/2 taza de agua y mezcle hasta que esté suave. Incorpore la crema de cacahuate y coloque la mezcla a un lado.",
+    "Cuando el pollo esté cocido, saque las piezas del caldo a un tazón grande.",
+    "Agregue la mezcla de condimentos a la olla lentamente; revuelva para evitar que se hagan grumos. Deje que hierva, luego reduzca la temperatura a fuego medio bajo. Cocine por 15 minutos o más, hasta que le guste el sabor y se torne espeso. Revuelva unas cuantas veces.",
+    "Mientras se cocina la salsa, regrese las piezas de pollo a la olla, o corte o desmenuce el pollo en piezas más pequeñas y agréguelas a la olla. Cocine hasta que se haya calentado completamente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "b71a947e7a521422b46a32c2176db910046b562288ae1b2707703c8db96ba35c",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "pollo-con-mole",
+  "title": "Pollo con mole",
+  "url": "https://medlineplus.gov/spanish/recetas/pollo-con-mole/"
+}

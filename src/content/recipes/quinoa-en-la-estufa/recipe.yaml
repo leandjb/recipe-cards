@@ -1,0 +1,58 @@
+title: Quinoa en la estufa
+summary: Quinoa suelta y esponjosa, cocida en una olla con poca agua.
+photo:
+  file: ./photo.jpg
+  alt: Plato de quinoa cocida, suelta y de color beige claro, lista para servir.
+  source: https://medlineplus.gov/images/recipe_stovetopquinoa_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - earthy
+times:
+  prepMinutes: 5
+  cookMinutes: 25
+methods:
+  - boiled
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: quinoa
+    quantity: 42
+    unit: g
+    name: quinoa enjuagada
+    household: 3 cucharadas
+  - id: agua
+    quantity: 120
+    unit: ml
+    name: agua
+    household: media taza
+  - id: sal
+    unit: pinch
+    name: sal
+    preparation: opcional
+steps:
+  - text: Hierva el agua en una olla. Agregue la quinoa y la sal. Deje que vuelva a hervir.
+    uses:
+      - agua
+      - quinoa
+      - sal
+  - text: Baje el fuego, tape la olla y cocine a fuego lento.
+    minutes: 12
+  - text: Apague la estufa y déjela reposar hasta que se absorba el agua y la quinoa quede como usted la quiere.
+    minutes: 8
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/quinoa-en-la-estufa/
+  retrievedAt: 2026-12-24

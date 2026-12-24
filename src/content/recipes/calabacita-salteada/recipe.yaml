@@ -1,0 +1,72 @@
+title: Calabacín salteado
+summary: Calabacín salteado con ajo y orégano, listo en menos de diez minutos.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de calabacín salteadas y doradas con trocitos de ajo en un sartén.
+  source: https://medlineplus.gov/images/recipe_sauteedzucchini_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: calabacin
+    quantity: 0.5
+    unit: unit
+    name: calabacín mediano
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: ajo
+    quantity: 1.5
+    unit: g
+    name: ajo
+    household: un cuarto de diente
+    preparation: picado fino
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+steps:
+  - text: Lave el calabacín y córtelo en rodajas o tiras delgadas.
+    uses:
+      - calabacin
+  - text: Caliente el aceite en un sartén a fuego medio alto.
+    uses:
+      - aceite
+  - text: Agregue el ajo y el calabacín, y espolvoree la sal, la pimienta y el orégano. Revuelva de vez en cuando hasta que el calabacín esté blando.
+    minutes: 6
+    uses:
+      - ajo
+      - calabacin
+      - sal
+      - pimienta
+      - oregano
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/calabacita-salteada/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 15,
+  "cookMinutes": 15,
+  "description": "¿Calabacita, papas, zanahorias, pimientos y camote? Puede preparar estos pasteles de verduras ricos en nutrientes con cualquier verdura de temporada. ¡Prueba esta receta y agregue vegetales a su dieta!",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_gardenvegetablecakes_fb.jpg",
+  "ingredients": [
+    "1/4 taza de queso parmesano rallado",
+    "1/3 taza de harina",
+    "1/2 cucharadita de polvo de hornear",
+    "1/4 cucharadita de hojas de eneldo (dill weed)",
+    "1/4 cucharadita de sal y pimienta",
+    "4 huevos (o 1 taza de sustituto de huevo)",
+    "2 cucharadas de cebollín picado",
+    "2 cucharaditas de jugo de limón",
+    "1 diente de ajo fresco picado o 1/4 de cucharadita de ajo en polvo",
+    "1 1/2 a 2 tazas de vegetales rallados (calabacita sin pelar y bien escurrida, papa, zanahoria, pimiento morrón, apio, camote o ñame)"
+  ],
+  "instructions": [
+    "En un recipiente mediano, mezcle el queso, la harina, el polvo de hornear, el pimiento morrón y el eneldo.",
+    "Mezcle los huevos, el cebollín, el jugo de limón y el ajo hasta que estén bien mezclados. Añada a los vegetales rallados y revuelva.",
+    "Caliente la sartén a fuego medio alto (350 °F en una sartén eléctrica). Unte la sartén ligeramente con aceite líquido o en spray. Para cada pastel, vierta 1/3 de taza de la mezcla en una sartén o un asador caliente. Cocine por ambos lados hasta que se dore. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch"
+  ],
+  "photoSha256": "4a604c9cbb6492d5102f64d7b3696dca0c0d5b5f7870a0cb48eeb48318beec7a",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "pasteles-de-vegetales-de-la-huerta",
+  "title": "Pasteles de vegetales de la huerta",
+  "url": "https://medlineplus.gov/spanish/recetas/pasteles-de-vegetales-de-la-huerta/"
+}

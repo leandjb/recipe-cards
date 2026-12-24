@@ -1,0 +1,67 @@
+title: Salsa de fresas
+summary: Salsa fresca de fresa con cebolla, ají y cilantro, para acompañar.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de salsa de fresas picadas con cebolla, ají y cilantro.
+  source: https://medlineplus.gov/images/recipe_strawberrysalsa_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - spicy
+  - herbal
+times:
+  prepMinutes: 50
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - snack
+  - dessert
+  - sauce
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: fresas
+    quantity: 31
+    unit: g
+    name: fresas picadas finamente
+    household: 3 cucharadas
+  - id: aji
+    unit: pinch
+    name: ají jalapeño picado finamente
+  - id: cebolla
+    quantity: 5
+    unit: g
+    name: cebolla finamente picada
+    household: 1 cucharada
+  - id: cilantro
+    unit: pinch
+    name: cilantro picado
+  - id: limon
+    quantity: 1
+    unit: ml
+    name: jugo de limón
+    household: un chorrito
+steps:
+  - text: Mezcle todos los ingredientes en un tazón.
+    uses:
+      - fresas
+      - aji
+      - cebolla
+      - cilantro
+      - limon
+  - text: Refrigere 30 minutos antes de servir, para que se mezclen los sabores.
+    minutes: 30
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-de-fresas/
+  retrievedAt: 2026-12-24

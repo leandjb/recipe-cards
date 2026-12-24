@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 45,
+  "description": "¿Alguna vez se ha preguntado cómo cocinar calabaza espagueti? ¡Es fácil! Esta verdura es una gran alternativa a la pasta, rica en vitaminas, minerales y baja en calorías.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_spaghettisquash_fb.jpg",
+  "ingredients": [
+    "1 calabaza tipo espagueti entera",
+    "Condimentos de su elección para cubrir la calabaza"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Corte la calabaza por la mitad a lo largo, en cruz o en aros de 1 pulgada. Si la calabaza está demasiado dura para cortarse, cocínela en el microondas o hornee por unos minutos hasta que la calabaza esté tibia y lo suficientemente suave para cortarse.",
+    "Quite las semillas y las fibras con una cuchara.",
+    "Cocine la calabaza. La pulpa de la calabaza se debe perforar fácilmente con un tenedor cuando esté completamente cocida.",
+    "En el horno de microondas (tiempo de cocción más corto). Coloque la calabaza en un plato que pueda utilizar en el microondas con el lado cortado hacia abajo y 1 o 2 cucharadas de agua. Cocine a temperatura alta por alrededor de 12 minutos para una calabaza de tamaño mediano. El tiempo de cocción variará dependiendo del tamaño de la calabaza y la potencia del microondas. La calabaza estará lista cuando se pueda insertar un tenedor con facilidad y la pulpa se separe en hebras.",
+    "Hornee en el horno. Elija una temperatura entre 350 y 425 °F. Forre un molde para hornear con papel de aluminio para una limpieza más fácil.",
+    "Para un sabor 'asado', frote los lados cortados con un poco de aceite vegetal (opcional), coloque el lado cortado hacia abajo y hornee sin tapar.",
+    "Para una textura 'al vapor', agregue 1/2 taza de agua al molde y cubra con papel aluminio.",
+    "Revise si está listo después de alrededor de 40 minutos. Las calabazas grandes y temperaturas de horno más bajas pueden tomar más tiempo de cocción. La calabaza está lista cuando se pueda perforar con un tenedor y la pulpa se separe en hebras.",
+    "Deje que se enfríe por 10 minutos o hasta que se enfríe lo suficiente para poder manejarla. Utilice un tenedor para raspar suavemente el interior de la calabaza y hacer hebras que parezcan espagueti.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "7635221a92a9a04c53c781f8d6d047c96f0f64a9fc9bb34101bd287a5add5523",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "calabaza-espagueti",
+  "title": "Calabaza espaguetia",
+  "url": "https://medlineplus.gov/spanish/recetas/calabaza-espagueti/"
+}

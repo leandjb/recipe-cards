@@ -1,0 +1,44 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 45,
+  "description": "Estas barras de avena y frambuesa pueden servir como un delicioso desayuno o un postre saludable. El puré de manzana entrega a estas barras la textura perfecta. ¡Dulce pero no demasiado azucarada!",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_raspberryoatmealbars_fb.jpg",
+  "ingredients": [
+    "1/2 taza de harina para todo uso",
+    "1/4 de taza de azúcar morena empaquetada",
+    "1 taza de avena de cocción rápida",
+    "3 cucharadas de mantequilla o margarina",
+    "2 cucharadas de puré de manzana sin endulzar",
+    "1 cucharada de jugo de naranja",
+    "1 cucharada de harina para todo uso",
+    "1 cucharada de azúcar morena empaquetada",
+    "1 1/2 cucharaditas de jugo de naranja",
+    "2 tazas de frambuesas (frescas o congeladas)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 375 °F. Engrase ligeramente un recipiente para hornear de 8x8 pulgadas.",
+    "Masa y cubierta: Mezcle la harina y azúcar en un tazón. Corte la mantequilla y agréguela a la mezcla hasta que quede desmoronada. Agregue la avena. Reserve la mitad para la cubierta.",
+    "Agregue el puré de manzana y el jugo de naranja en la mezcla restante. Presione en el fondo del molde para hornear.",
+    "Relleno: Combine el resto de la harina, azúcar, jugo y frambuesas. Mezcle bien.",
+    "Unte el relleno en la masa. Espolvoree con la cubierta.",
+    "Hornee por 40 a 45 minutos. Enfríe y corte en 12 barras.",
+    "Almacene en un recipiente hermético en el refrigerador."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "dessert"
+  ],
+  "photoSha256": "ad2af51fef1ab9ae6a52fc2b8688a2b31cb80075e6493c69566e3445d4045567",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "barras-de-avena-y-frambuesas",
+  "title": "Barras de avena y frambuesa",
+  "url": "https://medlineplus.gov/spanish/recetas/barras-de-avena-y-frambuesas/"
+}

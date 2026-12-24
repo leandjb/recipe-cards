@@ -1,0 +1,44 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 19,
+  "cookMinutes": 60,
+  "description": "Una versión saludable de este popular plato de origen filipino.",
+  "diets": [
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_sauteedmungbeans_fb.jpg",
+  "ingredients": [
+    "1 cucharada de aceite de maíz",
+    "2 dientes de ajo frescos, molidos (o 1 cucharada picados)",
+    "1 taza de cebolla blanca picada",
+    "1 taza de tomate picado",
+    "1 taza (4 onzas) de carne magra de cerdo, cortado en trozos pequeños",
+    "4 tazas de agua",
+    "3 y 1/2 tazas de frijoles mung precocidos (de 1 y 3/4 taza de frijoles secos)",
+    "1 cucharadita de sal",
+    "1 cucharadita de pimienta negra molida",
+    "1 taza de camarones pelados y sin vaina",
+    "1 taza de espinaca congelada (aproximadamente 2/3 de un paquete de 10 onzas)"
+  ],
+  "instructions": [
+    "En una sartén grande, caliente el aceite y saltee el ajo hasta que esté ligeramente dorado.",
+    "Agregue las cebollas y tomates. Saltee hasta que la piel de los tomates comience a doblarse.",
+    "Agregue el cerdo y saltee hasta que esté ligeramente dorado.",
+    "Agregue 4 tazas de agua y cocine el cerdo a fuego lento por unos 15 minutos.",
+    "Agregue los frijoles mung y continúe cocinando a fuego lento durante 15 minutos.",
+    "Sazone con sal y pimienta.",
+    "Agregue los camarones y las hojas de espinaca congelada, y cocine durante 4 minutos o hasta que esté listo."
+  ],
+  "mealTypes": [
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "5d3740519455c12293252c59189d9745a39031b7811f1752dd3de2d69c3ec1d6",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "frijoles-mung-salteados",
+  "title": "Frijoles mung salteados",
+  "url": "https://medlineplus.gov/spanish/recetas/frijoles-mung-salteados/"
+}

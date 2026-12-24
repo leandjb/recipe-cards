@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 27,
+  "cookMinutes": 30,
+  "description": "¡Esta fácil receta de espageti de sésamo con brócoli y pollo es más rápida que pedir comida para llevar y más saludable! ¡Pruébela!",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_sesamenoodlebroccolichicken_fb.jpg",
+  "ingredients": [
+    "8 onzas de espagueti de trigo integral",
+    "2 cucharadas de azúcar",
+    "3 cucharadas de salsa de soya",
+    "2 cucharadas de vinagre de arroz",
+    "1/4 de taza de aceite vegetal",
+    "3 dientes de ajo picado muy finamente o 3/4 de cucharadita de ajo en polvo",
+    "1 1/2 taza de brócoli fresco o congelado",
+    "1 1/2 taza de pechugas de pollo cocinado y cortado en cubitos",
+    "1 cucharada de semillas de sésamo"
+  ],
+  "instructions": [
+    "Cocine el espagueti según las direcciones del paquete. Déjelos a un lado por el momento.",
+    "Mientras se cocina la pasta, tueste las semillas de sésamo a fuego medio en una olla pequeña. Revuelva las semillas constantemente y cocine hasta que tengan un color café claro.",
+    "Mezcle el azúcar, la salsa de soya y el vinagre en un recipiente pequeño.",
+    "Caliente el aceite en una sartén a fuego medio (300 °F si usa una sartén eléctrica). Añada el ajo y el brócoli y cocine hasta que estén tiernos.",
+    "Añada el pollo y cocínelo hasta que esté cocido.",
+    "Añada la pasta escurrida y la mezcla de salsa de soya y mezcle todo junto. Luego agregue las semillas de sésamo.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "d87f5b6b3bfee8a03af06257fac1d40cead914ed83dbd13fc6aa1093fa60c388",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "espagueti-de-sesamo-con-brocoli-y-pollo",
+  "title": "Espagueti de sésamo con brócoli y pollo",
+  "url": "https://medlineplus.gov/spanish/recetas/espagueti-de-sesamo-con-brocoli-y-pollo/"
+}

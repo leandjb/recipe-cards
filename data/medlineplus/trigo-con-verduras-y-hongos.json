@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 18,
+  "cookMinutes": 45,
+  "description": "La espinaca fresca brinda una rica textura a este trigo con verduras y hongos inspirado en el mediterráneo. Agrega condimentos como tomillo para complementar los hongos.",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_mushroombulgurpilaf_fb.jpg",
+  "ingredients": [
+    "1 taza de cebolla, picada (1 cebolla mediana)",
+    "1 1/2 cucharaditas de aceite vegetal",
+    "3 tazas de hongos, en rodajas o picados (alrededor de 12 hongos medianos frescos)",
+    "3/4 taza de trigo bulgur",
+    "1 1/2 tazas de caldo bajo en sodio (de cualquier tipo)",
+    "1/2 cucharadita de ajo en polvo",
+    "1/4 de cucharaditas de pimienta",
+    "2 tazas de espinacas frescas, picadas en trozos"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "En un sartén mediano, sobre fuego medio, sofría cebollas en aceite hasta que estén suaves.",
+    "Agregue los hongos y sofría hasta que empiecen a dorarse, revolviendo frecuentemente. Agregue el trigo bulgur y continúe revolviendo hasta dorar.",
+    "Agregue el caldo, ajo en polvo y pimienta. Tape el sartén y reduzca la temperatura a fuego lento. Cocine de 15 a 20 minutos o hasta que el trigo bulgur esté suave y se haya absorbido el líquido.",
+    "Quite del fuego. Mezcle con la espinaca y sirva.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "26d97cf4a617723a9ed68b65367ffec50a29806dbd359678a2ce648860e91e54",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "trigo-con-verduras-y-hongos",
+  "title": "Trigo con verduras y hongos",
+  "url": "https://medlineplus.gov/spanish/recetas/trigo-con-verduras-y-hongos/"
+}

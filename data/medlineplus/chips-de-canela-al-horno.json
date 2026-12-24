@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 10,
+  "description": "Estos chips de canela al horno son un refrigerio crujiente y delicioso, o puede servirlos como un rico aperitivo con salsa de frutas.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedcinnamontortillachips_fb.jpg",
+  "ingredients": [
+    "4 tortillas de trigo integral de 8 pulgadas",
+    "2 cucharaditas de mantequilla o margarina, derretida o aceite para cocinar en spray",
+    "2 cucharaditas de canela",
+    "2 cucharaditas de azúcar"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F.",
+    "Esparza con un cepillo la mantequilla o margarina derretida en la parte superior de las tortillas o rocíe con aceite para cocinar en spray.",
+    "Combine la canela y el azúcar en un recipiente pequeño. Espolvoree cada tortilla ligeramente con la mezcla de canela.",
+    "Corte cada tortilla en trocitos o tiras. Colóquelas en una sola capa en una bandeja para hornear.",
+    "Hornee hasta que los bordes estén secos y crujientes entre 8 y 12 minutos. Fíjese en que no se quemen. Los chips se pondrán más crujientes al enfriarse.",
+    "Deje enfriar y sáquelas de la bandeja para hornear.",
+    "Guarde las sobras en una bolsa o recipiente cerrado."
+  ],
+  "mealTypes": [
+    "snack",
+    "dessert"
+  ],
+  "photoSha256": "1df6cd1de77f93060855e977a2bc791ed8165f8bb1d0f3bac092627415c96845",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "chips-de-canela-al-horno",
+  "title": "Chips de canela al horno",
+  "url": "https://medlineplus.gov/spanish/recetas/chips-de-canela-al-horno/"
+}

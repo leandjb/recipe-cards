@@ -1,0 +1,80 @@
+title: Ensalada de pasta y tomate
+summary: Pasta fría con tomate, brócoli y aceitunas negras en aderezo italiano.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de pasta en espiral con tomate picado, brócoli y aceitunas negras.
+  source: https://medlineplus.gov/images/recipe_tomatopastasalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - sour
+  - herbal
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - vegetarian
+ingredients:
+  - id: pasta
+    quantity: 93
+    unit: g
+    name: pasta en espiral cocida
+    household: dos tercios de taza
+  - id: tomate
+    quantity: 60
+    unit: g
+    name: tomate
+    household: un tercio de taza
+    preparation: picado
+  - id: brocoli
+    quantity: 15
+    unit: g
+    name: brócoli
+    household: 2 cucharadas
+    preparation: picado
+  - id: aceitunas
+    quantity: 5.5
+    unit: g
+    name: aceitunas negras
+    household: 2 aceitunas
+    preparation: en rodajas
+  - id: hierbas
+    unit: pinch
+    name: hierbas italianas secas
+  - id: parmesano
+    quantity: 1.5
+    unit: g
+    name: queso parmesano rallado
+    household: 1 cucharadita escasa
+  - id: aderezo
+    quantity: 40
+    unit: ml
+    name: aderezo italiano bajo en grasa
+    household: 2 cucharadas y media
+steps:
+  - text: Mezcle la pasta, el tomate, el brócoli y las aceitunas en un tazón.
+    uses:
+      - pasta
+      - tomate
+      - brocoli
+      - aceitunas
+  - text: Agregue las hierbas, el queso y el aderezo. Mezcle y guárdela en la nevera hasta servir.
+    uses:
+      - hierbas
+      - parmesano
+      - aderezo
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-pasta-y-tomate/
+  retrievedAt: 2026-12-24

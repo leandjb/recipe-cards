@@ -1,0 +1,121 @@
+title: Deliciosa hamburguesa en el sartén
+summary: Carne molida con arroz, fríjoles, maíz y tomate, cocinados juntos en un solo sartén.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con arroz, carne molida, fríjoles rojos y maíz, cubierto con queso rallado.
+  source: https://medlineplus.gov/images/recipe_tastyhamburgerskillet_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - gluten-free
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: carne
+    quantity: 50
+    unit: g
+    name: carne molida magra
+    household: 3 cucharadas
+  - id: cebolla
+    quantity: 6
+    unit: g
+    name: cebolla
+    household: 2 cucharaditas
+    preparation: picada
+  - id: pimenton
+    quantity: 5.5
+    unit: g
+    name: pimentón verde
+    household: 2 cucharaditas
+    preparation: picado
+  - id: agua
+    quantity: 53
+    unit: ml
+    name: agua
+    household: un cuarto de taza escaso
+  - id: arroz
+    quantity: 21
+    unit: g
+    name: arroz blanco crudo
+    household: 2 cucharadas
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: chile
+    quantity: 1
+    unit: g
+    name: ají en polvo
+    household: un cuarto de cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: tomate
+    quantity: 47
+    unit: g
+    name: tomate picado de lata con su jugo
+    household: 3 cucharadas
+  - id: maiz
+    quantity: 28
+    unit: g
+    name: maíz tierno
+    household: 3 cucharadas
+  - id: frijoles
+    quantity: 29
+    unit: g
+    name: fríjoles rojos de lata
+    household: 3 cucharadas
+    preparation: escurridos y enjuagados
+  - id: queso
+    quantity: 6
+    unit: g
+    name: queso cheddar
+    household: 1 cucharada
+    preparation: rallado
+steps:
+  - text: Cocine la carne, la cebolla y el pimentón en un sartén a fuego medio hasta que la carne ya no esté rosada. Escurra la grasa.
+    uses:
+      - carne
+      - cebolla
+      - pimenton
+  - text: Agregue el agua, el arroz, el ajo, el ají, la sal, la pimienta, el tomate, el maíz y los fríjoles.
+    uses:
+      - agua
+      - arroz
+      - ajo
+      - chile
+      - sal
+      - pimienta
+      - tomate
+      - maiz
+      - frijoles
+  - text: Tape el sartén y cocine hasta que el arroz esté blando.
+    minutes: 20
+  - text: Retire del fuego, espolvoree el queso y sirva caliente.
+    uses:
+      - queso
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/deliciosa-hamburguesa-en-el-sarten/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,73 @@
+title: Hojuelas de avena remojadas durante la noche para uno
+summary: Avena remojada toda la noche en yogur y leche, con fruta y canela.
+photo:
+  file: ./photo.jpg
+  alt: Taza con avena cremosa remojada, cubierta con trocitos de fruta y canela.
+  source: https://medlineplus.gov/images/recipe_overnightoatsforone_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - dairy
+  - spiced
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+diets:
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: avena
+    quantity: 30
+    unit: g
+    name: avena en hojuelas
+    household: un tercio de taza
+  - id: yogur
+    quantity: 82
+    unit: g
+    name: yogur
+    household: un tercio de taza
+  - id: leche
+    quantity: 80
+    unit: ml
+    name: leche
+    household: un tercio de taza
+  - id: leche-polvo
+    quantity: 14
+    unit: g
+    name: leche en polvo
+    household: 2 cucharadas
+  - id: canela
+    unit: pinch
+    name: canela u otra especia
+  - id: fruta
+    quantity: 75
+    unit: g
+    name: fruta fresca o de lata
+    household: media taza
+    preparation: en trocitos
+steps:
+  - text: En una taza grande o un frasco, mezcle la avena, el yogur, la leche, la leche en polvo y la canela.
+    uses:
+      - avena
+      - yogur
+      - leche
+      - leche-polvo
+      - canela
+  - text: Agregue la fruta ahora o justo antes de comer.
+    uses:
+      - fruta
+  - text: Tape y déjela en la nevera entre 6 y 12 horas.
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/hojuelas-de-avena-remojadas-durante-la-noche-para-uno/
+  retrievedAt: 2026-12-24

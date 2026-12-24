@@ -1,0 +1,75 @@
+title: Melón y menta
+summary: Cubos de sandía y melón con un aliño de limón, menta fresca y azúcar morena.
+photo:
+  file: ./photo.jpg
+  alt: Tazón con cubos de sandía roja y melón verde claro, con hojas de menta picada.
+  source: https://medlineplus.gov/images/recipe_melonandmint_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - cooling
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: limon
+    quantity: 2
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: menta
+    quantity: 1
+    unit: g
+    name: hojas de menta fresca
+    household: 3 hojas
+  - id: azucar
+    quantity: 3.5
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: sandia
+    quantity: 57
+    unit: g
+    name: sandía
+    household: un tercio de taza
+    preparation: en cubitos
+  - id: melon
+    quantity: 64
+    unit: g
+    name: melón verde
+    household: un tercio de taza
+    preparation: en cubitos
+steps:
+  - text: Pique muy fina la menta y mézclela con el limón y el azúcar hasta que el azúcar se disuelva.
+    uses:
+      - limon
+      - menta
+      - azucar
+  - text: Ponga la sandía y el melón en un tazón, rocíe el aliño y revuelva con cuidado.
+    uses:
+      - sandia
+      - melon
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/melon-y-menta/
+  retrievedAt: 2026-12-24

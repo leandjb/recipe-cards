@@ -1,0 +1,106 @@
+title: Carne de res y brócoli
+summary: Carne molida y brócoli en salsa de soya con jengibre, servidos sobre trigo bulgur.
+photo:
+  file: ./photo.jpg
+  alt: Carne molida dorada con brócoli en salsa brillante sobre una cama de trigo bulgur.
+  source: https://medlineplus.gov/images/recipe_beefandbroccoli_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - umami
+  - spicy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - low-fat
+ingredients:
+  - id: carne
+    quantity: 49
+    unit: g
+    name: carne molida magra
+    household: un cuarto de taza
+  - id: jengibre
+    unit: pinch
+    name: jengibre molido
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: azucar
+    quantity: 4
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: salsa-soya
+    quantity: 8.5
+    unit: ml
+    name: salsa de soya baja en sodio
+    household: media cucharada larga
+  - id: maicena
+    quantity: 1
+    unit: g
+    name: maicena
+    household: un cuarto de cucharadita
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite de ajonjolí
+    household: media cucharadita
+  - id: aji
+    unit: pinch
+    name: hojuelas de ají rojo
+  - id: agua
+    quantity: 17
+    unit: ml
+    name: agua
+    household: 1 cucharada
+  - id: brocoli
+    quantity: 51
+    unit: g
+    name: brócoli fresco o congelado
+    household: media taza
+    preparation: picado
+  - id: bulgur
+    quantity: 78
+    unit: g
+    name: trigo bulgur cocido
+    household: un tercio de taza largo
+steps:
+  - text: Sofría la carne con el jengibre y el ajo en un sartén a fuego medio alto hasta que se dore.
+    uses:
+      - carne
+      - jengibre
+      - ajo
+  - text: En un tazón, mezcle el azúcar, la salsa de soya, la maicena, el aceite, el ají y el agua.
+    uses:
+      - azucar
+      - salsa-soya
+      - maicena
+      - aceite
+      - aji
+      - agua
+  - text: Agregue la salsa a la carne y cocine.
+    minutes: 5
+  - text: Agregue el brócoli y cocine hasta que esté tierno.
+    uses:
+      - brocoli
+  - text: Sírvalo sobre el trigo bulgur.
+    uses:
+      - bulgur
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/carne-de-res-y-brocoli/
+  retrievedAt: 2026-12-24

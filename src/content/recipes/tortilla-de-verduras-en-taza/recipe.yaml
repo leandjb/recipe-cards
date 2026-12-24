@@ -1,0 +1,69 @@
+title: Tortilla de verduras en taza
+summary: Huevos con leche, verduras y queso cocinados en una taza, en el microondas.
+photo:
+  file: ./photo.jpg
+  alt: Taza con tortilla de huevo inflada, con verduras picadas y queso derretido.
+  source: https://medlineplus.gov/images/recipe_veggieomeletinamug_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 3
+methods:
+  - microwaved
+mealTypes:
+  - breakfast
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: huevos
+    quantity: 2
+    unit: unit
+    name: huevos
+  - id: leche
+    quantity: 30
+    unit: ml
+    name: leche baja en grasa
+    household: 2 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+  - id: verduras
+    quantity: 30
+    unit: g
+    name: verduras finamente picadas
+    household: 2 cucharadas
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso rallado
+    household: 2 cucharadas
+steps:
+  - text: Junte los ingredientes y los utensilios. Engrase ligeramente el interior de una taza grande apta para microondas.
+  - text: Mezcle con un tenedor los huevos, la leche, la sal y la pimienta en la taza. Añada las verduras y el queso.
+    uses:
+      - huevos
+      - leche
+      - condimentos
+      - verduras
+      - queso
+  - text: Cocine en el microondas a temperatura alta 45 segundos. Revuelva.
+    minutes: 1
+  - text: Vuelva a cocinar a temperatura alta hasta que la mezcla se infle y cuaje, entre 60 y 90 segundos.
+    minutes: 2
+notes:
+  - type: important
+    text: La parte de arriba puede verse húmeda, pero se seca al enfriar.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tortilla-de-verduras-en-taza/
+  retrievedAt: 2026-12-24

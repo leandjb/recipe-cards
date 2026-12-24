@@ -1,0 +1,45 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 22,
+  "cookMinutes": 30,
+  "description": "Esta sopa de pollo con tortilla es un plato abundante de pollo, frijoles blancos, tomates, cebollas y especias. ¡Está lista en apenas 30 minutos y sabe igual que las ricas enchiladas!",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_chickensoupwithtortilla_fb.jpg",
+  "ingredients": [
+    "2 cucharaditas de aceite",
+    "1 taza de cebolla picada (1 mediana)",
+    "2 dientes de ajo picados muy finamente o 1/2 cucharadita de ajo en polvo",
+    "1 cucharadita de comino molido",
+    "1 lata (16 onzas) de frijoles blancos",
+    "1 lata (28 onzas) de tomate en trozos",
+    "2 latas (de 14.5 onzas cada una) de consomé de pollo sin grasa",
+    "1 lata (8 onzas) de salsa de tomate",
+    "2 latas (de 4 onzas cada una) de chiles verdes picados",
+    "2 cucharaditas de orégano seco",
+    "2 tazas de pollo cocinado y picado",
+    "1/2 taza cilantro fresco picado",
+    "1 taza de queso rallado",
+    "10 tortillas de maíz, cortadas en tiras"
+  ],
+  "instructions": [
+    "Caliente el aceite en una olla grande. Añada la cebolla, el ajo y el comino y sofríalos hasta que la cebolla esté blanda pero dorada.",
+    "Escurra el líquido de los frijoles y enjuague en agua. Añada los frijoles ya escurridos, los tomates con su líquido y el caldo. Cuando esté a punto de hervir, reduzca el calor.",
+    "Añada la salsa de tomates, los chiles, el orégano y el pollo. Cocine a fuego lento por 15 minutos.",
+    "Cuando esté listo para servir, añada y revuelva el cilantro y 1 taza de queso hasta que se derrita. Ponga a un lado las tiras de tortilla para usarlas después sobre la sopa.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner",
+    "soup"
+  ],
+  "photoSha256": "c54e0a5500eb95c8d0da2dae0d21a5ad9827f7d21ba1918e33f33dbec7bf1dff",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "sopa-de-pollo-con-tortilla",
+  "title": "Sopa de pollo con tortilla",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-de-pollo-con-tortilla/"
+}

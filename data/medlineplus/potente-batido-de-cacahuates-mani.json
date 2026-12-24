@@ -1,0 +1,30 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 0,
+  "description": "Mantequilla de maní + plátano = ¡Un delicioso batido rico en proteínas! Pruebe este potente batido de cacahuates para un comienzo poderoso de su día (¡o ejercicio!).",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_peanutpowersmoothie_fb.jpg",
+  "ingredients": [
+    "1/4 de taza de crema de cacahuate (mantequilla de maní)",
+    "1 3/4 taza de plátano (o cualquier otra fruta fresca o en lata escurrida)",
+    "1/4 de taza de leche descremada en polvo",
+    "1 1/2 taza de agua fría"
+  ],
+  "instructions": [
+    "Ponga todos los ingredientes en una licuadora. Licúe a baja potencia hasta que esté batido. Sirva.",
+    "Refrigere lo que sobre dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "410c9d38907fec4be5efb2b53b9bf5edaa0824515a097c6eed8491933e5cf1eb",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "potente-batido-de-cacahuates-mani",
+  "title": "Potente batido de cacahuates (maní)",
+  "url": "https://medlineplus.gov/spanish/recetas/potente-batido-de-cacahuates-mani/"
+}

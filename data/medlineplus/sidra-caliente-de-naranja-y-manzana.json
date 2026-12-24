@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 120,
+  "description": "Abríguese durante las fiestas de fin de año con esta sidra de naranja y manzana caliente. Una combinación de jugo de manzana, naranja y especias, esta sidra es la combinación perfecta para un día frío de otoño o invierno.",
+  "diets": [
+    "gluten-free",
+    "dairy-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_hotappleorangecider_fb.jpg",
+  "ingredients": [
+    "64 onzas 100% jugo de manzana (8 tazas)",
+    "32 onzas de agua (4 tazas)",
+    "2 naranjas",
+    "12 clavos de olor enteros",
+    "2 pimientas de Jamaica (también conocida como gorda o tabasco)",
+    "6 ramas de canela"
+  ],
+  "instructions": [
+    "En una olla grande (4 cuartos) agregue el agua, jugo de manzana, naranjas (cortadas por la mitad) y los condimentos.",
+    "Póngalo a calentar hasta que hierva, luego reduzca el calor y deje que burbujee lentamente por 2 horas.",
+    "¡Sirva caliente y disfrute!",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "11a7391963f3359ca95e6f07bda272071ac388ca148ebe629cab884f0369ada9",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "sidra-caliente-de-naranja-y-manzana",
+  "title": "Sidra caliente de naranja y manzana",
+  "url": "https://medlineplus.gov/spanish/recetas/sidra-caliente-de-naranja-y-manzana/"
+}

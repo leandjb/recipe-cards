@@ -1,0 +1,81 @@
+title: Sofrito de col rizada y arándanos rojos
+summary: Col rizada salteada con cebolla, arándanos rojos secos y jugo de naranja.
+photo:
+  file: ./photo.jpg
+  alt: Hojas de col rizada salteadas con arándanos rojos secos en una sartén.
+  source: https://medlineplus.gov/images/recipe_kaleandcranberrystirfry_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - bitter
+  - earthy
+  - citrusy
+times:
+  prepMinutes: 10
+  cookMinutes: 5
+methods:
+  - sauteed
+mealTypes:
+  - dinner
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: cebolla
+    quantity: 7
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: arandanos
+    quantity: 6
+    unit: g
+    name: arándanos rojos secos
+    household: 1 cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: col
+    quantity: 33
+    unit: g
+    name: col rizada picada
+    preparation: solo la hoja
+    household: 1 taza
+  - id: naranja
+    quantity: 10
+    unit: ml
+    name: jugo de naranja
+    household: 2 cucharaditas
+steps:
+  - text: Ponga el aceite y la cebolla en una sartén. Saltee a fuego medio alto hasta que la cebolla esté transparente.
+    minutes: 3
+    uses:
+      - aceite
+      - cebolla
+  - text: Añada los arándanos secos y el ajo. Siga salteando.
+    minutes: 2
+    uses:
+      - arandanos
+      - ajo
+  - text: Añada la col rizada y el jugo de naranja. Siga salteando hasta que la col esté suave y caliente.
+    minutes: 5
+    uses:
+      - col
+      - naranja
+  - text: Sirva enseguida.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sofrito-de-col-rizada-y-arandanos-rojos/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,75 @@
+title: Tarta fácil de arándanos
+summary: Arándanos horneados bajo una cubierta crujiente de avena y canela.
+photo:
+  file: ./photo.jpg
+  alt: Arándanos burbujeantes bajo una cubierta dorada de avena en un molde pequeño.
+  source: https://medlineplus.gov/images/recipe_easyblueberrycobbler_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 30
+methods:
+  - oven-baked
+mealTypes:
+  - dessert
+diets:
+  - low-fat
+ingredients:
+  - id: arandanos
+    quantity: 112
+    unit: g
+    name: arándanos frescos o congelados
+    household: tres cuartos de taza
+  - id: mantequilla
+    quantity: 2.5
+    unit: g
+    name: mantequilla o margarina ablandada
+    household: media cucharadita
+  - id: harina
+    quantity: 2
+    unit: g
+    name: harina de trigo
+    household: media cucharadita
+  - id: azucar
+    quantity: 3.5
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: canela
+    unit: pinch
+    name: canela
+  - id: avena
+    quantity: 11
+    unit: g
+    name: avena tradicional
+    household: 1 cucharada colmada
+steps:
+  - text: Caliente el horno a 190 °C. Si usa arándanos frescos, lávelos y escúrralos. Póngalos en un molde individual.
+    uses:
+      - arandanos
+  - text: En un recipiente pequeño mezcle con un tenedor la mantequilla, la harina, el azúcar, la avena y la canela.
+    uses:
+      - mantequilla
+      - harina
+      - azucar
+      - canela
+      - avena
+  - text: Esparza la mezcla de avena sobre los arándanos.
+  - text: Hornee. Cómala mientras esté caliente.
+    minutes: 25
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tarta-facil-de-arandanos/
+  retrievedAt: 2026-12-24

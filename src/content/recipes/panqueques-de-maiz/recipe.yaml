@@ -1,0 +1,87 @@
+title: Panqueques de maíz
+summary: Panqueques de harina de maíz con granos de maíz tierno.
+photo:
+  file: ./photo.jpg
+  alt: Panqueques dorados con granos de maíz tierno visibles en la superficie.
+  source: https://medlineplus.gov/images/recipe_cornpancakes_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - salty
+  - toasted
+times:
+  prepMinutes: 15
+  cookMinutes: 5
+methods:
+  - griddled
+mealTypes:
+  - breakfast
+  - snack
+  - side
+diets:
+  - vegetarian
+  - low-fat
+ingredients:
+  - id: harina-maiz
+    quantity: 12
+    unit: g
+    name: harina de maíz
+    household: 1 cucharada colmada
+  - id: harina
+    quantity: 10
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+  - id: polvo-hornear
+    quantity: 2
+    unit: g
+    name: polvo de hornear
+    household: media cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: leche
+    quantity: 20
+    unit: ml
+    name: leche descremada
+    household: 4 cucharaditas
+  - id: maiz
+    quantity: 55
+    unit: g
+    name: maíz tierno cocido y escurrido
+    household: 4 cucharadas
+  - id: aceite
+    unit: to-taste
+    name: aceite en aerosol
+steps:
+  - text: Mezcle la harina de maíz, la harina de trigo, el polvo de hornear y la sal.
+    uses:
+      - harina-maiz
+      - harina
+      - polvo-hornear
+      - sal
+  - text: Bata el huevo con la leche y añádalos a la harina.
+    uses:
+      - huevo
+      - leche
+  - text: Agregue el maíz y mezcle bien.
+    uses:
+      - maiz
+  - text: Unte la sartén con un poquito de aceite y caliéntela a fuego medio. Vierta un poco de masa para cada panqueque.
+    uses:
+      - aceite
+  - text: Cocine por ambos lados hasta que estén dorados.
+    minutes: 4
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/panqueques-de-maiz/
+  retrievedAt: 2026-12-24

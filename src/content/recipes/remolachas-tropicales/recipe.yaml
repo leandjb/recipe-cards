@@ -1,0 +1,75 @@
+title: Remolachas tropicales
+summary: Remolacha en una salsa dulce y espesa de piña, panela morena y maicena.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de remolacha en salsa brillante con trozos de piña en un plato.
+  source: https://medlineplus.gov/images/recipe_tropicalbeets_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - earthy
+  - fruity
+times:
+  prepMinutes: 5
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: azucar
+    quantity: 4.5
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: maicena
+    quantity: 1.5
+    unit: g
+    name: maicena
+    household: media cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pina
+    quantity: 41
+    unit: g
+    name: piña en trozos con su almíbar
+    household: 3 cucharadas
+  - id: margarina
+    quantity: 2.5
+    unit: g
+    name: margarina o mantequilla
+    household: media cucharadita
+  - id: remolacha
+    quantity: 45
+    unit: g
+    name: remolacha cocida en rodajas
+    household: 4 rodajas
+steps:
+  - text: En una olla pequeña mezcle el azúcar, la maicena y la sal. Añada la piña con su almíbar.
+    uses:
+      - azucar
+      - maicena
+      - sal
+      - pina
+  - text: Cocine a fuego medio, revolviendo de vez en cuando, hasta que hierva y espese.
+    minutes: 4
+  - text: Añada la margarina y la remolacha. Cocine hasta que esté todo caliente. Sirva caliente o frío.
+    minutes: 5
+    uses:
+      - margarina
+      - remolacha
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/remolachas-tropicales/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,32 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 0,
+  "description": "Este refrescante yogur de fresa congelado es rápido y fácil de preparar. Es una refrigerio dulce y cremoso que sabe a sorbete de verano.",
+  "diets": [
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_frozenstrawberryyogurt_fb.jpg",
+  "ingredients": [
+    "4 tazas de fresas congeladas (sin endulzar)",
+    "1 taza de yogur natural descremado",
+    "3 cucharadas de azúcar"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Combine las fresas congeladas, el yogur y el azúcar en una licuadora o procesadora de alimentos. Mezcle hasta que esté completamente batido, entre 2 a 4 minutos.",
+    "Sirva inmediatamente o congele en un recipiente hermético o moldes para hacer meriendas congeladas hasta por 1 mes. Las sobras congeladas estarán muy frías. Sirva en tazones con una cuchara."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "3121a94db6030181e58074024fbca2e8a6f6f2a49f09377255faa51ea4a3d436",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "yogur-de-fresa-congelado",
+  "title": "Yogur de fresa congelado",
+  "url": "https://medlineplus.gov/spanish/recetas/yogur-de-fresa-congelado/"
+}

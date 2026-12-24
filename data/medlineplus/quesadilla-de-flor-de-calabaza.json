@@ -1,0 +1,43 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 14,
+  "cookMinutes": 15,
+  "description": "Esta receta de quesadilla de flor de calabaza es rápida y fácil. Las flores de calabaza tienen un delicioso sabor de verano que se complementa a la perfección con las tortillas de maíz frescas.",
+  "diets": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_squashblossomquesadilla_fb.jpg",
+  "ingredients": [
+    "12 flores de calabaza de cualquier tipo",
+    "1 cucharada de aceite vegetal",
+    "1/4 taza de cebolla finamente picada",
+    "1 diente de ajo, picado",
+    "1/2 cucharadita de sal",
+    "1 chile serrano pequeño, picado (opcional)",
+    "2 hojas de epazote, picado o en pedazos (opcional)",
+    "6 tortillas de maíz medianas",
+    "3/4 taza (3 onzas) de queso rallado o en rebanadas (pruebe queso Oaxaca, Monterrey Jack o mozzarella)",
+    "Cilantro picado (opcional)",
+    "Salsa (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Corte el tallo de cada flor de calabaza y enjuague delicadamente con agua fría. Colóquelas en una toalla para secar el exceso de agua. Desmenuce o corte cada flor en pedacitos.",
+    "Vierta aceite en un sartén pequeño a fuego medio. Agregue cebolla y sal. Revuelva y cocine por aproximadamente 3 minutos. Agregue ajo y pimienta, si lo desea. Revuelva y cocine por 2 o 3 minutos. Agregue las flores de calabaza y revuelva delicadamente hasta que se marchiten, aproximadamente 1 o 2 minutos. Quite del fuego y revuelva en epazote si lo desea.",
+    "Caliente un sartén a fuego medio. Coloque una tortilla en el sartén y caliente ambos lados por aproximadamente 30 segundos, hasta que se empiecen a formar burbujas en la tortilla.",
+    "Espolvoree 2 cucharadas de queso en una mitad de la tortilla. Agregue 2 cucharadas de flor de calabaza a la mezcla.",
+    "Utilice una espátula para doblar el lado vacío de la tortilla encima de las flores de calabaza. Presione suavemente con la espátula. Cocine hasta que el queso se haya derretido y la tortilla empiece a dorarse. Volteé para que el otro lado pueda dorarse, si lo desea. Quite del sartén y continúe haciendo el resto de las quesadillas.",
+    "Para servir, corte cada quesadilla a la mitad o en triángulos y sirva con cilantro picado y salsa, si lo desea, o agregue otras opciones que usted elija."
+  ],
+  "mealTypes": [
+    "lunch"
+  ],
+  "photoSha256": "0723ff0f7197616dbae5c55820da8e932f387c324c7f3e5cd71810d0bb0bab34",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "quesadilla-de-flor-de-calabaza",
+  "title": "Quesadilla de flor de calabaza",
+  "url": "https://medlineplus.gov/spanish/recetas/quesadilla-de-flor-de-calabaza/"
+}

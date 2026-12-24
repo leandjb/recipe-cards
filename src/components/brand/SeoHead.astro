@@ -1,0 +1,45 @@
+---
+import { pageTitle } from '../../lib/brand/title';
+import { palette } from '../../lib/brand/palette';
+import { copy } from '../../lib/copy/es-co';
+import { absoluteUrl, href } from '../../lib/site/paths';
+
+interface Props {
+  title?: string | undefined;
+  description?: string | undefined;
+  image?: string | undefined;
+  canonicalPath: string;
+  ogType?: string | undefined;
+}
+
+const {
+  title,
+  description = copy.meta.defaultDescription,
+  image = '/og-default.png',
+  canonicalPath,
+  ogType = 'website',
+} = Astro.props;
+
+const site = import.meta.env.SITE;
+const base = import.meta.env.BASE_URL;
+const fullTitle = pageTitle(title);
+const canonicalUrl = absoluteUrl(site, base, canonicalPath);
+const imageUrl = absoluteUrl(site, base, image);
+---
+
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonicalUrl} />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:type" content={ogType} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:site_name" content={copy.brand.name} />
+<meta property="og:locale" content="es_CO" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+<link rel="icon" href={href('/favicon-32.png')} type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href={href('/apple-touch-icon.png')} />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content={palette.harina} />

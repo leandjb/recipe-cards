@@ -1,0 +1,76 @@
+title: Batido energético de piña verde
+summary: Un batido verde de naranja, piña, banano y espinaca. La fruta tapa el sabor de la hoja.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con batido verde claro y espeso junto a hojas de espinaca y una rodaja de piña.
+  source: https://medlineplus.gov/images/recipe_greenpineapplepowersmoothie_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - citrusy
+  - fruity
+  - herbal
+  - cooling
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+  - drink
+diets:
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: jugo-naranja
+    quantity: 60
+    unit: ml
+    name: jugo de naranja
+    household: un cuarto de taza
+  - id: jugo-pina
+    quantity: 30
+    unit: ml
+    name: jugo de piña
+    household: 2 cucharadas
+  - id: yogur
+    quantity: 30
+    unit: g
+    name: yogur natural o de vainilla descremado
+    household: 2 cucharadas
+  - id: banano
+    quantity: 0.25
+    unit: unit
+    name: banano
+    preparation: pelado y en tajadas
+  - id: espinaca
+    quantity: 15
+    unit: g
+    name: hojas de espinaca fresca
+    household: media taza
+  - id: hielo
+    unit: to-taste
+    name: hielo picado
+    household: media taza
+steps:
+  - text: Ponga todos los ingredientes en la licuadora.
+    uses:
+      - jugo-naranja
+      - jugo-pina
+      - yogur
+      - banano
+      - espinaca
+      - hielo
+  - text: Licúe hasta que quede suave y sírvalo de una vez.
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/batido-energetico-de-pina-verde/
+  retrievedAt: 2026-12-24

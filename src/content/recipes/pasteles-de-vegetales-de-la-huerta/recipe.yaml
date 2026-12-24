@@ -1,0 +1,83 @@
+title: Pasteles de vegetales de la huerta
+summary: Tortitas de verduras ralladas con huevo, queso y eneldo, doradas en sartén.
+photo:
+  file: ./photo.jpg
+  alt: Tortitas doradas de verduras ralladas con huevo, servidas calientes en un plato.
+  source: https://medlineplus.gov/images/recipe_gardenvegetablecakes_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - dairy
+times:
+  prepMinutes: 20
+  cookMinutes: 15
+methods:
+  - griddled
+mealTypes:
+  - lunch
+diets:
+  - vegetarian
+  - low-carb
+ingredients:
+  - id: parmesano
+    quantity: 5.5
+    unit: g
+    name: queso parmesano rallado
+    household: 1 cucharada
+  - id: harina
+    quantity: 10
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada colmada
+  - id: condimentos
+    unit: pinch
+    name: polvo de hornear, eneldo, sal y pimienta
+  - id: huevo
+    quantity: 1
+    unit: unit
+    name: huevo
+  - id: cebolla
+    quantity: 5
+    unit: g
+    name: cebolla larga picada
+    household: 1 cucharada
+  - id: limon
+    quantity: 2.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: verduras
+    quantity: 43
+    unit: g
+    name: calabacín, papa, zanahoria o pimentón rallados
+    household: un tercio de taza
+steps:
+  - text: En un recipiente mezcle el queso, la harina y los condimentos.
+    uses:
+      - parmesano
+      - harina
+      - condimentos
+  - text: Bata el huevo con la cebolla, el jugo de limón y el ajo. Agregue las verduras ralladas y revuelva todo.
+    uses:
+      - huevo
+      - cebolla
+      - limon
+      - ajo
+      - verduras
+  - text: Caliente una sartén a fuego medio alto con un poco de aceite. Vierta un tercio de taza de mezcla.
+  - text: Cocine por ambos lados hasta que dore. Sirva caliente.
+    minutes: 6
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pasteles-de-vegetales-de-la-huerta/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,29 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 0,
+  "cookMinutes": 20,
+  "description": "Finalmente, aprenda a preparar unos huevos duros perfectos. Tenga estos huevos duros a mano para un refrigerio lleno de proteínas o un complemento saludable para su ensalada.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_perfecthardcookedeggs_fb.jpg",
+  "ingredients": [
+    "Huevos"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y jabón.",
+    "Coloque una sola capa de huevos en una cacerola. Añada suficiente agua fría para cubrirlos huevos al menos 1 pulgada. Caliente a fuego alto hasta que el agua hierva.",
+    "Remueva la cacerola del calor y cubra con una tapa o plato. Deje los huevos en el agua caliente. El tiempo depende del tamaño del huevo: mediano (9 minutos), grande (12 minutos), extra grande (15 minutos).",
+    "Inmediatamente escurra los huevos. Sirva tibios o enfríe completamente bajo agua fría corriente o en agua con hielo. Refrigere dentro de las siguientes 2 horas de cocidos. Use los huevos pelados dentro de 2 días o refrigere con cáscara hasta por una semana."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "d4206e5b66ee7b40b8862a5915c249745705fa6ce2abaa25d9e423f1ad955844",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "huevos-cocidos-perfectos",
+  "title": "Huevos cocidos perfectos",
+  "url": "https://medlineplus.gov/spanish/recetas/huevos-cocidos-perfectos/"
+}

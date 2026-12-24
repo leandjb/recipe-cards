@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 15,
+  "description": "Esta receta de espárragos rostizados utiliza ingredientes básicos como aceite, sal y pimienta. Un acompañamiento saludable y delicioso ¡listo en sólo 15 minutos!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_roastedasparagus_fb.jpg",
+  "ingredients": [
+    "3 pounds fresh asparagus spears",
+    "1 teaspoon oil",
+    "dash of salt and pepper"
+  ],
+  "instructions": [
+    "Wash hands with soap and water.",
+    "Preheat oven to 400 °F.",
+    "Wash asparagus spears and trim off tough ends. Leave whole or cut into shorter lengths.",
+    "In a large bowl, toss spears with the oil, salt, and pepper.",
+    "Place spears in a single layer on a large baking sheet. Lining the baking sheet with foil or baking parchment will help with clean-up.",
+    "Roast for 12 to 15 minutes or until the asparagus pieces are lightly browned. Thick spears will take a longer baking time.",
+    "Refrigerate leftovers within 2 hours."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "4a9c20ff352b1ac9bf3f722bd9cfbb0e0cf8b398d280ebdc7691aa1a6468b7c8",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "esparragos-rostizados",
+  "title": "Espárragos rostizados",
+  "url": "https://medlineplus.gov/spanish/recetas/esparragos-rostizados/"
+}

@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 28,
+  "cookMinutes": 20,
+  "description": "Estos muffins de arándanos integrales están llenos de granos enteros y fruta fresca (también se pueden hacer con arándanos congelados). Perfectos para una merienda o un desayuno para llevar.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_wholewheatblueberrymuffins_fb.jpg",
+  "ingredients": [
+    "1 1/2 taza de harina integral",
+    "3/4 taza de azúcar",
+    "1/2 cucharadita de sal",
+    "2 cucharaditas de polvos de hornear",
+    "1/3 taza de aceite vegetal",
+    "1 huevo ligeramente batido",
+    "1/3 taza de leche al 1% o descremada",
+    "1/2 taza de puré de manzana sin azúcar",
+    "2 tazas de arándanos azules (frescos o congelados)"
+  ],
+  "instructions": [
+    "Precaliente el horno a 400 °F. Cubra ligeramente la parte interior del molde con aceite para cocinar líquido o spray.",
+    "Mezcle la harina, el azúcar, la sal y el polvo de hornear en un recipiente grande.",
+    "Combine el aceite vegetal, el huevo, la leche y el puré de manzana en otro recipiente hasta que la mezcla quede suave. Revuelva los ingredientes líquidos en la mezcla de harina hasta humedecerla. Con cuidado revuelva los arándanos azules.",
+    "Llene cada moldecito hasta más o menos 3/4 de su capacidad.",
+    "Póngalos a hornear por 20 minutos o hasta que estén dorados por encima. Al insertar un palillo en el centro del muffin debe salir limpio."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "bread"
+  ],
+  "photoSha256": "b65ab2ee71b851793e4be4bf57b2ce5290d127e0876a4cee39698ca9ae7766a6",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "muffin-integral-de-arandanos-azules",
+  "title": "Muffin integral de arándanos azules",
+  "url": "https://medlineplus.gov/spanish/recetas/muffin-integral-de-arandanos-azules/"
+}

@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 25,
+  "cookMinutes": 30,
+  "description": "Estas rodajas de papa se cuecen al horno con pimentón y chile en polvo. ¡Son tan buenas que puedes pensar que estás comiendo papas fritas!",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_potatowedges_fb.jpg",
+  "ingredients": [
+    "3 papas grandes para hornear",
+    "3 cucharadas de aceite vegetal",
+    "1 1/2 cucharaditas de pimentón dulce (páprika o ají en polvo)",
+    "1 1/2 cucharaditas de ajo en polvo",
+    "1 1/2 cucharaditas de chile en polvo",
+    "1 1/2 cucharaditas de cebolla en polvo"
+  ],
+  "instructions": [
+    "Caliente el horno a 450 °F.",
+    "Lave bien las papas con un cepillo; quítele las partes dañadas, pero sin pelarlas.",
+    "Corte cada papa en 8 pedazos largos.",
+    "Mezcle el aceite, el pimentón dulce, el ajo, el chile y la cebolla en polvo, todo junto. Unte la mezcla por los lados de cada uno de los pedazos de papas.",
+    "Póngalos en la bandeja para hornear, dejando un espacio entre uno y otro pedazo.",
+    "Hornee por 30 minutos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "2b4b07c9c8bfc12c933bd80ae8b84dbc4d90e4d0b100a3bd0846fb441b4497f5",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "papas-sazonadas",
+  "title": "Papas sazonadas",
+  "url": "https://medlineplus.gov/spanish/recetas/papas-sazonadas/"
+}

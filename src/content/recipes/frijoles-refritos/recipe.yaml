@@ -1,0 +1,82 @@
+title: Fríjoles refritos
+summary: Fríjoles machacados en el sartén con cebolla, ajo y comino, a su gusto de espesos.
+photo:
+  file: ./photo.jpg
+  alt: Fríjoles refritos espesos y cremosos en un sartén pequeño.
+  source: https://medlineplus.gov/images/recipe_refriedbeans_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - earthy
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: frijoles
+    quantity: 52
+    unit: g
+    name: fríjoles cocidos
+    household: un tercio de taza
+  - id: aceite
+    quantity: 3
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita larga
+  - id: cebolla
+    quantity: 4
+    unit: g
+    name: cebolla
+    household: 2 cucharaditas
+    preparation: picada
+  - id: ajo
+    quantity: 1
+    unit: g
+    name: ajo
+    household: un cuarto de diente
+    preparation: picado fino
+  - id: comino
+    unit: pinch
+    name: comino
+  - id: liquido
+    unit: to-taste
+    name: líquido de los fríjoles o agua
+steps:
+  - text: Escurra los fríjoles y guarde el líquido. Si son de lata, enjuáguelos para quitarles sal.
+    uses:
+      - frijoles
+      - liquido
+  - text: Caliente el aceite en un sartén a fuego medio y sofría la cebolla y el ajo hasta que estén tiernos.
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+  - text: Agregue los fríjoles y el comino, y macháquelos con un tenedor o el revés de una cuchara.
+    uses:
+      - frijoles
+      - comino
+  - text: Agregue el líquido guardado de a cucharada hasta que queden como le gustan. Revuelva hasta que estén calientes.
+    minutes: 4
+    uses:
+      - liquido
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/frijoles-refritos/
+  retrievedAt: 2026-12-24

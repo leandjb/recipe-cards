@@ -1,0 +1,71 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import Icon from './Icon.astro';
+
+// A checklist row: a large native checkbox and its label; the whole row toggles it.
+type Props = Omit<HTMLAttributes<'input'>, 'type'>;
+
+const { class: className, ...attributes } = Astro.props;
+---
+
+<label class:list={['checkbox', className]}>
+  <span class="checkbox__control">
+    <input class="checkbox__input" type="checkbox" {...attributes} />
+    <Icon name="check" class="checkbox__check" />
+  </span>
+  <span class="checkbox__text">
+    <slot />
+  </span>
+</label>
+
+<style>
+  .checkbox {
+    display: flex;
+    align-items: center;
+    gap: var(--space-s);
+    min-block-size: var(--size-touch-min);
+    padding-block: var(--space-2xs);
+    cursor: pointer;
+  }
+
+  .checkbox__control {
+    display: grid;
+    flex: none;
+    place-items: center;
+  }
+
+  .checkbox__control > :global(*) {
+    grid-area: 1 / 1;
+  }
+
+  .checkbox__input {
+    inline-size: var(--size-checkbox-box);
+    block-size: var(--size-checkbox-box);
+    margin: 0;
+    background-color: var(--color-page);
+    border: var(--size-border-width) solid var(--color-border);
+    border-radius: var(--radius-control);
+    appearance: none;
+    cursor: pointer;
+  }
+
+  .checkbox__input:checked {
+    background-color: var(--color-text);
+    border-color: var(--color-text);
+  }
+
+  .checkbox :global(.checkbox__check) {
+    visibility: hidden;
+    color: var(--color-page);
+    pointer-events: none;
+  }
+
+  .checkbox__input:checked + :global(.checkbox__check) {
+    visibility: visible;
+  }
+
+  .checkbox:has(.checkbox__input:checked) .checkbox__text {
+    color: var(--color-text-muted);
+    text-decoration-line: line-through;
+  }
+</style>

@@ -1,0 +1,74 @@
+title: Sabrosa sopa de tomate
+summary: Sopa suave de tomate y pimentón asado, con leche evaporada y albahaca.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa de tomate cremosa y anaranjada, con hojas de albahaca encima.
+  source: https://medlineplus.gov/images/recipe_zestytomatosoup_fb.jpg
+  credit: MedlinePlus / Instituto Nacional del Corazón, los Pulmones y la Sangre
+difficulty: 2
+flavors:
+  - sour
+  - sweet
+  - umami
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - dinner
+  - soup
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: tomate
+    quantity: 100
+    unit: g
+    name: tomate en cubos sin sal agregada
+    household: 6 cucharadas
+  - id: pimenton
+    quantity: 38
+    unit: g
+    name: pimentón rojo asado y escurrido
+    household: 3 cucharadas
+  - id: leche
+    quantity: 60
+    unit: ml
+    name: leche evaporada descremada
+    household: un cuarto de taza
+  - id: nectar
+    quantity: 60
+    unit: ml
+    name: néctar de durazno
+    household: un cuarto de taza
+  - id: condimentos
+    unit: pinch
+    name: ajo en polvo y pimienta negra
+  - id: albahaca
+    quantity: 1.5
+    unit: g
+    name: albahaca fresca picada
+    household: 2 cucharaditas
+steps:
+  - text: Licue el tomate y el pimentón hasta hacer un puré suave.
+    uses:
+      - tomate
+      - pimenton
+  - text: Ponga el puré en una olla y deje que hierva a fuego medio.
+  - text: Agregue la leche evaporada, el néctar de durazno y los condimentos. Cuando vuelva a hervir, cocine a fuego lento.
+    minutes: 5
+    uses:
+      - leche
+      - nectar
+      - condimentos
+  - text: Agregue la albahaca y sirva.
+    uses:
+      - albahaca
+notes: []
+source:
+  publisher: MedlinePlus
+  author: Instituto Nacional del Corazón, los Pulmones y la Sangre
+  url: https://medlineplus.gov/spanish/recetas/sabrosa-sopa-de-tomate/
+  retrievedAt: 2026-12-24

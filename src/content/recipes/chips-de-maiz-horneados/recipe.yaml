@@ -1,0 +1,62 @@
+title: Chips de maíz horneados
+summary: Tortillas de maíz cortadas y horneadas hasta quedar crocantes, sin freír.
+photo:
+  file: ./photo.jpg
+  alt: Triángulos de tortilla de maíz horneados y dorados sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_bakedtortillachips_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - toasted
+times:
+  prepMinutes: 5
+  cookMinutes: 10
+methods:
+  - oven-baked
+mealTypes:
+  - snack
+  - side
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de maíz integral
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: unas gotas
+  - id: condimento
+    unit: pinch
+    name: ajo en polvo
+    preparation: o comino o ají en polvo
+steps:
+  - text: Precaliente el horno a 200 °C.
+  - text: Pinte la tortilla por ambos lados con unas gotas de aceite y espolvoree la sal y el condimento.
+    uses:
+      - tortilla
+      - aceite
+      - sal
+      - condimento
+  - text: Córtela en ocho triángulos y póngalos en una sola capa sobre una bandeja.
+    uses:
+      - tortilla
+  - text: Hornee hasta que estén crocantes. Vigílelos para que no se quemen.
+    minutes: 8
+notes:
+  - type: substitution
+    text: El aceite es opcional. Sin él, los chips quedan más secos pero igual de crocantes.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/chips-de-maiz-horneados/
+  retrievedAt: 2026-12-24

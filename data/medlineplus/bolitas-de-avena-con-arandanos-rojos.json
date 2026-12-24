@@ -1,0 +1,33 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 33,
+  "cookMinutes": 0,
+  "description": "Estas bolitas de avena y arándanos rojos son un bocadillo rápido y saludable con apenas cinco ingredientes: Avena, almendras, mantequilla de maní, miel y arándanos. ¡Pruébela!",
+  "diets": [
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_cranberryoatmealballs_fb.jpg",
+  "ingredients": [
+    "1 taza de avena instantánea",
+    "1/3 taza de almendras picadas",
+    "1/3 taza de crema de cacahuate (mantequilla de maní) baja en grasa",
+    "1/4 taza de miel de abeja",
+    "1/3 taza de arándanos rojos secos"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un tazón mediano agregue todos los ingredientes hasta que queden bien mezclados.",
+    "Con una cucharada de la mezcla prepare bolitas que midan 1 pulgada (unas 18 bolitas en total).",
+    "Coloque las bolitas en una bandeja para hornear galletas. Refrigere durante 30 minutos."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "3f984a42d544f88bb045f01f94f5c06c23e1e8ce127d1eb777a5cf36eb867e55",
+  "prepMinutes": 45,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "bolitas-de-avena-con-arandanos-rojos",
+  "title": "Bolitas de avena con arándanos rojos",
+  "url": "https://medlineplus.gov/spanish/recetas/bolitas-de-avena-con-arandanos-rojos/"
+}

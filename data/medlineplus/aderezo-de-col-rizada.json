@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 1,
+  "cookMinutes": 5,
+  "description": "Esta receta de aderezo de col rizada está llena de sabor, pero es muy baja en grasa y colesterol. Es fantástica como refrigerio o aperitivo.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_kaledip_fb.jpg",
+  "ingredients": [
+    "1 1/2 cucharaditas de aceite vegetal",
+    "3 tazas de col rizada rebanada o picada finamente",
+    "1 diente de ajo, picado o 1/4 cucharadita de ajo en polvo",
+    "1/8 cucharadita de sal",
+    "1 taza de queso cottage bajo en grasa",
+    "1/2 cucharadita de hojuelas de chile rojo o 1/4 cucharadita de pimienta de cayena",
+    "1 cucharada de jugo de limón"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón",
+    "En un sartén grande, caliente el aceite a fuego medio. Agregue la col rizada, el ajo y la sal. Revuelva y cocine hasta que la col rizada esté tierna, alrededor de 3 a 4 minutos. Apague el fuego y deje que la col rizada se enfríe.",
+    "Transfiera la col rizada a una licuadora. Agregue el queso cottage y hágalo pure hasta que quede suave.",
+    "Sazone con hojuelas de chile rojo y limón. Sirva de inmediato o enfríe antes de servir.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "snack",
+    "sauce"
+  ],
+  "photoSha256": "57ebd366e6898ff4617afb58f17d9fc03e43c7f03a4e840beae96ccd701b5214",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "aderezo-de-col-rizada",
+  "title": "Aderezo de col rizada",
+  "url": "https://medlineplus.gov/spanish/recetas/aderezo-de-col-rizada/"
+}

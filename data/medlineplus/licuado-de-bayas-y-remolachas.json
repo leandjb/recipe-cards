@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 26,
+  "cookMinutes": 0,
+  "description": "¿Remolachas en un licuado de frutas? Sabemos que las betarragas son saludables, pero la mayoría de las personas dudaría en meterlas en una licuadora. Agregue bayas, yogur y jugo de piña y tendrá un refresco deliciosamente saludable. ¡Pruébelo!",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_unbeetableberrysmoothie_fb.jpg",
+  "ingredients": [
+    "1 taza de jugo de piña",
+    "1 taza de yogur de vainilla bajo en grasa o sin grasa",
+    "1 taza de fresas frescas o congeladas",
+    "1/2 taza de arándanos frescos o congelados",
+    "1/2 taza de remolachas (también conocidas como betarragas o betabeles) enlatada en rodajas, escurridas"
+  ],
+  "instructions": [
+    "Mezcle todos los ingredientes en una licuadora.",
+    "Procéselos hasta que quede suave.",
+    "Sirva inmediatamente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "drink"
+  ],
+  "photoSha256": "3ab7db149dfc0356da738633573f6d4776c8df9a38b79bacdc27f36459a32b3c",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "licuado-de-bayas-y-remolachas",
+  "title": "Licuado de bayas y remolachas",
+  "url": "https://medlineplus.gov/spanish/recetas/licuado-de-bayas-y-remolachas/"
+}

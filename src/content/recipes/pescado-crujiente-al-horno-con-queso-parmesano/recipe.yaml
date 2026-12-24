@@ -1,0 +1,76 @@
+title: Pescado crujiente al horno con queso parmesano
+summary: Filete de pescado blanco con costra de pan y parmesano, horneado sin freír.
+photo:
+  file: ./photo.jpg
+  alt: Filete de pescado blanco con costra dorada de pan y queso sobre una bandeja de hornear.
+  source: https://medlineplus.gov/images/recipe_crispyparmesanbakedfish_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 15
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 10
+    text: Cocine el filete en la freidora de aire a 200 °C hasta que esté opaco por dentro.
+mealTypes:
+  - dinner
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: pan
+    quantity: 10
+    unit: g
+    name: migas de pan sin sabor
+    household: 1 cucharada colmada
+  - id: parmesano
+    quantity: 3
+    unit: g
+    name: queso parmesano finamente rallado
+    household: 1 cucharadita colmada
+  - id: condimentos
+    unit: pinch
+    name: tomillo, cebolla en polvo y páprika
+  - id: leche
+    quantity: 22
+    unit: ml
+    name: leche descremada
+    household: 1 cucharada y media
+  - id: pescado
+    quantity: 113
+    unit: g
+    name: filete de pescado blanco
+    household: 1 filete pequeño
+steps:
+  - text: Caliente el horno a 260 °C. Engrase ligeramente una bandeja de hornear.
+  - text: Mezcle en un recipiente pequeño las migas de pan, el parmesano y los condimentos. Extiéndalas en un plato plano.
+    uses:
+      - pan
+      - parmesano
+      - condimentos
+  - text: Remoje el filete en la leche y presiónelo sobre las migas para cubrirlo por todos lados.
+    uses:
+      - leche
+      - pescado
+  - text: Póngalo en la bandeja y hornee hasta que el pescado esté opaco y se desmorone fácilmente en la parte más gruesa.
+    minutes: 15
+    note:
+      type: food-safety
+      text: El pescado está listo cuando por dentro llega a 63 °C.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pescado-crujiente-al-horno-con-queso-parmesano/
+  retrievedAt: 2026-12-24

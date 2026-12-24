@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 22,
+  "cookMinutes": 20,
+  "description": "Esta sopa tipo chowder de jamón y verduras también tienen menos sodio que una sopa enlatada. El queso, el maíz, papas y col le da un sabor y textura abundante.",
+  "diets": [
+    "gluten-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_hamandvegetablechowder_fb.jpg",
+  "ingredients": [
+    "1 cucharada de aceite vegetal",
+    "1 cebolla pequeña, picada",
+    "1/2 repollo, picado (alrededor de 6 tazas)",
+    "1 papa grande, pelada y cortada en cuadritos",
+    "2 latas (14.5 onzas cada una) de consomé de pollo bajo en sodio",
+    "2 latas (15 onzas cada una) de maíz estilo cremoso",
+    "1 taza de jamón magro, picado (8% de grasa)",
+    "1/2 cucharadita de pimienta",
+    "1/2 taza de queso cheddar, rallado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Caliente el aceite en una olla grande (de 4 cuartos o más). Sofría la cebolla, el repollo y la papa a fuego medio hasta que estén tiernos, alrededor de 10 minutos. Revuelva las verduras frecuentemente hasta que se cocinen.",
+    "Agregue el consomé de pollo, maíz, jamón y pimienta.",
+    "Tape la olla y deje que se cocine hasta que la papa esté tierna, alrededor de 10 minutos.",
+    "Sirva caliente y espolvoree queso.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "soup"
+  ],
+  "photoSha256": "870d9a831eb585548a794123ea4b695faea26c4042e0273b2877990484cd6fc7",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "sopa-tipo-chowder-de-jamon-y-verduras",
+  "title": "Sopa tipo 'chowder' de jamón y verduras",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-tipo-chowder-de-jamon-y-verduras/"
+}

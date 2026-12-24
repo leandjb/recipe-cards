@@ -1,0 +1,54 @@
+title: Chips de manzana al horno
+summary: Rodajas delgadas de manzana secadas en el horno, crocantes y sin azúcar añadida.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas delgadas y secas de manzana con canela, extendidas sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_bakedapplechips_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - fruity
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 120
+methods:
+  - oven-baked
+mealTypes:
+  - snack
+diets:
+  - gluten-free
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: manzana
+    quantity: 1
+    unit: unit
+    name: manzana grande
+  - id: canela
+    unit: to-taste
+    name: canela en polvo
+steps:
+  - text: Lave la manzana y córtela en rodajas muy delgadas. Saque el corazón si quiere.
+    uses:
+      - manzana
+  - text: Ponga las rodajas en una sola capa sobre una bandeja y espolvoree un poco de canela.
+    uses:
+      - manzana
+      - canela
+  - text: Hornee a 95 °C y luego voltee las rodajas.
+    minutes: 60
+  - text: Siga horneando hasta que estén secas en el centro. Las rodajas gruesas pueden tardar más.
+    minutes: 60
+  - text: Sáquelas del horno y déjelas enfriar.
+notes:
+  - type: grandma-secret
+    text: Mientras más delgadas las rodajas, más rápido se secan y más crocantes quedan.
+  - type: storage
+    text: Guárdelas en un frasco bien tapado. Así duran varios meses.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/chips-de-manzana-al-horno/
+  retrievedAt: 2026-12-24

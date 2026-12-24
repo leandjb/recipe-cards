@@ -1,0 +1,107 @@
+title: Ensalada de brócoli y mucho más
+summary: Brócoli crudo con zanahoria, apio, uvas pasas y pollo, en un aderezo cremoso.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de brócoli crudo con zanahoria, uvas pasas y trozos de pollo en aderezo blanco.
+  source: https://medlineplus.gov/images/recipe_broccoliandeverythingsalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - salty
+  - sour
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: brocoli
+    quantity: 34
+    unit: g
+    name: brócoli crudo
+    household: un tercio de taza
+    preparation: picado
+  - id: zanahoria
+    quantity: 7.5
+    unit: g
+    name: zanahoria
+    household: 1 cucharada
+    preparation: en rodajas
+  - id: apio
+    quantity: 10
+    unit: g
+    name: apio
+    household: 1 cucharada
+    preparation: en rebanadas delgadas
+  - id: pasas
+    quantity: 9
+    unit: g
+    name: uvas pasas
+    household: 1 cucharada
+  - id: cebolla
+    quantity: 5
+    unit: g
+    name: cebolla
+    household: 2 cucharaditas
+    preparation: picada
+  - id: carne
+    quantity: 18
+    unit: g
+    name: pollo o pavo cocido
+    household: 2 cucharadas
+    preparation: en trocitos
+  - id: mayonesa
+    quantity: 7
+    unit: g
+    name: mayonesa baja en grasa
+    household: 1 cucharadita y media
+  - id: yogur
+    quantity: 15
+    unit: g
+    name: yogur natural bajo en grasa
+    household: 1 cucharada
+  - id: azucar
+    quantity: 1.5
+    unit: g
+    name: azúcar
+    household: un cuarto de cucharadita
+  - id: vinagre
+    quantity: 0.5
+    unit: ml
+    name: vinagre
+    household: unas gotas
+steps:
+  - text: En un tazón, mezcle el brócoli, la zanahoria, el apio, las uvas pasas, la cebolla y el pollo.
+    uses:
+      - brocoli
+      - zanahoria
+      - apio
+      - pasas
+      - cebolla
+      - carne
+  - text: En otro tazón, mezcle la mayonesa, el yogur, el azúcar y el vinagre.
+    uses:
+      - mayonesa
+      - yogur
+      - azucar
+      - vinagre
+  - text: Vierta el aderezo sobre la ensalada y mezcle bien.
+notes:
+  - type: substitution
+    text: También queda rica con jamón cocido en lugar de pollo.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-brocoli-y-mucho-mas/
+  retrievedAt: 2026-12-24

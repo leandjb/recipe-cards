@@ -1,0 +1,65 @@
+title: Licuado de yogur y durazno
+summary: Un licuado de yogur con durazno, banano y jugo de naranja.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con licuado cremoso de durazno de color melocotón.
+  source: https://medlineplus.gov/images/recipe_peachyogurtsmoothie_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - drink
+diets:
+  - gluten-free
+ingredients:
+  - id: yogur
+    quantity: 82
+    unit: g
+    name: yogur descremado
+    household: un tercio de taza
+  - id: leche-polvo
+    quantity: 7.5
+    unit: g
+    name: leche descremada en polvo
+    household: 1 cucharada
+  - id: banano
+    quantity: 20
+    unit: g
+    name: banano
+    household: un sexto de banano
+  - id: jugo-naranja
+    quantity: 60
+    unit: ml
+    name: jugo de naranja
+    household: un cuarto de taza
+  - id: durazno
+    quantity: 26
+    unit: g
+    name: durazno congelado
+    household: 3 cucharadas
+steps:
+  - text: Ponga todos los ingredientes en la licuadora.
+    uses:
+      - yogur
+      - leche-polvo
+      - banano
+      - jugo-naranja
+      - durazno
+  - text: Licúe hasta que no queden grumos.
+notes:
+  - type: storage
+    text: Tómelo recién hecho. Si sobra, guárdelo en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/licuado-de-yogur-y-durazno/
+  retrievedAt: 2026-12-24

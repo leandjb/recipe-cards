@@ -1,0 +1,97 @@
+title: Arroz con verduras y huevo
+summary: Arroz salteado con verduras, huevo y pollo, al estilo de los restaurantes chinos.
+photo:
+  file: ./photo.jpg
+  alt: Arroz salteado con huevo revuelto, arveja, zanahoria y trocitos de pollo en un plato.
+  source: https://medlineplus.gov/images/recipe_veggieandeggrice_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - sauteed
+mealTypes:
+  - dinner
+diets:
+  - low-fat
+ingredients:
+  - id: aceite
+    quantity: 0.5
+    unit: ml
+    name: aceite vegetal
+    household: unas gotas
+  - id: huevo
+    quantity: 1
+    unit: unit
+    name: huevo pequeño
+    preparation: batido
+  - id: verduras
+    quantity: 57
+    unit: g
+    name: verduras mixtas congeladas
+    household: media taza
+  - id: arroz
+    quantity: 60
+    unit: g
+    name: arroz cocido
+    household: un tercio de taza
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: jengibre
+    unit: pinch
+    name: jengibre molido
+  - id: pollo
+    quantity: 18
+    unit: g
+    name: pollo o tofu cocinado
+    household: 2 cucharadas
+    preparation: en trocitos
+  - id: cebollin
+    quantity: 3
+    unit: g
+    name: cebollín
+    household: 1 cucharadita
+    preparation: picado fino
+  - id: salsa-soya
+    quantity: 7.5
+    unit: ml
+    name: salsa de soya
+    household: media cucharada
+steps:
+  - text: Caliente el aceite en un sartén a fuego medio alto. Revuelva el huevo hasta que cuaje, sáquelo y resérvelo.
+    uses:
+      - aceite
+      - huevo
+  - text: Cocine las verduras en el mismo sartén con un chorrito de agua hasta que estén tiernas y crujientes.
+    uses:
+      - verduras
+  - text: Agregue el arroz, el ajo y el jengibre. Revuelva y aplaste los grumos hasta que todo esté caliente.
+    uses:
+      - arroz
+      - ajo
+      - jengibre
+  - text: Agregue el pollo y saltee hasta que esté caliente.
+    uses:
+      - pollo
+  - text: Agregue el cebollín y el huevo reservado. Sirva con la salsa de soya.
+    uses:
+      - cebollin
+      - huevo
+      - salsa-soya
+notes:
+  - type: grandma-secret
+    text: El arroz del día anterior, frío de la nevera, se saltea mejor y no se pega.
+  - type: substitution
+    text: Si cuida la sal, cambie la salsa de soya por unas gotas de salsa picante.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/arroz-con-verduras-y-huevo/
+  retrievedAt: 2026-12-24

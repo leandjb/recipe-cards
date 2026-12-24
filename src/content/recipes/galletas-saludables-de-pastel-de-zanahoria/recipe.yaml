@@ -1,0 +1,128 @@
+title: Galletas saludables de pastel de zanahoria
+summary: Dos galletas blandas de avena, zanahoria y uvas pasas, con el gusto del ponqué de zanahoria.
+photo:
+  file: ./photo.jpg
+  alt: Galletas de avena con zanahoria rallada y uvas pasas, doradas sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_healthycarrotcakecookies_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - spiced
+  - fruity
+  - toasted
+times:
+  prepMinutes: 20
+  cookMinutes: 15
+methods:
+  - oven-baked
+mealTypes:
+  - dessert
+diets:
+  - dairy-free
+  - low-fat
+ingredients:
+  - id: azucar-morena
+    quantity: 4.5
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: azucar
+    quantity: 4
+    unit: g
+    name: azúcar
+    household: 1 cucharadita
+  - id: aceite
+    quantity: 5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: pure-manzana
+    quantity: 5
+    unit: g
+    name: puré de manzana sin endulzar
+    household: 1 cucharadita
+  - id: huevo
+    quantity: 4
+    unit: ml
+    name: huevo batido
+    household: 1 cucharadita
+  - id: vainilla
+    quantity: 0.5
+    unit: ml
+    name: esencia de vainilla
+    household: unas gotas
+  - id: harina
+    quantity: 5
+    unit: g
+    name: harina de trigo
+    household: 2 cucharaditas
+  - id: harina-integral
+    quantity: 5
+    unit: g
+    name: harina integral
+    household: 2 cucharaditas
+  - id: bicarbonato
+    unit: pinch
+    name: bicarbonato de sodio
+  - id: polvo-hornear
+    unit: pinch
+    name: polvo de hornear
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: especias
+    unit: pinch
+    name: canela
+    preparation: con nuez moscada y jengibre molido
+  - id: avena
+    quantity: 7.5
+    unit: g
+    name: avena en hojuelas
+    household: 1 cucharada
+  - id: zanahoria
+    quantity: 7
+    unit: g
+    name: zanahoria
+    household: 1 cucharada
+    preparation: rallada fina
+  - id: pasas
+    quantity: 6
+    unit: g
+    name: uvas pasas u otra fruta seca
+    household: 2 cucharaditas
+steps:
+  - text: Precaliente el horno a 180 °C y engrase un poquito una bandeja.
+  - text: En un tazón, mezcle bien los azúcares, el aceite, el puré de manzana, el huevo y la vainilla.
+    uses:
+      - azucar-morena
+      - azucar
+      - aceite
+      - pure-manzana
+      - huevo
+      - vainilla
+  - text: En otro tazón, mezcle las harinas, el bicarbonato, el polvo de hornear, la sal, las especias y la avena.
+    uses:
+      - harina
+      - harina-integral
+      - bicarbonato
+      - polvo-hornear
+      - sal
+      - especias
+      - avena
+  - text: Junte las dos mezclas y agregue la zanahoria y las uvas pasas.
+    uses:
+      - zanahoria
+      - pasas
+  - text: Ponga dos cucharaditas de masa en la bandeja, separadas, y hornee hasta que doren.
+    minutes: 13
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guárdelas en un recipiente bien tapado.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/galletas-saludables-de-pastel-de-zanahoria/
+  retrievedAt: 2026-12-24

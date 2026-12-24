@@ -1,0 +1,120 @@
+title: Chile blanco con pollo
+summary: Un guiso blanco de pollo y fríjoles con ají verde suave, comino y crema agria.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de guiso blanco con trozos de pollo, fríjoles blancos y ají verde picado.
+  source: https://medlineplus.gov/images/recipe_whitechickenchili_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - dairy
+  - herbal
+times:
+  prepMinutes: 20
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+  - soup
+diets:
+  - gluten-free
+ingredients:
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: pollo
+    quantity: 57
+    unit: g
+    name: pechuga de pollo sin hueso y sin piel
+    household: un cuarto de pechuga
+    preparation: en trozos
+  - id: cebolla
+    quantity: 14
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: frijoles
+    quantity: 65
+    unit: g
+    name: fríjoles blancos de lata
+    household: un tercio de taza
+    preparation: escurridos
+  - id: caldo
+    quantity: 60
+    unit: ml
+    name: caldo de pollo
+    household: un cuarto de taza
+  - id: aji-verde
+    quantity: 28
+    unit: g
+    name: ají verde suave
+    household: 2 cucharadas
+    preparation: picado
+  - id: comino
+    unit: pinch
+    name: comino molido
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: cayena
+    unit: pinch
+    name: pimienta de cayena
+  - id: crema
+    quantity: 30
+    unit: g
+    name: crema agria
+    household: 2 cucharadas
+  - id: leche
+    quantity: 15
+    unit: ml
+    name: leche descremada
+    household: 1 cucharada
+steps:
+  - text: Caliente el aceite en una olla pequeña. Sofría el pollo, la cebolla y el ajo hasta que el pollo se vea blanco.
+    uses:
+      - aceite
+      - pollo
+      - cebolla
+      - ajo
+  - text: Agregue los fríjoles, el caldo, el ají y los condimentos.
+    uses:
+      - frijoles
+      - caldo
+      - aji-verde
+      - comino
+      - oregano
+      - pimienta
+      - cayena
+  - text: Cuando hierva, baje el fuego y cocine sin tapar a fuego lento.
+    minutes: 30
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Retire del fuego y agregue la crema agria y la leche.
+    uses:
+      - crema
+      - leche
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón después de tocar el pollo crudo.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/chile-blanco-con-pollo/
+  retrievedAt: 2026-12-24

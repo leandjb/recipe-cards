@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 37,
+  "cookMinutes": 20,
+  "description": "¡Pruebe esta cacerola de macarrones con queso con sus hijos! Invitar a los niños a preparar platos saludables hace que sean más probable que los prueben. Con esta receta, puede mostrarles a sus niños cómo rallar queso y medir y mezclar ingredientes.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_skilletmacandcheese_fb.jpg",
+  "ingredients": [
+    "2 tazas de agua",
+    "1 1/2 taza de macarrones sin cocinar",
+    "1 cucharadita de mantequilla o margarina",
+    "2 cucharadas de harina",
+    "1/4 cucharadita de sal",
+    "1/4 cucharadita de mostaza seca en polvo",
+    "1 1/4 taza de leche descremada o al 1%",
+    "1 1/4 taza (5 onzas) de queso cheddar rallado"
+  ],
+  "instructions": [
+    "En una sartén o una olla de 10 pulgadas que no se pegue, ponga a hervir las 2 tazas de agua.",
+    "Agregue los macarrones y la mantequilla o la margarina. Revuelva algunas veces para evitar que se peguen.",
+    "Cubra la olla y reduzca el calor a bajo. Hierva a fuego lento por 5 minutos. (No drene el agua).",
+    "Mientras tanto, mezcle la harina, la sal y la mostaza en un recipiente pequeño. Revuelva añadiendo 1/4 taza de la leche hasta que no haya grumos. Añada la leche restante. Deje la mezcla a un lado.",
+    "Quite la tapa de la sartén y cocine el macarrón hasta que casi toda el agua se haya evaporado.",
+    "Revuelva la mezcla de leche y añada a la sartén. Agregue el queso. Mezcle bien. Cocine revolviendo hasta que todo el queso se derrita y la salsa esté espesa y con burbujas.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch"
+  ],
+  "photoSha256": "69f343662740e2e5af1c9a3faf08d0fbf279433d3ca630daa908bcf490396c18",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "cacerola-de-macarrones-con-queso",
+  "title": "Cacerola de macarrones con queso",
+  "url": "https://medlineplus.gov/spanish/recetas/cacerola-de-macarrones-con-queso/"
+}

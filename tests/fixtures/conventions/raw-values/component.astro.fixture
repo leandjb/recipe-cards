@@ -1,0 +1,14 @@
+---
+// A hex-looking anchor outside styles is not a color.
+const target = '#add';
+---
+
+<a href="#face">Saltar</a>
+<p style="color: #c0ffee">Texto</p>
+
+<style>
+  .card {
+    background: #fff;
+    font-size: 1.5rem;
+  }
+</style>

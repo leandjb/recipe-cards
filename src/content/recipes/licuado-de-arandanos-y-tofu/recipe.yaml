@@ -1,0 +1,75 @@
+title: Licuado de arándanos y tofu
+summary: Un licuado cremoso de arándanos, banano y naranja con leche de soya y tofu.
+photo:
+  file: ./photo.jpg
+  alt: Vaso con licuado morado y cremoso de arándanos junto a unos arándanos sueltos.
+  source: https://medlineplus.gov/images/recipe_blueberrytofusmoothie_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - citrusy
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+  - snack
+  - drink
+diets:
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: arandanos
+    quantity: 28
+    unit: g
+    name: arándanos congelados
+    household: 3 cucharadas
+  - id: banano
+    quantity: 30
+    unit: g
+    name: banano maduro
+    household: un cuarto de banano
+  - id: leche-soya
+    quantity: 60
+    unit: ml
+    name: leche de soya de vainilla
+    household: un cuarto de taza
+  - id: tofu
+    quantity: 21
+    unit: g
+    name: tofu sedoso
+    household: 1 cucharada y media
+  - id: jugo-naranja
+    quantity: 30
+    unit: ml
+    name: jugo de naranja
+    household: 2 cucharadas
+  - id: limon
+    quantity: 1
+    unit: ml
+    name: jugo de limón
+    household: unas gotas
+steps:
+  - text: Ponga todos los ingredientes en la licuadora.
+    uses:
+      - arandanos
+      - banano
+      - leche-soya
+      - tofu
+      - jugo-naranja
+      - limon
+  - text: Licúe hasta que quede suave y sin grumos. Sírvalo de una vez.
+notes:
+  - type: storage
+    text: Tómelo recién hecho. Si sobra, guárdelo en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/licuado-de-arandanos-y-tofu/
+  retrievedAt: 2026-12-24

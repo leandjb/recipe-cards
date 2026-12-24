@@ -1,0 +1,36 @@
+{
+  "author": "Instituto Nacional del Corazón, los Pulmones y la Sangre",
+  "carbohydratesPerServingGrams": 52,
+  "cookMinutes": 6,
+  "description": "Use tomates maduros para crear una rica salsa para este plato.",
+  "diets": [
+    "vegetarian"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_pastacaprese_fb.jpg",
+  "ingredients": [
+    "Espagueti fino de trigo integral de 8 oz",
+    "1 cucharada de aceite de oliva",
+    "4 tomates grandes sin el centro y picados en cubos",
+    "1/4 taza de hojas de albahaca fresca, lavada, seca y picada",
+    "3 onzas de queso mozzarella semidescremado (en trozos), cortado en cubos",
+    "8 aceitunas negras sin carozo, cortadas en tiras"
+  ],
+  "instructions": [
+    "En una olla de cuatro cuartos, hierva tres cuartos de galón de agua a fuego alto.",
+    "Agregue los espaguetis y cocine según las instrucciones del paquete durante el tiempo más corto recomendado, unos seis minutos. (La pasta de trigo integral se deshace si se cocina demasiado).",
+    "Deje a un lado una taza del agua de cocción de la pasta. Escurra los espaguetis.",
+    "Agregue los espaguetis otra vez a la olla. Mezcle con aceite de oliva y el agua de la cocción que había guardado.",
+    "Agregue los tomates, la albahaca, la mozzarella y las aceitunas. Revuelva suavemente hasta que esté bien mezclado.",
+    "Divida la pasta de forma uniforme entre cuatro platos (aproximadamente 2 y 1/4 tazas cada uno). Sirva inmediatamente."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "bce4e3aef8a82b3fc4765fd38611332a6946afb64c5a72991edb6c3a958da173",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "pasta-caprese",
+  "title": "Pasta caprese",
+  "url": "https://medlineplus.gov/spanish/recetas/pasta-caprese/"
+}

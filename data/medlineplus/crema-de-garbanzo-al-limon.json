@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 4,
+  "cookMinutes": 0,
+  "description": "¿No tiene hummus? ¡No hay problema! Prepare su propia crema de garbanzos con limón con esta rica receta.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_lemonygarbanzobeandip_fb.jpg",
+  "ingredients": [
+    "1 lata (15 onzas) de garbanzos enjuagados y escurridos",
+    "1/2 taza de crema agria descremada",
+    "2 cucharadas de jugo de limón",
+    "1 cucharada de aceite",
+    "1/2 cucharadita de comino molido",
+    "1 cucharadita salsa picante",
+    "2 dientes de ajo finamente picados o 1/2 cucharadita de ajo en polvo",
+    "2 cucharadas o más de cilantro picado"
+  ],
+  "instructions": [
+    "Para una salsa suave para untar, ponga todos los ingredientes en la licuadora y procese hasta que quede sin grumos. Para una crema para untar con grumos, muela bien los garbanzos con un tenedor u otro utensilio para hacer puré de papas. Añada los demás ingredientes y revuelva.",
+    "Si es necesario, añada líquido para obtener la consistencia que desea.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "sauce"
+  ],
+  "photoSha256": "1bf5a384c6fa0d055bd6393c255b521be2875b07f9a5dac07828e581113fa650",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "crema-de-garbanzo-al-limon",
+  "title": "Crema de garbanzo al limón",
+  "url": "https://medlineplus.gov/spanish/recetas/crema-de-garbanzo-al-limon/"
+}

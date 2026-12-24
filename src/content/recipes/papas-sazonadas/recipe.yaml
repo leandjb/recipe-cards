@@ -1,0 +1,61 @@
+title: Papas sazonadas
+summary: Gajos de papa con cáscara, horneados con ajo, cebolla y chile en polvo.
+photo:
+  file: ./photo.jpg
+  alt: Gajos de papa dorados con cáscara y especias rojas sobre una bandeja de hornear.
+  source: https://medlineplus.gov/images/recipe_potatowedges_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - spicy
+  - smoky
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 20
+    text: Cocine los gajos en la freidora de aire a 200 °C, moviéndolos a la mitad del tiempo.
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-sodium
+ingredients:
+  - id: papa
+    quantity: 0.5
+    unit: unit
+    name: papa grande con cáscara
+  - id: aceite
+    quantity: 5.5
+    unit: ml
+    name: aceite vegetal
+    household: 1 cucharadita
+  - id: especias
+    unit: pinch
+    name: páprika dulce, ajo, chile y cebolla en polvo
+steps:
+  - text: Caliente el horno a 230 °C.
+  - text: Lave bien la papa con un cepillo y quítele las partes dañadas, sin pelarla. Córtela en gajos largos.
+    uses:
+      - papa
+  - text: Mezcle el aceite con las especias y unte los gajos por todos los lados.
+    uses:
+      - aceite
+      - especias
+  - text: Póngalos en una bandeja, con un espacio entre cada gajo. Hornee.
+    minutes: 30
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/papas-sazonadas/
+  retrievedAt: 2026-12-24

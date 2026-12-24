@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 38,
+  "cookMinutes": 45,
+  "description": "Estas barritas de manzana tienen todo el sabor de una clásica tarta de manzana pero es más saludable. ¡Especiales para los niños! Pruebe esta receta hoy.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_applebars_fb.jpg",
+  "ingredients": [
+    "1/2 taza de harina",
+    "1/2 taza de harina integral",
+    "1/4 cucharadita de sal",
+    "1/2 cucharadita de bicarbonato de sodio",
+    "1/2 taza de azúcar morena",
+    "1 taza de avena tradicional",
+    "1/2 cucharadita de canela",
+    "1/2 cucharadita de nuez moscada",
+    "1 pizca de clavo de olor (opcional)",
+    "1/2 taza de mantequilla",
+    "3 tazas de manzanas, peladas y cortadas en tajadas (unas 2 manzanas medianas de 3 pulgadas de diámetro)",
+    "2/3 taza de pasas",
+    "1/4 taza de azúcar"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F. Engrase ligeramente un recipiente para hornear de 9 x 13 pulgadas.",
+    "Mezcle los dos tipos de harina, la sal y el bicarbonato de sodio en un recipiente hondo. Añada la azúcar morena, la avena y las especias.",
+    "Agregue la mantequilla separándola con dos cuchillos hasta que la mezcla se vea como migas de pan no muy finas.",
+    "Esparza la mitad de la mezcla en el recipiente para hornear. Coloque encima las rebanadas de manzana y pasas y rocíe con azúcar. Esparza el resto de la mezcla en forma pareja sobre las manzanas.",
+    "Hornee a 350 °F de 40 a 50 minutos. Deje enfriar y corte en 12 barras."
+  ],
+  "mealTypes": [
+    "snack",
+    "dessert"
+  ],
+  "photoSha256": "dadcc2617fc72017b11c03b0c08b668a72c6715bef9f08bcd45593adce2360a2",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "barritas-de-manzana",
+  "title": "Barritas de manzana",
+  "url": "https://medlineplus.gov/spanish/recetas/barritas-de-manzana/"
+}

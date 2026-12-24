@@ -1,0 +1,73 @@
+title: Pan integral rápido
+summary: Pan integral sin levadura, hecho con suero de leche y horneado en un molde individual.
+photo:
+  file: ./photo.jpg
+  alt: Rebanada de pan integral oscuro con la corteza dorada y la miga firme.
+  source: https://medlineplus.gov/images/recipe_quickbrownbread_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 50
+methods:
+  - oven-baked
+mealTypes:
+  - bread
+diets:
+  - low-fat
+ingredients:
+  - id: harina-integral
+    quantity: 15
+    unit: g
+    name: harina de trigo integral
+    household: 2 cucharadas
+  - id: harina
+    quantity: 5
+    unit: g
+    name: harina de trigo blanca
+    household: 1 cucharada
+  - id: azucar
+    quantity: 4.5
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: bicarbonato
+    unit: pinch
+    name: bicarbonato de sodio
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: suero
+    quantity: 30
+    unit: ml
+    name: suero de leche
+    household: 2 cucharadas
+steps:
+  - text: Caliente el horno a 180 °C. Engrase ligeramente un molde individual.
+  - text: Mezcle las harinas, el azúcar, el bicarbonato y la sal en un tazón.
+    uses:
+      - harina-integral
+      - harina
+      - azucar
+      - bicarbonato
+      - sal
+  - text: Agregue el suero de leche y revuelva hasta que esté bien mezclado.
+    uses:
+      - suero
+  - text: Vierta la masa en el molde y hornee hasta que dore y un palillo salga limpio.
+    minutes: 25
+  - text: Déjelo enfriar 5 minutos y sáquelo del molde. Espere 15 minutos más antes de cortarlo.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Envuelva las sobras y guárdelas a temperatura ambiente.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pan-integral-rapido/
+  retrievedAt: 2026-12-24

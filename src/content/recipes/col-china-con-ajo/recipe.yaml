@@ -1,0 +1,66 @@
+title: Col china con ajo
+summary: Col china salteada a fuego alto con bastante ajo, tierna y todavía crocante.
+photo:
+  file: ./photo.jpg
+  alt: Hojas y tallos de col china salteados con ajo picado en una olla.
+  source: https://medlineplus.gov/images/recipe_garlicbokchoy_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - umami
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: col-china
+    quantity: 113
+    unit: g
+    name: col china
+    household: 2 tazas
+    preparation: en trozos
+  - id: ajo
+    quantity: 6
+    unit: g
+    name: ajo
+    household: 1 diente grande
+    preparation: picado fino
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: sal
+    unit: pinch
+    name: sal
+steps:
+  - text: Corte la col china a lo ancho en trozos fáciles de comer.
+    uses:
+      - col-china
+  - text: Saltee el ajo con el aceite en una olla a fuego alto hasta que suelte el olor.
+    uses:
+      - ajo
+      - aceite
+  - text: Agregue la col china y la sal, y revuelva rápido hasta que las hojas se marchiten y los tallos estén tiernos pero crocantes.
+    minutes: 4
+    uses:
+      - col-china
+      - sal
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/col-china-con-ajo/
+  retrievedAt: 2026-12-24

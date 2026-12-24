@@ -1,0 +1,76 @@
+title: Coles de Bruselas tostadas con miel y mostaza
+summary: Coles de Bruselas asadas en el horno y bañadas en miel con mostaza.
+photo:
+  file: ./photo.jpg
+  alt: Coles de Bruselas asadas y brillantes por la salsa de miel y mostaza en una bandeja.
+  source: https://medlineplus.gov/images/recipe_roastedhoneymustardbrusselssprouts_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - bitter
+  - salty
+  - toasted
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 10
+    text: Ase las coles en la freidora de aire a 190 °C y sacúdalas a la mitad.
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: coles
+    quantity: 88
+    unit: g
+    name: coles de Bruselas
+    household: 1 taza
+    preparation: cortadas por la mitad
+  - id: mantequilla
+    quantity: 5
+    unit: g
+    name: margarina o mantequilla derretida
+    household: 1 cucharadita
+  - id: miel
+    quantity: 7.5
+    unit: ml
+    name: miel
+    household: 1 cucharadita y media
+  - id: mostaza
+    quantity: 2.5
+    unit: g
+    name: mostaza preparada
+    household: media cucharadita
+  - id: cebolla
+    unit: pinch
+    name: cebolla en polvo
+steps:
+  - text: Precaliente el horno a 220 °C.
+  - text: En un tazón, mezcle la mantequilla, la miel, la mostaza y la cebolla. Resérvelo.
+    uses:
+      - mantequilla
+      - miel
+      - mostaza
+      - cebolla
+  - text: Ponga las coles en una bandeja y áselas hasta que estén blandas.
+    minutes: 12
+    uses:
+      - coles
+  - text: Revuelva las coles con la salsa hasta cubrirlas bien. Sírvalas calientes.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/coles-de-bruselas-tostadas-con-miel-y-mostaza/
+  retrievedAt: 2026-12-24

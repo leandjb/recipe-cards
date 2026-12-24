@@ -1,0 +1,99 @@
+title: Enchiladas de espinacas y fríjoles negros
+summary: Una enchilada horneada de espinaca, fríjoles negros, maíz y queso mozzarella.
+photo:
+  file: ./photo.jpg
+  alt: Enchilada bañada en salsa roja con queso derretido y burbujeante por encima.
+  source: https://medlineplus.gov/images/recipe_spinachandblackbeanenchiladas_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - dairy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 20
+methods:
+  - oven-baked
+mealTypes:
+  - dinner
+diets:
+  - low-carb
+ingredients:
+  - id: espinaca
+    quantity: 18
+    unit: g
+    name: espinaca congelada
+    household: 2 cucharadas
+    preparation: descongelada y escurrida
+  - id: frijoles
+    quantity: 16
+    unit: g
+    name: fríjoles negros de lata
+    household: 1 cucharada y media
+    preparation: escurridos y enjuagados
+  - id: maiz
+    quantity: 16
+    unit: g
+    name: maíz tierno
+    household: 1 cucharada y media
+  - id: cebollin
+    quantity: 3
+    unit: g
+    name: cebollín
+    household: 1 cucharadita
+    preparation: en rodajas finas
+  - id: cilantro
+    unit: to-taste
+    name: cilantro
+    preparation: picado
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso mozzarella
+    household: 2 cucharadas
+    preparation: rallado
+  - id: salsa
+    quantity: 45
+    unit: ml
+    name: salsa para enchiladas
+    household: 3 cucharadas
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de harina integral pequeña
+steps:
+  - text: Precaliente el horno a 190 °C.
+  - text: Exprima la espinaca para sacarle toda el agua.
+    uses:
+      - espinaca
+  - text: Mezcle la espinaca, los fríjoles, el maíz, el cebollín, el cilantro y casi todo el queso.
+    uses:
+      - espinaca
+      - frijoles
+      - maiz
+      - cebollin
+      - cilantro
+      - queso
+  - text: Cubra el fondo de un recipiente pequeño para hornear con un poco de salsa.
+    uses:
+      - salsa
+  - text: Rellene la tortilla, enróllela y póngala con el borde hacia abajo. Cúbrala con el resto de la salsa y del queso.
+    uses:
+      - tortilla
+      - salsa
+      - queso
+  - text: Hornee hasta que el queso burbujee. Sírvala caliente.
+    minutes: 20
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/enchiladas-de-espinacas-y-frijoles-negros/
+  retrievedAt: 2026-12-24

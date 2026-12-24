@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 45,
+  "description": "¿Quién tiene tiempo para esperar a que suba el pan? ¡Este pan rápido de trigo integral solo toma 10 minutos para preparar y 45 minutos en el horno!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_wholewheatquickbread_fb.jpg",
+  "ingredients": [
+    "1 taza de harina multiuso",
+    "1 1/2 taza de harina integral",
+    "1 cucharadita de bicarbonato de sodio",
+    "1 cucharadita de polvo de hornear",
+    "3/4 cucharadita de sal",
+    "2 tazas de buttermilk (suero de mantequilla)",
+    "2 cucharadas de aceite",
+    "3 cucharadas de azúcar morena"
+  ],
+  "instructions": [
+    "Precaliente el horno a 350 °F. Unte ligeramente con aceite líquido o en spray la parte inferior de un molde para hornear de 8 x 8.",
+    "En un tazón grande mezcle ambas harinas, el bicarbonato de sodio, polvo de hornear y sal. Mezcle bien.",
+    "En otro tazón combine el buttermilk, aceite y azúcar morena. Asegúrese que el azúcar no tenga grumos.",
+    "Añada los ingredientes líquidos a la mezcla de las harinas. Mezcle hasta que los ingredientes secos estén húmedos.",
+    "Vierta la masa en un molde para hornear y espárzala hacia las esquinas del recipiente.",
+    "Hornee durante 40 a 45 minutos. La parte superior debe verse dorada.",
+    "Enfríe ligeramente y sáquelo del molde. Rebane con un cuchillo de sierra.",
+    "Envuelva lo que sobre en plástico y guarde a temperatura ambiente."
+  ],
+  "mealTypes": [
+    "bread"
+  ],
+  "photoSha256": "a8088f3de10253e401c1f86860157df32d2c568d2782926662f209f4b6f4b602",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 16,
+  "slug": "pan-rapido-de-trigo-integral",
+  "title": "Pan rápido de trigo integral",
+  "url": "https://medlineplus.gov/spanish/recetas/pan-rapido-de-trigo-integral/"
+}

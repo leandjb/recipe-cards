@@ -1,0 +1,104 @@
+title: Orzo con puerros y champiñones
+summary: Pasta orzo cocida en caldo con puerro, champiñones y tomate, cremosa por el queso.
+photo:
+  file: ./photo.jpg
+  alt: Plato de pasta orzo con puerro, champiñones y trozos de tomate, servida caliente.
+  source: https://medlineplus.gov/images/recipe_leekandmushroomorzo_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - earthy
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - side
+diets:
+  - vegetarian
+ingredients:
+  - id: puerro
+    quantity: 20
+    unit: g
+    name: puerro picado
+    household: 2 cucharadas
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite
+    household: media cucharadita
+  - id: champinones
+    quantity: 16
+    unit: g
+    name: champiñones en rodajas
+    household: 2 cucharadas
+  - id: orzo
+    quantity: 19
+    unit: g
+    name: pasta orzo seca
+    household: 2 cucharadas
+  - id: caldo
+    quantity: 55
+    unit: ml
+    name: caldo de verduras
+    household: un cuarto de taza
+  - id: tomate
+    quantity: 30
+    unit: g
+    name: tomate picado
+    household: 2 cucharadas
+  - id: queso-crema
+    quantity: 5
+    unit: g
+    name: queso crema
+    household: 1 cucharadita
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Saltee el puerro en una sartén con el aceite a fuego medio, hasta que ablande.
+    minutes: 5
+    uses:
+      - puerro
+      - aceite
+  - text: Añada los champiñones y cocine hasta que ablanden.
+    minutes: 5
+    uses:
+      - champinones
+  - text: Agregue el orzo y tuéstelo unos minutos, revolviendo seguido.
+    minutes: 3
+    uses:
+      - orzo
+  - text: Vierta el caldo y deje que hierva. Baje el fuego y cocine hasta que el orzo esté casi tierno.
+    minutes: 8
+    uses:
+      - caldo
+  - text: Añada el tomate y cocine a fuego lento hasta que el orzo esté tierno.
+    minutes: 2
+    uses:
+      - tomate
+  - text: Retire del fuego y agregue el queso crema, el ajo en polvo, la sal y la pimienta. Sirva caliente.
+    uses:
+      - queso-crema
+      - ajo
+      - sal
+      - pimienta
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/orzo-con-puerros-y-champinones/
+  retrievedAt: 2026-12-24

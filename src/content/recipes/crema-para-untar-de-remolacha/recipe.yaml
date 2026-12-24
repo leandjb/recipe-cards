@@ -1,0 +1,71 @@
+title: Crema para untar de remolacha
+summary: Una crema rosada de remolacha con limón, ajo y comino, para untar.
+photo:
+  file: ./photo.jpg
+  alt: Tazón con crema para untar de remolacha de color fucsia intenso.
+  source: https://medlineplus.gov/images/recipe_beetdip_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - earthy
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: remolacha
+    quantity: 35
+    unit: g
+    name: remolacha cocida o de lata
+    household: 2 cucharadas y media
+    preparation: escurrida
+  - id: limon
+    quantity: 4
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: comino
+    unit: pinch
+    name: comino
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: tahini
+    unit: to-taste
+    name: pasta de ajonjolí
+    household: una pizca
+steps:
+  - text: Licúe la remolacha con el limón, el ajo, el comino, la sal, la pimienta y la pasta de ajonjolí hasta que no queden grumos.
+    uses:
+      - remolacha
+      - limon
+      - ajo
+      - comino
+      - sal
+      - pimienta
+      - tahini
+  - text: Si la quiere más suave, agregue una cucharadita de agua o del jugo de la remolacha.
+  - text: Tápela y guárdela en la nevera hasta servirla.
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/crema-para-untar-de-remolacha/
+  retrievedAt: 2026-12-24

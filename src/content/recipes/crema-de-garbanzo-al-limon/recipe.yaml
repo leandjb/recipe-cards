@@ -1,0 +1,85 @@
+title: Crema de garbanzo al limón
+summary: Una crema para untar de garbanzo con limón, comino y cilantro.
+photo:
+  file: ./photo.jpg
+  alt: Tazón pequeño con crema de garbanzo espesa, un hilo de aceite y cilantro picado.
+  source: https://medlineplus.gov/images/recipe_lemonygarbanzobeandip_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - salty
+  - spicy
+  - earthy
+  - herbal
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - vegetarian
+  - gluten-free
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: garbanzos
+    quantity: 16
+    unit: g
+    name: garbanzos de lata
+    household: 1 cucharada y media
+    preparation: enjuagados y escurridos
+  - id: crema
+    quantity: 7.5
+    unit: g
+    name: crema agria descremada
+    household: media cucharada
+  - id: limon
+    quantity: 2
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un cuarto de cucharadita
+  - id: comino
+    unit: pinch
+    name: comino molido
+  - id: picante
+    unit: to-taste
+    name: salsa picante
+    household: unas gotas
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: cilantro
+    unit: to-taste
+    name: cilantro
+    preparation: picado
+steps:
+  - text: Aplaste bien los garbanzos con un tenedor. Si la quiere muy suave, use la licuadora.
+    uses:
+      - garbanzos
+  - text: Agregue los demás ingredientes y revuelva. Si queda muy espesa, agregue un chorrito de agua.
+    uses:
+      - crema
+      - limon
+      - aceite
+      - comino
+      - picante
+      - ajo
+      - cilantro
+notes:
+  - type: grandma-secret
+    text: Úntela en una arepa o sírvala con palitos de zanahoria y pepino.
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/crema-de-garbanzo-al-limon/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 30,
+  "description": "Esta receta de tofu horneado es fácil y versátil como un marinado picante de soya y miel o un marinado cítrico de soya y limón. De cualquier manera, ¡es agridulce y delicioso!",
+  "diets": [
+    "vegetarian",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedtofu_fb.jpg",
+  "ingredients": [
+    "16 onzas de tofu firme o extra firme, fresco o congelado y descongelado",
+    "2 cucharadas de salsa de soya baja en sodio",
+    "2 cucharadas de vinagre (pruebe balsámico, de cidra o arroz)",
+    "1 cucharada de miel de abeja o azúcar morena",
+    "1 cucharada de aceite vegetal (pruebe aceite de sésamo)",
+    "1/3 taza de salsa de soya baja en sodio",
+    "1/3 taza de jugo de limón verde",
+    "3 cucharadas de aceite vegetal (pruebe aceite de sésamo)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Con una toalla de papel, presione el agua del tofu y córtelo como quiera: triángulos, cubos, rebanadas o palitos.",
+    "Mezcle los ingredientes del adobo en un tazón. Agregue el tofu y deje que se marine por lo menos 30 minutos.",
+    "Precaliente el horno a 350 °F.",
+    "Escurra el tofu y coloque las piezas en una bandeja para hornear. Forre la bandeja para hornear con aluminio para una limpieza más fácil.",
+    "Hornee hasta que el tofu esté firme y ligeramente dorado, alrededor de 30 minutos. Voltee las piezas una vez durante la cocción.",
+    "Refrigere las sobras en las siguientes dos horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "side"
+  ],
+  "photoSha256": "97774491fb8e392fd11b09317b3ed0a9b277f652b267ffd8d600475b154a1475",
+  "prepMinutes": 60,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "tofu-horneado",
+  "title": "Tofu horneado",
+  "url": "https://medlineplus.gov/spanish/recetas/tofu-horneado/"
+}

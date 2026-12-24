@@ -1,0 +1,67 @@
+title: Nuggets de pollo crujientes
+summary: Cubitos de pollo cubiertos con cereal triturado y salsa de barbacoa, horneados hasta quedar crujientes.
+photo:
+  file: ./photo.jpg
+  alt: Cubitos de pollo dorados con costra de cereal sobre una bandeja de hornear.
+  source: https://medlineplus.gov/images/recipe_crunchychickennuggets_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - smoky
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 12
+    text: Cocine los cubitos en la freidora de aire a 190 °C hasta que estén dorados.
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - low-fat
+ingredients:
+  - id: pollo
+    quantity: 90
+    unit: g
+    name: pechuga de pollo sin hueso y sin piel
+    household: 6 cubitos de 2,5 cm
+  - id: barbacoa
+    quantity: 25
+    unit: ml
+    name: salsa de barbacoa
+    household: 2 cucharadas
+  - id: cereal
+    quantity: 18
+    unit: g
+    name: hojuelas de cereal
+    household: media taza
+steps:
+  - text: Caliente el horno a 190 °C. Mezcle el pollo con la salsa de barbacoa en un tazón.
+    uses:
+      - pollo
+      - barbacoa
+  - text: Ponga el cereal en una bolsa de plástico y rómpalo en pedazos pequeños.
+    uses:
+      - cereal
+  - text: Meta los cubitos en la bolsa, ciérrela y agite para cubrirlos.
+  - text: Póngalos sobre una bandeja ligeramente engrasada y hornéelos hasta que estén crujientes y el pollo no esté rosado por dentro.
+    minutes: 22
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/nuggets-de-pollo-crujientes/
+  retrievedAt: 2026-12-24

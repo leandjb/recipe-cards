@@ -1,0 +1,77 @@
+title: Crema de garbanzos para untar (Hummus sin tahini)
+summary: Un hummus más liviano, con yogur en lugar de pasta de ajonjolí.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de hummus claro y cremoso espolvoreado con comino.
+  source: https://medlineplus.gov/images/recipe_hummusnotahini_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sour
+  - salty
+  - earthy
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: garbanzos
+    quantity: 16
+    unit: g
+    name: garbanzos de lata
+    household: 1 cucharada y media
+    preparation: enjuagados y escurridos
+  - id: limon
+    quantity: 2
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+  - id: aceite
+    quantity: 0.5
+    unit: ml
+    name: aceite vegetal
+    household: unas gotas
+  - id: yogur
+    quantity: 7.5
+    unit: g
+    name: yogur natural sin grasa
+    household: media cucharada
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: comino
+    unit: pinch
+    name: comino molido
+steps:
+  - text: Aplaste bien los garbanzos con un tenedor, o use la licuadora para que quede más suave.
+    uses:
+      - garbanzos
+  - text: Mezcle con los demás ingredientes. Si queda muy espeso, agregue unas gotas de agua.
+    uses:
+      - limon
+      - aceite
+      - yogur
+      - ajo
+      - pimienta
+      - comino
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/crema-de-garbanzos-para-untar-hummus-sin-tahini/
+  retrievedAt: 2026-12-24

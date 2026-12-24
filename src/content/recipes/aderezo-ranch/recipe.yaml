@@ -1,0 +1,75 @@
+title: Aderezo ranch
+summary: El clásico aderezo ranch, más liviano, con suero de leche y hierbas secas.
+photo:
+  file: ./photo.jpg
+  alt: Aderezo blanco y espeso con puntos verdes de perejil, servido en un tazón pequeño.
+  source: https://medlineplus.gov/images/recipe_ranchdressing_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - salty
+  - sour
+  - dairy
+  - herbal
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - lunch
+  - dinner
+  - sauce
+diets:
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: mayonesa
+    quantity: 10
+    unit: g
+    name: mayonesa baja en grasa
+    household: 2 cucharaditas
+  - id: suero
+    quantity: 20
+    unit: ml
+    name: suero de leche bajo en grasa
+    household: 4 cucharaditas
+  - id: perejil
+    unit: pinch
+    name: perejil seco
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: cebolla
+    unit: pinch
+    name: cebolla en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: to-taste
+    name: pimienta
+steps:
+  - text: Mezcle todos los ingredientes en un tazón pequeño hasta que quede suave.
+    uses:
+      - mayonesa
+      - suero
+      - perejil
+      - ajo
+      - cebolla
+      - sal
+      - pimienta
+  - text: Tape el tazón y guárdelo en la nevera hasta la hora de servir.
+notes:
+  - type: substitution
+    text: Si no consigue suero de leche, mezcle leche con unas gotas de limón y espere cinco minutos.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/aderezo-ranch/
+  retrievedAt: 2026-12-24

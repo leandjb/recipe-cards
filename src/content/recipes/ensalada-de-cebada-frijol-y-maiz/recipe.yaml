@@ -1,0 +1,113 @@
+title: Ensalada de cebada, fríjol y maíz
+summary: Cebada con fríjoles rojos, maíz y pimentón, aliñada con limón y aceite.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de cebada con fríjoles rojos, maíz amarillo y pimentón rojo picado en un tazón.
+  source: https://medlineplus.gov/images/recipe_barleybeanandcornsalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sour
+  - salty
+  - earthy
+  - citrusy
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 45
+methods:
+  - boiled
+mealTypes:
+  - side
+  - salad
+diets:
+  - vegetarian
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: cebada
+    quantity: 9
+    unit: g
+    name: cebada perlada
+    household: 1 cucharada
+  - id: frijoles
+    quantity: 22
+    unit: g
+    name: fríjoles rojos de lata
+    household: 2 cucharadas
+    preparation: escurridos y enjuagados
+  - id: maiz
+    quantity: 14
+    unit: g
+    name: maíz tierno
+    household: 1 cucharada y media
+  - id: pimenton
+    quantity: 13
+    unit: g
+    name: pimentón rojo
+    household: 1 cucharada y media
+    preparation: picado fino
+  - id: apio
+    quantity: 4
+    unit: g
+    name: apio
+    household: 1 cucharadita
+    preparation: picado
+  - id: cebollin
+    quantity: 2
+    unit: g
+    name: cebollín
+    household: 1 cucharadita
+    preparation: picado
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: limon
+    quantity: 5
+    unit: ml
+    name: jugo de limón
+    household: 1 cucharadita
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: condimentos
+    unit: to-taste
+    name: sal
+    preparation: y pimienta
+  - id: cilantro
+    unit: to-taste
+    name: cilantro o perejil fresco
+steps:
+  - text: Cocine la cebada en agua hirviendo hasta que esté blanda. Escúrrala y déjela enfriar.
+    minutes: 40
+    uses:
+      - cebada
+  - text: Mezcle la cebada con todos los ingredientes menos el cilantro.
+    uses:
+      - cebada
+      - frijoles
+      - maiz
+      - pimenton
+      - apio
+      - cebollin
+      - ajo
+      - limon
+      - aceite
+      - condimentos
+  - text: Tape la ensalada y déjela en la nevera varias horas o toda la noche, para que se mezclen los sabores.
+  - text: Decórela con el cilantro y sírvala.
+    uses:
+      - cilantro
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-cebada-frijol-y-maiz/
+  retrievedAt: 2026-12-24

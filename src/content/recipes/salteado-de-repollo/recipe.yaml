@@ -1,0 +1,84 @@
+title: Salteado de repollo
+summary: Repollo salteado con apio, cebolla, pimentón y un poco de tomate fresco.
+photo:
+  file: ./photo.jpg
+  alt: Repollo salteado con apio, pimentón verde y trozos de tomate en una sartén.
+  source: https://medlineplus.gov/images/recipe_cabbagestirfry_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sweet
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 15
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: apio
+    quantity: 14
+    unit: g
+    name: apio en pedazos
+    household: 1 cucharada
+  - id: cebolla
+    quantity: 23
+    unit: g
+    name: cebolla picada
+    household: 2 cucharadas
+  - id: repollo
+    quantity: 30
+    unit: g
+    name: repollo rallado o picado
+    household: media taza
+  - id: pimenton
+    quantity: 11
+    unit: g
+    name: pimentón verde picado
+    household: 1 cucharada
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+  - id: tomate
+    quantity: 25
+    unit: g
+    name: tomate picado
+    household: 2 cucharadas
+steps:
+  - text: Caliente el aceite en una sartén a fuego medio alto. Agregue el apio y la cebolla. Cocine hasta que estén tiernos.
+    minutes: 5
+    uses:
+      - aceite
+      - apio
+      - cebolla
+  - text: Agregue el repollo, el pimentón, la sal y la pimienta. Cocine revolviendo seguido, para que el repollo suelte el agua.
+    minutes: 7
+    uses:
+      - repollo
+      - pimenton
+      - condimentos
+  - text: Añada el tomate justo antes de servir.
+    uses:
+      - tomate
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salteado-de-repollo/
+  retrievedAt: 2026-12-24

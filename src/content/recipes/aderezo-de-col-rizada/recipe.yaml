@@ -1,0 +1,89 @@
+title: Aderezo de col rizada
+summary: Una crema suave de col rizada y queso cottage, con un toque de limón y picante.
+photo:
+  file: ./photo.jpg
+  alt: Crema verde clara de col rizada y queso cottage servida en un tazón pequeño.
+  source: https://medlineplus.gov/images/recipe_kaledip_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - spicy
+  - dairy
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 5
+methods:
+  - sauteed
+mealTypes:
+  - lunch
+  - snack
+  - sauce
+diets:
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 0.5
+    unit: ml
+    name: aceite vegetal
+    household: unas gotas
+  - id: col-rizada
+    quantity: 5
+    unit: g
+    name: col rizada
+    household: un cuarto de taza
+    preparation: picada fina
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: queso-cottage
+    quantity: 19
+    unit: g
+    name: queso cottage bajo en grasa
+    household: 1 cucharada y media
+  - id: chile
+    unit: pinch
+    name: hojuelas de ají rojo
+  - id: limon
+    quantity: 1
+    unit: ml
+    name: jugo de limón
+    household: unas gotas
+steps:
+  - text: Caliente el aceite en un sartén pequeño a fuego medio. Agregue la col rizada, el ajo y la sal.
+    uses:
+      - aceite
+      - col-rizada
+      - ajo
+      - sal
+  - text: Revuelva y cocine hasta que la col rizada esté tierna. Apague el fuego y déjela enfriar.
+    minutes: 3
+    uses:
+      - col-rizada
+  - text: Machaque la col rizada con el queso cottage hasta que quede una crema suave. Si tiene licuadora pequeña, úsela.
+    uses:
+      - col-rizada
+      - queso-cottage
+  - text: Sazone con el ají y el limón. Sírvala de una vez o bien fría.
+    uses:
+      - chile
+      - limon
+notes:
+  - type: grandma-secret
+    text: Úntela en una arepa delgada o sírvala con palitos de zanahoria.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/aderezo-de-col-rizada/
+  retrievedAt: 2026-12-24

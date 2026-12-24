@@ -1,0 +1,110 @@
+title: Pavo al estilo Stroganoff
+summary: Pavo cocido con macarrones, arvejas y crema de champiñones, con cereal triturado encima.
+photo:
+  file: ./photo.jpg
+  alt: Plato de macarrones cremosos con trozos de pavo y arvejas, cubierto con cereal triturado.
+  source: https://medlineplus.gov/images/recipe_turkeystroganoff_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - dinner
+diets: []
+ingredients:
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite
+    household: media cucharadita
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla pequeña picada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: pavo
+    quantity: 35
+    unit: g
+    name: pavo cocido en trozos
+    household: 3 cucharadas
+  - id: agua
+    quantity: 60
+    unit: ml
+    name: agua
+    household: un cuarto de taza
+  - id: leche
+    quantity: 30
+    unit: ml
+    name: leche descremada
+    household: 2 cucharadas
+  - id: crema
+    quantity: 38
+    unit: g
+    name: crema de champiñones enlatada
+    household: 3 cucharadas
+  - id: arvejas
+    quantity: 35
+    unit: g
+    name: arvejas congeladas
+    household: 3 cucharadas
+  - id: macarron
+    quantity: 28
+    unit: g
+    name: macarrón crudo
+    household: un cuarto de taza
+  - id: condimentos
+    unit: pinch
+    name: eneldo y pimienta negra
+  - id: cereal
+    quantity: 4
+    unit: g
+    name: cereal de hojuelas de maíz
+    household: 2 cucharadas
+  - id: crema-agria
+    quantity: 15
+    unit: ml
+    name: crema agria descremada
+    household: 1 cucharada
+steps:
+  - text: Sofría la cebolla en el aceite a fuego medio alto hasta que esté transparente. Añada el ajo y cocine medio minuto.
+    minutes: 3
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+  - text: Añada el pavo, el agua, la leche, la crema de champiñones y las arvejas. Deje que hierva.
+    uses:
+      - pavo
+      - agua
+      - leche
+      - crema
+      - arvejas
+  - text: Agregue el macarrón, el eneldo y la pimienta. Baje el fuego y cocine hasta que la pasta esté tierna. Revuelva de vez en cuando.
+    minutes: 12
+    uses:
+      - macarron
+      - condimentos
+  - text: Mientras tanto muela el cereal en un recipiente pequeño.
+    uses:
+      - cereal
+  - text: Antes de servir, agregue la crema agria y espolvoree el cereal molido.
+    uses:
+      - crema-agria
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pavo-al-estilo-stroganoff/
+  retrievedAt: 2026-12-24

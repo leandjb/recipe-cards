@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 2,
+  "cookMinutes": 0,
+  "description": "Esta receta de pepinos de refrigerador está hecha con pepino fresco y condimentos de su alacena. ¡Es fácil y rápida!",
+  "diets": [
+    "vegetarian",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_refrigeratorpickledcucumbers_fb.jpg",
+  "ingredients": [
+    "2/3 taza de vinagre (de cualquier tipo)",
+    "1/3 taza de agua",
+    "1 cucharadita de sal",
+    "2 a 4 cucharaditas de azúcar",
+    "1 a 2 cucharadas de condimentos*",
+    "1 1/2 tazas de rebanadas de pepino"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén pequeño, caliente el vinagre, agua, sal y azúcar hasta que la mezcla hierva a fuego lento. Revuelva hasta que la sal y el azúcar se disuelvan y quite del fuego.",
+    "Coloque los condimentos en el fondo de un frasco de vidrio limpio del tamaño de una pinta (2 tazas). Añada las rodajas de pepino, empacándolas cerca. Deje un espacio de alrededor de 1/2 pulgada en la parte superior del frasco.",
+    "Llene el tarro con la mezcla de vinagre tibio para cubrir los pepinos. Cierre el tarro con una tapa limpia y refrigere de 1 a 3 días para que se desarrollen los sabores.",
+    "Almacene los pepinos en el refrigerador. Utilice dentro de los siguientes 3 meses.",
+    "*Notas:",
+    "Ideas para condimentos frescos: albahaca, cilantro, eneldo, ajo, jengibre, chile picante, cebolla, orégano y tomillo.",
+    "Ideas para condimentos secos: hojas de laurel, apio, semillas de comino o eneldo, chile seco, granos de pimienta, especias para encurtir, cúrcuma",
+    "Pruebe esto: 1 diente de ajo, 1/8 cucharada de hojuelas de chile rojo y 1 cucharadita de semilla de eneldo."
+  ],
+  "mealTypes": [
+    "snack",
+    "side"
+  ],
+  "photoSha256": "d71d5616610802b9c1408b522ff1063bf5db07ff211075a519e1fd389104d3cf",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "pepinos-de-refrigerador",
+  "title": "Pepinos de refrigerador",
+  "url": "https://medlineplus.gov/spanish/recetas/pepinos-de-refrigerador/"
+}

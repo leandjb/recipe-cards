@@ -1,0 +1,62 @@
+title: Salsa de yogur con frutas
+summary: Yogur con vainilla, canela y un poquito de azúcar morena, para mojar fruta.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de yogur con canela junto a rodajas de manzana para mojar.
+  source: https://medlineplus.gov/images/recipe_yogurtfruitdip_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - dairy
+  - spiced
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - sauce
+diets:
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: yogur
+    quantity: 31
+    unit: g
+    name: yogur natural descremado
+    household: 2 cucharadas
+  - id: vainilla
+    unit: to-taste
+    name: vainilla
+  - id: canela
+    unit: pinch
+    name: canela
+  - id: azucar
+    unit: pinch
+    name: azúcar morena
+  - id: manzana
+    quantity: 0.25
+    unit: unit
+    name: manzana en rodajas
+    preparation: para acompañar
+steps:
+  - text: En un tazón combine el yogur, la vainilla, la canela y el azúcar. Mezcle bien.
+    uses:
+      - yogur
+      - vainilla
+      - canela
+      - azucar
+  - text: Sirva con las rodajas de manzana u otra fruta.
+    uses:
+      - manzana
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-de-yogur-con-frutas/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,96 @@
+title: Panqueques de calabaza
+summary: Panqueques de calabaza con especias, con una carita hecha de pasas.
+photo:
+  file: ./photo.jpg
+  alt: Panqueque redondo de calabaza con una carita de pasas, servido en un plato.
+  source: https://medlineplus.gov/images/recipe_jackolanternspumpkinpancakes_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - spiced
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 5
+methods:
+  - griddled
+mealTypes:
+  - breakfast
+diets: []
+ingredients:
+  - id: huevo
+    quantity: 0.25
+    unit: unit
+    name: huevo
+  - id: calabaza
+    quantity: 15
+    unit: g
+    name: calabaza cocida o enlatada
+    household: 1 cucharada
+  - id: leche
+    quantity: 53
+    unit: ml
+    name: leche descremada
+    household: un cuarto de taza
+  - id: aceite
+    quantity: 3.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: harina
+    quantity: 31
+    unit: g
+    name: harina de trigo
+    household: un cuarto de taza
+  - id: azucar
+    quantity: 3.5
+    unit: g
+    name: azúcar morena
+    household: 1 cucharadita
+  - id: polvo-hornear
+    quantity: 1.5
+    unit: g
+    name: polvo de hornear
+    household: media cucharadita
+  - id: especias
+    unit: pinch
+    name: condimento para pastel de calabaza
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pasas
+    quantity: 5.5
+    unit: g
+    name: uvas pasas
+    household: 1 cucharada
+steps:
+  - text: En un tazón mezcle una cucharada del huevo batido, la calabaza, la leche y el aceite.
+    uses:
+      - huevo
+      - calabaza
+      - leche
+      - aceite
+  - text: Agregue la harina, el azúcar, el polvo de hornear, las especias y la sal. Revuelva suavemente.
+    uses:
+      - harina
+      - azucar
+      - polvo-hornear
+      - especias
+      - sal
+  - text: Unte un poquito de aceite en una sartén y caliéntela a fuego medio. Vierta un cuarto de taza de masa.
+  - text: Ponga las pasas sobre la masa para hacer los ojos y la boca mientras se cocina.
+    uses:
+      - pasas
+  - text: Voltee el panqueque una sola vez cuando tenga burbujas en toda la superficie y los bordes se sequen. Cocine hasta que el fondo esté dorado.
+    minutes: 4
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/panqueques-de-calabaza/
+  retrievedAt: 2026-12-24

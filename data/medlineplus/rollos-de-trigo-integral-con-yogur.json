@@ -1,0 +1,31 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 15,
+  "cookMinutes": 15,
+  "description": "¡Pruebe estos rollos de trigo integral con yogur! Los granos integrales son parte de una alimentación saludable y pueden reducir su riesgo de enfermedad cardíaca.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_wholewheatyogurtrolls_fb.jpg",
+  "ingredients": [
+    "1 1/2 taza de harina de trigo integral",
+    "1 3/4 cucharadita de bicarbonato de sodio",
+    "1 cucharadita de sal",
+    "1 1/4 taza de yogur natural bajo en grasa"
+  ],
+  "instructions": [
+    "Precaliente el horno a 450 °F.",
+    "Mezcle la harina, el bicarbonato de sodio y la sal juntos en un tazón grande. Añada el yogur al centro y mezcle hasta que se forme una masa.",
+    "Divida la masa en 10 bolas del mismo tamaño. Cúbrase las manos con harina y estire cada bola ligeramente hasta que su superficie esté lisa.",
+    "Coloque en una bandeja para hornear y aplaste cada bola hasta que tenga un grosor de 1/2 pulgada.",
+    "Hornee por 10 a 15 minutos, hasta que queden ligeramente dorados. Sirva caliente con una sopa o ensalada."
+  ],
+  "mealTypes": [
+    "bread"
+  ],
+  "photoSha256": "506b7ffb95a0fc908b4d33591aedfb48512aaca6b34f2328ccda77199c1821d1",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "rollos-de-trigo-integral-con-yogur",
+  "title": "Rollos de trigo integral con yogur",
+  "url": "https://medlineplus.gov/spanish/recetas/rollos-de-trigo-integral-con-yogur/"
+}

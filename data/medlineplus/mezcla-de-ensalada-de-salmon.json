@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 1,
+  "cookMinutes": 0,
+  "description": "Esta receta de mezcla de ensalada de salmón es rápida de preparar y una gran fuente de proteína, calcio y vitamina D. Puede servirse sobre lechuga o como un sándwich.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_salmonsaladmix_fb.jpg",
+  "ingredients": [
+    "1 lata (14.75 onzas) de salmón, escurrido",
+    "1/4 taza de salsa de pepinillo (eneldo o dulce) o pepino picado",
+    "1/4 taza de yogur natural bajo en grasa",
+    "2 cucharadas de mayonesa",
+    "2 cucharadas de jugo de limón (alrededor de medio limón)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un tazón mediano, desmenuce el salmón y machaque los huesos pequeños con un tenedor.",
+    "Agregue la salsa de pepinillo, el yogur, la mayonesa y el jugo de limón. Mezcle hasta que esté bien combinado.",
+    "Refrigere antes de servir. Sirva sobre ensalada verde o utilice para rellenar un sándwich.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "salad"
+  ],
+  "photoSha256": "845ac46347454e6b21ee1f93a4d497e815cb889703561d5c35ce377a56a86dac",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "mezcla-de-ensalada-de-salmon",
+  "title": "Mezcla de ensalada de salmón",
+  "url": "https://medlineplus.gov/spanish/recetas/mezcla-de-ensalada-de-salmon/"
+}

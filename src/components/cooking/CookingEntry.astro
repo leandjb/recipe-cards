@@ -1,0 +1,15 @@
+---
+import Button from '../ui/Button.astro';
+import { copy } from '../../lib/copy/es-co';
+import { href } from '../../lib/site/paths';
+
+interface Props {
+  readonly slug: string;
+}
+
+const { slug } = Astro.props;
+---
+
+<Button variant="primary" href={href(`/recetas/${slug}/cocinar/`)}>
+  {copy.cooking.start}
+</Button>

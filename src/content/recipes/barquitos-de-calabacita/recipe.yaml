@@ -1,0 +1,74 @@
+title: Barquitos de calabacín
+summary: Mitades de calabacín rellenas de salsa de tomate y queso, horneadas hasta gratinar.
+photo:
+  file: ./photo.jpg
+  alt: Medio calabacín horneado, relleno de salsa de tomate y queso dorado y burbujeante.
+  source: https://medlineplus.gov/images/recipe_zucchinipizzaboats_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 12
+    text: Cocine el barquito en la freidora de aire a 180 °C hasta que el queso dore.
+mealTypes:
+  - lunch
+  - dinner
+  - side
+diets:
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: calabacin
+    quantity: 0.5
+    unit: unit
+    name: calabacín pequeño
+  - id: salsa
+    quantity: 20
+    unit: ml
+    name: salsa de tomate para pasta
+    household: 1 cucharada y media
+  - id: mozzarella
+    quantity: 9
+    unit: g
+    name: queso mozzarella
+    household: 1 cucharada y media
+    preparation: rallado
+  - id: parmesano
+    quantity: 2
+    unit: g
+    name: queso parmesano
+    household: 1 cucharadita
+steps:
+  - text: Precaliente el horno a 180 °C.
+  - text: Parta el calabacín por la mitad a lo largo. Saque el centro con semillas usando una cuchara.
+    uses:
+      - calabacin
+  - text: Ponga la mitad en un recipiente pequeño para hornear. Rellénela con la salsa y cúbrala con los quesos.
+    uses:
+      - calabacin
+      - salsa
+      - mozzarella
+      - parmesano
+  - text: Hornee hasta que el calabacín se deje pinchar con un tenedor y el queso esté dorado. Sírvalo caliente.
+    minutes: 25
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/barquitos-de-calabacita/
+  retrievedAt: 2026-12-24

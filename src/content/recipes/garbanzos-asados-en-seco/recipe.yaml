@@ -1,0 +1,90 @@
+title: Garbanzos asados en seco
+summary: Garbanzos crocantes asados en el horno con ajo, cebolla y eneldo, para picar.
+photo:
+  file: ./photo.jpg
+  alt: Garbanzos dorados y crocantes con hierbas secas extendidos sobre una bandeja.
+  source: https://medlineplus.gov/images/recipe_dryroastedgarbanzobeans_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - toasted
+  - herbal
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - oven-baked
+alternatives:
+  - replaces: oven-baked
+    method: air-fried
+    minutes: 15
+    text: Ase los garbanzos en la freidora de aire a 190 °C y sacúdalos cada cinco minutos.
+mealTypes:
+  - snack
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+ingredients:
+  - id: garbanzos
+    quantity: 65
+    unit: g
+    name: garbanzos de lata
+    household: un tercio de taza
+    preparation: escurridos y enjuagados
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: ajo
+    quantity: 1
+    unit: g
+    name: ajo en polvo
+    household: un cuarto de cucharadita
+  - id: cebolla
+    unit: pinch
+    name: cebolla en polvo
+  - id: perejil
+    unit: pinch
+    name: perejil seco
+  - id: eneldo
+    unit: pinch
+    name: eneldo seco
+  - id: aceite
+    unit: to-taste
+    name: aceite en aerosol
+steps:
+  - text: Precaliente el horno a 200 °C.
+  - text: Seque muy bien los garbanzos con toallas de papel, para que no revienten en el horno.
+    uses:
+      - garbanzos
+  - text: Mezcle la sal, la pimienta, el ajo, la cebolla, el perejil y el eneldo en una taza.
+    uses:
+      - sal
+      - pimienta
+      - ajo
+      - cebolla
+      - perejil
+      - eneldo
+  - text: Extienda los garbanzos en una sola capa sobre una bandeja engrasada. Rocíelos con un poco de aceite y espolvoree los condimentos.
+    uses:
+      - garbanzos
+      - aceite
+  - text: Áselos en la parte baja del horno hasta que estén crocantes y dorados. Sacuda la bandeja cada diez minutos.
+    minutes: 35
+  - text: Déjelos enfriar antes de servir.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guárdelos en un recipiente bien tapado hasta por dos semanas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/garbanzos-asados-en-seco/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,45 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 22,
+  "cookMinutes": 20,
+  "description": "Esta ensalada de confeti de lentejas es una guarnición deliciosa y sustanciosa. Incluso puede funcionar como platillo principal para una cena ligera. Está llena de verduras y mucho sabor.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_lentilconfettisalad_fb.jpg",
+  "ingredients": [
+    "1/2 taza de lentejas secas",
+    "1 1/2 taza de agua",
+    "1/4 cucharadita de sal",
+    "1 taza de arroz moreno cocido",
+    "1/2 taza de aderezo italiano",
+    "1/2 taza de tomates cortados",
+    "1/4 taza de pimiento verde picado (alrededor de medio pimiento verde pequeño)",
+    "3 cucharadas de cebolla picada",
+    "2 cucharadas de apio picado",
+    "6 aceitunas verdes rellenas con pimiento cortadas en rebanadas",
+    "2 cucharaditas de perejil fresco picado (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Lave y escurra las lentejas. Colóquelas en un sartén, agregue agua y sal.",
+    "Haga que hiervan, reduzca la temperatura y cubra el sartén. Deje que se cocinen a fuego lento por 15 a 20 minutos. No las cocine demasiado. Las lentejas deben estar tiernas con la piel intacta. Escurra de inmediato.",
+    "Combine las lentejas con el arroz cocido, vierta el aderezo sobre la mezcla y refrigere hasta que se enfríe.",
+    "Agregue el resto de los ingredientes, excepto el perejil. Mezcle bien.",
+    "Adorne con el perejil antes de servir (opcional).",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner",
+    "side",
+    "salad"
+  ],
+  "photoSha256": "96bdb6c57465a173e91db21118de5262cfe005d4b71abd6906ba75005be8d764",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "ensalada-de-confeti-de-lentejas",
+  "title": "Ensalada de confeti de lentejas",
+  "url": "https://medlineplus.gov/spanish/recetas/ensalada-de-confeti-de-lentejas/"
+}

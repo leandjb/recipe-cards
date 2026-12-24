@@ -1,0 +1,131 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Picture } from 'astro:assets';
+import DifficultyRating from '../ui/DifficultyRating.astro';
+import { copy } from '../../lib/copy/es-co';
+import { formatDuration } from '../../lib/format/duration';
+import { href } from '../../lib/site/paths';
+import { mainFlavorIds } from '../../lib/domain/flavors';
+
+interface Photo {
+  readonly file: unknown;
+  readonly alt: string;
+}
+
+interface Recipe {
+  readonly title: string;
+  readonly photo: Photo;
+  readonly difficulty: number;
+  readonly times: { readonly prepMinutes: number; readonly cookMinutes: number };
+  readonly flavors: readonly string[];
+  readonly diets: readonly string[];
+}
+
+interface Props {
+  recipe: Recipe;
+  slug: string;
+  eager?: boolean;
+}
+
+const { recipe, slug, eager = false } = Astro.props;
+const totalMinutes = recipe.times.prepMinutes + recipe.times.cookMinutes;
+const duration = formatDuration(totalMinutes, copy.format.duration);
+const mainFlavors = recipe.flavors
+  .filter((flavor) => mainFlavorIds.includes(flavor as (typeof mainFlavorIds)[number]))
+  .map((flavor) => copy.flavors[flavor as keyof typeof copy.flavors]);
+const lowCarb = recipe.diets.includes('low-carb');
+const photoSource = recipe.photo.file;
+---
+
+<article class="recipe-card" data-recipe-slug={slug}>
+  <div class="recipe-card__media">
+    {typeof photoSource === 'string' ? (
+      <img
+        src={href('/og-default.png')}
+        alt={recipe.photo.alt}
+        width="600"
+        height="315"
+        loading={eager ? 'eager' : 'lazy'}
+      />
+    ) : (
+      <Picture
+        src={photoSource as ImageMetadata}
+        alt={recipe.photo.alt}
+        widths={[320, 600]}
+        formats={['avif', 'webp', 'jpg']}
+        width={600}
+        height={315}
+        sizes="(max-width: 48rem) 100vw, 20rem"
+        loading={eager ? 'eager' : 'lazy'}
+      />
+    )}
+  </div>
+  <div class="recipe-card__body">
+    <h2 class="recipe-card__title">
+      <a class="recipe-card__title-link" href={href(`/recetas/${slug}/`)} aria-label={recipe.title}>
+        {recipe.title}
+      </a>
+    </h2>
+    <DifficultyRating level={recipe.difficulty} />
+    <p class="recipe-card__duration">{duration}</p>
+    {mainFlavors.length > 0 && <p class="recipe-card__flavors">{mainFlavors.join(' \u00b7 ')}</p>}
+    {lowCarb && <span class="recipe-card__badge">{copy.diets['low-carb']}</span>}
+  </div>
+</article>
+
+<style>
+  .recipe-card {
+    position: relative;
+    overflow: hidden;
+    background: var(--color-surface);
+    border: var(--size-border-width) solid var(--color-border);
+    border-radius: var(--radius-control);
+  }
+
+  .recipe-card__media {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+  }
+
+  .recipe-card__media :global(img) {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+
+  .recipe-card__body {
+    display: grid;
+    gap: var(--space-s);
+    padding: var(--space-m);
+  }
+
+  .recipe-card__title {
+    margin: 0;
+    font-size: var(--font-size-1);
+  }
+
+  .recipe-card__title-link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--size-touch-min);
+  }
+
+  .recipe-card__title-link::after {
+    position: absolute;
+    inset: 0;
+    content: '';
+  }
+
+  .recipe-card__duration,
+  .recipe-card__flavors {
+    margin: 0;
+  }
+
+  .recipe-card__badge {
+    justify-self: start;
+    padding: var(--space-2xs) var(--space-s);
+    font-weight: var(--font-weight-bold);
+    border: var(--size-border-width) solid var(--color-border);
+    border-radius: var(--size-touch-min);
+  }
+</style>

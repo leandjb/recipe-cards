@@ -1,0 +1,69 @@
+title: Mezcla de cereales y frutos secos hecha en casa
+summary: Cereales integrales, frutas secas, pretzels y nueces para picar en cualquier momento.
+photo:
+  file: ./photo.jpg
+  alt: Mezcla de cereales en cuadritos y aros con frutas secas, pretzels y nueces en un pocillo.
+  source: https://medlineplus.gov/images/recipe_doityourselftrailmix_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - salty
+  - toasted
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - snack
+diets:
+  - dairy-free
+ingredients:
+  - id: cereal-cuadros
+    quantity: 5
+    unit: g
+    name: cereal integral en cuadritos
+    household: 2 cucharadas
+  - id: cereal-aros
+    quantity: 5
+    unit: g
+    name: cereal integral en aros
+    household: 2 cucharadas
+  - id: cereal-inflado
+    quantity: 3
+    unit: g
+    name: cereal integral inflado
+    household: 2 cucharadas
+  - id: frutas-secas
+    quantity: 20
+    unit: g
+    name: frutas secas a su gusto
+    household: 2 cucharadas
+  - id: pretzels
+    quantity: 5
+    unit: g
+    name: pretzels pequeños
+    household: 5 pretzels
+  - id: nueces
+    quantity: 5
+    unit: g
+    name: nueces pequeñas
+    household: 1 cucharada
+steps:
+  - text: Ponga cada ingrediente en un pocillo aparte con su cuchara.
+    uses:
+      - cereal-cuadros
+      - cereal-aros
+      - cereal-inflado
+      - frutas-secas
+      - pretzels
+      - nueces
+  - text: Tome una cucharada de cada uno y póngala en una bolsa o en un recipiente.
+  - text: Agite para mezclar y disfrute.
+notes: []
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/mezcla-de-cereales-y-frutos-secos-hecha-en-casa/
+  retrievedAt: 2026-12-24

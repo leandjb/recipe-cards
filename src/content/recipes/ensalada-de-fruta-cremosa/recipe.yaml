@@ -1,0 +1,79 @@
+title: Ensalada de fruta cremosa
+summary: Piña, manzana, banano y naranja mezclados con yogur de piña colada.
+photo:
+  file: ./photo.jpg
+  alt: Ensalada de frutas picadas cubiertas con yogur cremoso en un tazón.
+  source: https://medlineplus.gov/images/recipe_creamyfruitsalad_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - side
+  - salad
+  - dessert
+diets:
+  - vegetarian
+  - gluten-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: pina
+    quantity: 21
+    unit: g
+    name: piña escurrida
+    household: 2 cucharadas
+    preparation: en trozos
+  - id: manzana
+    quantity: 27
+    unit: g
+    name: manzana
+    household: un cuarto de taza escaso
+    preparation: picada
+  - id: banano
+    quantity: 15
+    unit: g
+    name: banano
+    household: 2 rodajas
+  - id: naranja
+    quantity: 16
+    unit: g
+    name: naranja
+    household: 2 gajos
+    preparation: picada
+  - id: yogur
+    quantity: 23
+    unit: g
+    name: yogur de piña colada descremado
+    household: 1 cucharada y media
+steps:
+  - text: Ponga la piña en un tazón.
+    uses:
+      - pina
+  - text: Pique la manzana, el banano y la naranja, y agréguelos.
+    uses:
+      - manzana
+      - banano
+      - naranja
+  - text: Agregue el yogur y mezcle con cuidado hasta cubrir bien la fruta.
+    uses:
+      - yogur
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/ensalada-de-fruta-cremosa/
+  retrievedAt: 2026-12-24

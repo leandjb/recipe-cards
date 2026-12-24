@@ -1,0 +1,72 @@
+title: Tazón de arroz al estilo del suroeste
+summary: Arroz integral con verduras salteadas, fríjoles y salsa, en un solo tazón.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de arroz integral con verduras salteadas, fríjoles y salsa roja encima.
+  source: https://medlineplus.gov/images/recipe_ricebowlsouthwesternstyle_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - earthy
+times:
+  prepMinutes: 15
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - gluten-free
+ingredients:
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: verduras
+    quantity: 65
+    unit: g
+    name: pimentón, cebolla, maíz, tomate y calabacín picados
+    household: media taza
+  - id: frijoles
+    quantity: 88
+    unit: g
+    name: fríjoles cocidos
+    household: media taza
+  - id: arroz
+    quantity: 80
+    unit: g
+    name: arroz integral cocido
+    household: media taza
+  - id: salsa
+    quantity: 15
+    unit: ml
+    name: salsa de tomate picante
+    household: 1 cucharada
+steps:
+  - text: Caliente el aceite en una sartén a fuego medio alto. Añada las verduras y cocínelas hasta que estén tiernas pero crujientes.
+    minutes: 4
+    uses:
+      - aceite
+      - verduras
+  - text: Añada los fríjoles y el arroz. Mezcle hasta que todo esté caliente.
+    uses:
+      - frijoles
+      - arroz
+  - text: Pase la mezcla a un tazón y cúbrala con la salsa. Sírvala caliente.
+    uses:
+      - salsa
+notes:
+  - type: substitution
+    text: Cambie los fríjoles por carne cocida desmechada o por tofu.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tazon-de-arroz-al-estilo-del-suroeste/
+  retrievedAt: 2026-12-24

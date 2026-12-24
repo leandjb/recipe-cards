@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 23,
+  "cookMinutes": 20,
+  "description": "Ligeramente endulzada, esta receta de calabaza glaseada al horno es simple y versátil. Pruébela con otras variedades de calabaza de invierno, como bellota, butternut o delicata.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_glazedsquash_fb.jpg",
+  "ingredients": [
+    "Aceite vegetal en spray",
+    "2 libras de calabaza de invierno (pruebe bellota, tipo butternut, delicata u otras)",
+    "3 cucharadas de azúcar morena",
+    "1/4 cucharadita de sal y pimienta"
+  ],
+  "instructions": [
+    "Precaliente el horno a 400 °F. Cubra una bandeja para hornear con bordes con papel de aluminio. Rocíe el papel de aluminio ligeramente con aceite vegetal en spray.",
+    "Lave la calabaza, córtela por la mitad y saque las semillas. Luego córtela en rodajas de un grosor de 1 pulgada y coloque en la bandeja para hornear.",
+    "En un tazón pequeño, mezcle el azúcar morena, la sal y la pimienta. Espolvoree la calabaza con la mitad de la mezcla de condimentos.",
+    "Hornee hasta que el azúcar se haya derretido, entre 4 y 6 minutos. Retire la bandeja para hornear del horno y voltee las rebanadas de calabaza. Espolvoree el resto de la mezcla de condimentos sobre la calabaza y vuelva a hornear. Cocine hasta que la calabaza esté tierna, entre 15 y 20 minutos. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "0087ce056abbc4fdba76a47fe2f1482124ee866ee9bec1c733257b5d06cf5021",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "calabaza-glaseada-al-horno",
+  "title": "Calabaza glaseada al horno",
+  "url": "https://medlineplus.gov/spanish/recetas/calabaza-glaseada-al-horno/"
+}

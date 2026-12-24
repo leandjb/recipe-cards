@@ -1,0 +1,106 @@
+title: Sopa de papa con queso
+summary: Sopa de papa espesa con queso cheddar derretido y trocitos de tocino.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa cremosa de papa con queso cheddar y trocitos de tocino encima.
+  source: https://medlineplus.gov/images/recipe_cheesypotatosoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - dairy
+  - smoky
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - lunch
+  - dinner
+  - soup
+diets: []
+ingredients:
+  - id: cebolla
+    quantity: 27
+    unit: g
+    name: cebolla picada
+    household: 3 cucharadas
+  - id: apio
+    quantity: 4
+    unit: g
+    name: apio picado
+    household: 1 cucharadita
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite
+    household: un chorrito
+  - id: papa
+    quantity: 50
+    unit: g
+    name: papa pelada y picada
+    household: media papa pequeña
+  - id: caldo
+    quantity: 80
+    unit: ml
+    name: caldo de pollo
+    household: un tercio de taza
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+  - id: maicena
+    quantity: 4
+    unit: g
+    name: maicena
+    household: 1 cucharadita
+  - id: leche
+    quantity: 60
+    unit: ml
+    name: leche descremada
+    household: un cuarto de taza
+  - id: queso
+    quantity: 14
+    unit: g
+    name: queso cheddar bajo en grasa rallado
+    household: 2 cucharadas
+  - id: tocino
+    quantity: 3
+    unit: g
+    name: tocino cocido y desmenuzado
+    household: 1 cucharadita
+steps:
+  - text: En una olla saltee la cebolla y el apio en el aceite a fuego medio alto hasta que la cebolla esté transparente.
+    minutes: 4
+    uses:
+      - cebolla
+      - apio
+      - aceite
+  - text: Agregue la papa, el caldo y la pimienta. Deje que hierva, baje el fuego, tape y cocine hasta que la papa esté tierna.
+    minutes: 20
+    uses:
+      - papa
+      - caldo
+      - pimienta
+  - text: En un pocillo mezcle la maicena con un poco de leche hasta que quede suave. Añada el resto de la leche y viértalo en la olla.
+    uses:
+      - maicena
+      - leche
+  - text: Cocine y revuelva hasta que espese, sin dejar que hierva.
+    minutes: 5
+  - text: Retire del fuego y agregue el queso hasta que se derrita. Cubra con el tocino y sirva caliente.
+    uses:
+      - queso
+      - tocino
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-papa-con-queso/
+  retrievedAt: 2026-12-24

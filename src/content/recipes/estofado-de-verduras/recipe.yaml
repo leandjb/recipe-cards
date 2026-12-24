@@ -1,0 +1,113 @@
+title: Estofado de verduras
+summary: Un guiso de verduras con papa, zanahoria, calabacín y tomate, cocinado a fuego lento.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de guiso de verduras con papa, zanahoria en palitos, calabacín y tomate.
+  source: https://medlineplus.gov/images/recipe_veggiestew_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - sour
+  - umami
+  - herbal
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - lunch
+  - dinner
+  - soup
+diets:
+  - vegetarian
+  - low-fat
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: cebolla
+    quantity: 10
+    unit: g
+    name: cebolla
+    household: 1 cucharada
+    preparation: picada
+  - id: apio
+    quantity: 10
+    unit: g
+    name: apio
+    household: 1 cucharada
+    preparation: picado
+  - id: zanahoria
+    quantity: 15
+    unit: g
+    name: zanahoria
+    household: 2 cucharadas
+    preparation: en palitos
+  - id: tomate
+    quantity: 53
+    unit: g
+    name: tomate en trozos con su jugo
+    household: un cuarto de taza
+  - id: papa
+    quantity: 21
+    unit: g
+    name: papa
+    household: 2 cucharadas
+    preparation: en trozos
+  - id: calabacin
+    quantity: 25
+    unit: g
+    name: calabacín
+    household: 3 cucharadas
+    preparation: en rodajas delgadas
+  - id: perejil
+    unit: to-taste
+    name: perejil
+    preparation: picado
+  - id: caldo
+    quantity: 30
+    unit: ml
+    name: caldo de verduras bajo en sodio
+    household: 2 cucharadas
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pimienta
+    unit: pinch
+    name: pimienta
+steps:
+  - text: Caliente el aceite en una olla honda a fuego medio.
+    uses:
+      - aceite
+  - text: Agregue la cebolla y el apio, y sofríalos hasta que estén tiernos.
+    uses:
+      - cebolla
+      - apio
+  - text: Agregue el resto de las verduras, el caldo, la sal y la pimienta.
+    uses:
+      - zanahoria
+      - tomate
+      - papa
+      - calabacin
+      - perejil
+      - caldo
+      - sal
+      - pimienta
+  - text: Tape y cocine a fuego lento hasta que la zanahoria y la papa estén tiernas.
+    minutes: 30
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/estofado-de-verduras/
+  retrievedAt: 2026-12-24

@@ -1,0 +1,32 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 25,
+  "cookMinutes": 120,
+  "description": "Las manzanas aportan vitamina C, potasio y fibra. Obtenga todos los beneficios nutricionales de las manzanas con esta receta de chips de manzana al horno. ¡Son el refrigerio perfecto!",
+  "diets": [
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_bakedapplechips_fb.jpg",
+  "ingredients": [
+    "2 manzanas grandes",
+    "Canela (opcional)"
+  ],
+  "instructions": [
+    "Enjuague las manzanas y córtelas transversalmente en rodajas delgadas. Remueva el corazón si lo desea.",
+    "Coloque las rodajas en una sola capa en una bandeja para hornear. Espolvoree ligeramente con canela si lo desea.",
+    "Cocine a 200 °F por aproximadamente 1 hora. Dé vuelta las rodajas. Siga horneando hasta que estén secas y sin humedad en el centro, por 1 hora o más dependiendo del grosor.",
+    "Saque del horno y enfríe. Guarde en un recipiente hermético por hasta un año."
+  ],
+  "mealTypes": [
+    "snack"
+  ],
+  "photoSha256": "758d9594f24842773ef94775f74e3d4ba0ae9aef42fd749a8a75189d24837168",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "chips-de-manzana-al-horno",
+  "title": "Chips de manzana al horno",
+  "url": "https://medlineplus.gov/spanish/recetas/chips-de-manzana-al-horno/"
+}

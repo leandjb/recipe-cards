@@ -1,0 +1,94 @@
+title: Relleno de lentejas para tacos
+summary: Lentejas guisadas con cebolla, pimentón y chile, para rellenar tacos o envueltos.
+photo:
+  file: ./photo.jpg
+  alt: Lentejas cocidas con cebolla y pimentón en una sartén, listas para llenar tacos.
+  source: https://medlineplus.gov/images/recipe_lentiltacofilling_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-carb
+ingredients:
+  - id: cebolla
+    quantity: 10
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: pimenton
+    quantity: 9.5
+    unit: g
+    name: pimentón picado
+    household: 1 cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite
+    household: un chorrito
+  - id: lentejas
+    quantity: 12
+    unit: g
+    name: lentejas secas enjuagadas
+    household: 1 cucharada colmada
+  - id: chile
+    quantity: 1.5
+    unit: g
+    name: chile en polvo
+    household: media cucharadita
+  - id: especias
+    unit: pinch
+    name: comino molido y cilantro u orégano seco
+  - id: caldo
+    quantity: 38
+    unit: ml
+    name: caldo de verduras
+    household: 2 cucharadas y media
+steps:
+  - text: En una sartén saltee la cebolla, el pimentón y el ajo en el aceite hasta que estén tiernos.
+    minutes: 3
+    uses:
+      - cebolla
+      - pimenton
+      - ajo
+      - aceite
+  - text: Añada las lentejas, el chile y las especias. Cocine y revuelva un minuto.
+    minutes: 1
+    uses:
+      - lentejas
+      - chile
+      - especias
+  - text: Añada el caldo y deje que hierva. Baje el fuego, tape y cocine hasta que las lentejas estén tiernas. Agregue agua si hace falta para mantenerlas cubiertas.
+    minutes: 25
+    uses:
+      - caldo
+  - text: Destape y cocine hasta que la mezcla espese.
+    minutes: 7
+  - text: Sirva en tacos, envueltos o sobre una ensalada.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/relleno-de-lentejas-para-tacos/
+  retrievedAt: 2026-12-24

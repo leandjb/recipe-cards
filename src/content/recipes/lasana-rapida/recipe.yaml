@@ -1,0 +1,115 @@
+title: Lasaña rápida
+summary: Una lasaña de carne y queso cottage hecha en el sartén, sin prender el horno.
+photo:
+  file: ./photo.jpg
+  alt: Porción de lasaña con capas de pasta, salsa de carne y queso derretido.
+  source: https://medlineplus.gov/images/recipe_quicklasagna_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - sour
+  - dairy
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 45
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - low-carb
+ingredients:
+  - id: carne
+    quantity: 50
+    unit: g
+    name: carne molida de res magra
+    household: 3 cucharadas
+  - id: cebolla
+    quantity: 17
+    unit: g
+    name: cebolla
+    household: 2 cucharadas
+    preparation: picada
+  - id: ajo
+    unit: pinch
+    name: ajo en polvo
+  - id: salsa
+    quantity: 53
+    unit: g
+    name: salsa de tomate
+    household: un cuarto de taza escaso
+  - id: perejil
+    unit: to-taste
+    name: perejil
+    preparation: picado
+  - id: oregano
+    unit: pinch
+    name: orégano
+  - id: albahaca
+    unit: pinch
+    name: albahaca
+  - id: cottage
+    quantity: 50
+    unit: g
+    name: queso cottage bajo en grasa
+    household: 3 cucharadas
+  - id: mozzarella
+    quantity: 8.5
+    unit: g
+    name: queso mozzarella
+    household: 1 cucharada y media
+    preparation: rallado
+  - id: lasana
+    quantity: 0.75
+    unit: unit
+    name: lámina de pasta para lasaña cruda
+    household: tres cuartos de lámina
+    preparation: partida
+  - id: parmesano
+    quantity: 3.5
+    unit: g
+    name: queso parmesano rallado
+    household: 2 cucharaditas
+steps:
+  - text: Cocine la carne en un sartén pequeño a fuego medio alto hasta que ya no esté rosada.
+    uses:
+      - carne
+  - text: Escurra la grasa, agregue la cebolla y cocine hasta que se vea transparente.
+    uses:
+      - cebolla
+  - text: Agregue el ajo, la mitad de la salsa y las hierbas, y extienda todo parejo en el sartén.
+    uses:
+      - ajo
+      - salsa
+      - perejil
+      - oregano
+      - albahaca
+  - text: Baje a fuego bajo. Ponga el queso cottage y la mitad de la mozzarella encima, y cubra con la pasta partida.
+    uses:
+      - cottage
+      - mozzarella
+      - lasana
+  - text: Vierta el resto de la salsa sobre la pasta y presiónela para que se moje.
+    uses:
+      - salsa
+  - text: Tape y cocine hasta que la pasta esté tierna.
+    minutes: 15
+  - text: Agregue el resto de los quesos, tape y cocine hasta que se derritan. Déjela reposar tapada antes de servir.
+    minutes: 2
+    uses:
+      - mozzarella
+      - parmesano
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar y después de tocar carne cruda.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/lasana-rapida/
+  retrievedAt: 2026-12-24

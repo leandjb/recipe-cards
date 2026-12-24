@@ -1,0 +1,71 @@
+title: Salsa de cualquier baya
+summary: Salsa tibia de moras, frambuesas, arándanos o fresas, espesada con maicena.
+photo:
+  file: ./photo.jpg
+  alt: Salsa roja espesa con bayas enteras en un tazón, lista para servir sobre panqueques.
+  source: https://medlineplus.gov/images/recipe_anyberrysauce_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - fruity
+times:
+  prepMinutes: 5
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - breakfast
+  - dessert
+  - sauce
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-fat
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: azucar
+    quantity: 7.5
+    unit: g
+    name: azúcar
+    household: 2 cucharaditas
+  - id: maicena
+    quantity: 1
+    unit: g
+    name: maicena
+    household: un cuarto de cucharadita
+  - id: agua
+    quantity: 7
+    unit: ml
+    name: agua fría
+    household: media cucharada
+  - id: bayas
+    quantity: 65
+    unit: g
+    name: bayas frescas o congeladas
+    household: media taza
+steps:
+  - text: En una olla pequeña mezcle el azúcar, la maicena y la mitad de las bayas. Aplaste las bayas si quiere.
+    uses:
+      - azucar
+      - maicena
+      - bayas
+  - text: Cocine a fuego medio, revolviendo seguido, hasta que la salsa empiece a espesar. Si queda muy espesa, añada el agua.
+    minutes: 5
+    uses:
+      - agua
+  - text: Retire del fuego y agregue las demás bayas. Aplástelas si quiere.
+  - text: Sirva sobre panqueques, waffles o yogur.
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-de-cualquier-baya/
+  retrievedAt: 2026-12-24

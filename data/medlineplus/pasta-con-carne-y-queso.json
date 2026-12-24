@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 46,
+  "cookMinutes": 30,
+  "description": "Esta pasta con carne y queso lleno de sabor es ideal para una cena rápida durante la semana. Es una gran fuente de proteína, calcio y hierro.",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_cheesybeefpasta_fb.jpg",
+  "ingredients": [
+    "1/2 libra de carne molida de res magra (15% de grasa)",
+    "1 cebolla picada (aproximadamente 1 taza)",
+    "2 dientes de ajo finamente picados o 1/2 cucharadita de ajo en polvo",
+    "1 calabacita pequeña picada (aproximadamente 1 1/2 taza)",
+    "1 frasco (24 a 26 onzas) de salsa de tomate para pasta",
+    "1/2 cucharadita de albahaca seca",
+    "1/2 cucharadita de orégano seco",
+    "1/4 de cucharadita de hojuelas de chile rojo (opcional)",
+    "12 onzas de pasta tipo rotini (aproximadamente 4 tazas)",
+    "1/2 taza (2 onzas) de queso cheddar rallado",
+    "1 1/2 (6 onzas) de queso mozzarella rallado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén grande, cocine la carne, la cebolla, el ajo y la calabacita a fuego medio alto (350 °F en una parrilla eléctrica) hasta que la carne quede dorada y desmenuzada. Drene cualquier grasa excedente*.",
+    "Agregue la salsa para pasta, la albahaca, el orégano y las hojuelas de chile rojo, si lo desea. Reduzca la temperatura y cocine a fuego medio bajo (275 °F en una parrilla eléctrica) por 15 minutos.",
+    "Cocine la pasta en agua hirviendo según las instrucciones en el paquete.",
+    "Drene la pasta y agregue a la salsa al sartén. Incorpore el queso y tape hasta que el queso se derrita.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "5e727dd6f51b780cea4707fd014d530ec1c04f946efa378420808ebda52e03e5",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 8,
+  "slug": "pasta-con-carne-y-queso",
+  "title": "Pasta con carne y queso",
+  "url": "https://medlineplus.gov/spanish/recetas/pasta-con-carne-y-queso/"
+}

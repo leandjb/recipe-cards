@@ -1,0 +1,34 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 19,
+  "cookMinutes": 0,
+  "description": "La pizza de frutas es una delicia divertida, colorida y saludable para los niños. ¡Simplemente unte queso crema bajo en grasa en un panecillo inglés y agregue fruta fresca!",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_fruitpizza_fb.jpg",
+  "ingredients": [
+    "1 panecillo estilo 'English muffin' (pruebe integral)",
+    "2 cucharadas de queso crema bajo en grasa",
+    "2 cucharadas de fresas en rebanadas",
+    "2 cucharadas de arándanos azules",
+    "2 cucharadas de piña en trozos"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Abra el panecillo por la mitad y ponga a tostar hasta que esté ligeramente dorado.",
+    "Unte el queso crema en ambas mitades.",
+    "Divida la fruta entre las dos mitades del panecillo y colóquela encima del queso crema.",
+    "Estos son mejores cuando se sirven inmediatamente. Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "84ab43488072aac06e10984a5d4022f89253215aa158d7cc8c9dd3ea148aee84",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "pizza-de-frutas",
+  "title": "Pizza de frutas",
+  "url": "https://medlineplus.gov/spanish/recetas/pizza-de-frutas/"
+}

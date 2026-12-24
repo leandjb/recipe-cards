@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 22,
+  "cookMinutes": 15,
+  "description": "Esta receta de sopa de chícharos verdes abundante y sabrosa es una alternativa baja en sodio a la sopa enlatada. Prueba utilizar una licuadora para darle una textura suave y cremosa.",
+  "diets": [
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_greenpeasoup_fb.jpg",
+  "ingredients": [
+    "2 latas (15 onzas cada una) de chícharos (sin escurrir)",
+    "1 taza de leche sin grasa o de 1%",
+    "1 cucharadita de consomé de pollo o vegetal",
+    "1 cucharada de cebolla en polvo",
+    "1/2 cucharadita de ajo en polvo",
+    "1/4 cucharadita de pimienta (opcional)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "En un sartén mediano, caliente los chícharos con el líquido, sobre fuego medio. A medida que los chícharos se calienten, macháquelos con un tenedor o machacador de papas, a su gusto.",
+    "Revuelva la leche, el consomé, el ajo y cebolla en polvo y la pimienta, si la desea. Deje cocinar a fuego lento por 15 minutos. Sirva caliente.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "soup"
+  ],
+  "photoSha256": "13a326cc362e6faf96c121ef191a6b8080096c48ef4e810636f928077d5fcc5c",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "sopa-de-chicharos-verdes",
+  "title": "Sopa de chícharos verdes",
+  "url": "https://medlineplus.gov/spanish/recetas/sopa-de-chicharos-verdes/"
+}

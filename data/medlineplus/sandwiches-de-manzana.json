@@ -1,0 +1,36 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 19,
+  "cookMinutes": 0,
+  "description": "Este sándwich de manzana, una receta saludable de bocadillo de fruta, tiene muchas opciones de sabores para mantequillas y rellenos de nueces.",
+  "diets": [
+    "gluten-free",
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_applesandwiches_fb.jpg",
+  "ingredients": [
+    "1 manzana mediana",
+    "2 cucharadas de crema de maní (cacahuate)",
+    "1 cucharada de pasas"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Corte la manzana a la mitad transversalmente y coloque cada mitad en una tabla para cortar. Corte cada mitad en 6 rodajas y quite el corazón.",
+    "Unte 1/2 cucharadita de crema de maní en un lado de cada rodaja.",
+    "Coloque de 4 a 6 pasas encima de la crema de maní en la rodaja de manzana. Tape con otra rodaja de manzana. Apriete suavemente.",
+    "Continúe con las rebanadas sobrantes.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "snack",
+    "dessert"
+  ],
+  "photoSha256": "602108eff215bef8541d861c5e6d34d6ad9ad3e402417f4beca9ac33e0a70510",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 2,
+  "slug": "sandwiches-de-manzana",
+  "title": "Sándwiches de manzana",
+  "url": "https://medlineplus.gov/spanish/recetas/sandwiches-de-manzana/"
+}

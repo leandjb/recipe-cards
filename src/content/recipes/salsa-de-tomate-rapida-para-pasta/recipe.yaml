@@ -1,0 +1,75 @@
+title: Salsa de tomate rápida para pasta
+summary: Salsa sencilla de tomate y ajo, lista en 15 minutos.
+photo:
+  file: ./photo.jpg
+  alt: Olla con salsa de tomate roja y espesa, con trozos de tomate y ajo.
+  source: https://medlineplus.gov/images/recipe_quicktomatopastasauce_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sour
+  - salty
+  - umami
+times:
+  prepMinutes: 5
+  cookMinutes: 15
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - sauce
+diets:
+  - vegetarian
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 2.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: ajo
+    quantity: 0.5
+    unit: unit
+    name: diente de ajo finamente picado
+  - id: tomate
+    quantity: 100
+    unit: g
+    name: tomate picado o machacado
+    household: 6 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+  - id: limon
+    quantity: 3.5
+    unit: ml
+    name: jugo de limón
+    household: media cucharadita
+    preparation: opcional
+  - id: aji
+    unit: pinch
+    name: hojuelas de ají rojo
+    preparation: opcional
+steps:
+  - text: Caliente el aceite en una olla a fuego medio. Añada el ajo y cocine un minuto.
+    minutes: 1
+    uses:
+      - aceite
+      - ajo
+  - text: Agregue el tomate, el limón, la sal, la pimienta y las hojuelas de ají. Cocine hasta que esté bien cocido, removiendo de vez en cuando.
+    minutes: 10
+    uses:
+      - tomate
+      - condimentos
+      - limon
+      - aji
+  - text: Para una salsa más espesa, cocine de 10 a 20 minutos más, hasta que se evapore el líquido.
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/salsa-de-tomate-rapida-para-pasta/
+  retrievedAt: 2026-12-24

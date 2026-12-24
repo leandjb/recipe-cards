@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 0,
+  "description": "Esta receta de pudín de plátano con tofu es un postre saludable, bajo en grasa y sin lácteos. Es un postre cremoso vegano con sólo cuatro ingredientes.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_tofubananapudding_fb.jpg",
+  "ingredients": [
+    "16 onzas de tofu sedoso",
+    "3 plátanos maduros (machacados 2, en rebanadas 1)",
+    "2 cucharadas de azúcar",
+    "1 cucharadita de vainilla"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Combine el tofu, los dos plátanos machacados, el azúcar y la vainilla. Licúe hasta que esté suave.",
+    "Vierta en tazones o platos para servir.",
+    "Tape y refrigere hasta que se enfríe. Coloque las rebanadas de plátano encima.",
+    "Refrigere las sobras en las siguientes 2 horas.."
+  ],
+  "mealTypes": [
+    "breakfast",
+    "snack",
+    "dessert"
+  ],
+  "photoSha256": "c2b9b6e5e8a15d2f2a6809997eb4e8d23a866a62b4877464a5f5bb9c3e84083c",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 7,
+  "slug": "pudin-de-platano-con-tofu",
+  "title": "Pudín de plátano con tofu",
+  "url": "https://medlineplus.gov/spanish/recetas/pudin-de-platano-con-tofu/"
+}

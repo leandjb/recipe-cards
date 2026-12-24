@@ -1,0 +1,42 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 32,
+  "cookMinutes": 30,
+  "description": "Esta receta de pasta ratatouille es perfecta para cuando la calabacita y la berenjena están en temporada. ¡Es una cena vegetariana colorida y sabrosa para los amantes de la pasta!",
+  "diets": [],
+  "imageUrl": "https://medlineplus.gov/images/recipe_pastaratatouille_fb.jpg",
+  "ingredients": [
+    "8 onzas de pasta seca (pruebe rotini, penne o estilo de 'moñitos')",
+    "2 cucharadas de aceite vegetal",
+    "1/2 taza de cebolla picada (1/2 cebolla mediana)",
+    "2 dientes de ajo, picado finamente o 1/2 cucharadita de ajo en polvo",
+    "1 chile morrón verde mediano, picado",
+    "1 calabacita pequeña, en cubos",
+    "1 berenjena pequeña, en cubos",
+    "2 tomates medianos, en cubos",
+    "3/4 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1 cucharadita de albahaca",
+    "1 taza de queso rallado"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Cocine la pasta de acuerdo con las instrucciones del paquete. Escurra y deje a un lado.",
+    "Caliente el aceite en un sartén a fuego medio (300 °F en una parrilla eléctrica). Agregue la cebolla y el ajo y cocine hasta que estén tiernos.",
+    "Agregue el chile morrón, la calabacita y la berenjena. Cocine entre 10 y 12 minutos.",
+    "Agregue los tomates, sal, pimienta y albahaca. Cocine entre 2 y 4 minutos más o hasta que se haya calentado bien.",
+    "Sirva sobre la pasta y rocíe con queso.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "lunch",
+    "dinner"
+  ],
+  "photoSha256": "e63f0363cc09faeb9c6a8e8038354e7cf25e8eb2b644989f2edb23f19d878904",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 9,
+  "slug": "pasta-a-la-ratatouille",
+  "title": "Pasta a la ratatouille",
+  "url": "https://medlineplus.gov/spanish/recetas/pasta-a-la-ratatouille/"
+}

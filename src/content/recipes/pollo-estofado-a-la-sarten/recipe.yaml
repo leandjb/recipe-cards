@@ -1,0 +1,60 @@
+title: Pollo estofado a la sartén
+summary: Pechuga aplastada, dorada y terminada con la sartén tapada, jugosa por dentro.
+photo:
+  file: ./photo.jpg
+  alt: Media pechuga de pollo dorada, sazonada con especias, servida en un plato.
+  source: https://medlineplus.gov/images/recipe_skilletbraisedchicken_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+times:
+  prepMinutes: 5
+  cookMinutes: 20
+methods:
+  - sauteed
+mealTypes:
+  - lunch
+  - dinner
+diets:
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: pollo
+    quantity: 0.5
+    unit: unit
+    name: pechuga de pollo
+  - id: aceite
+    quantity: 7.5
+    unit: ml
+    name: aceite
+    household: media cucharada
+  - id: condimentos
+    unit: pinch
+    name: sal, pimienta, y cebolla o ajo en polvo
+steps:
+  - text: Aplaste la pechuga hasta que tenga un grosor parejo, de unos 2,5 cm. Cúbrala con plástico y golpéela con una sartén pesada.
+    uses:
+      - pollo
+  - text: Sazónela con los condimentos. Saltéela 1 minuto por lado en una sartén con el aceite a fuego medio alto.
+    minutes: 2
+    uses:
+      - aceite
+      - condimentos
+  - text: Tape la sartén con una tapa ajustada. Baje el fuego y cocine sin levantar la tapa.
+    minutes: 10
+  - text: Apague el fuego. Deje reposar 10 minutos sin quitar la tapa.
+    minutes: 10
+  - text: Revise la temperatura en la parte más gruesa. Si está por debajo de 74 °C, vuelva a ponerla a fuego lento hasta que llegue a esa temperatura.
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+notes:
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas, o congélelo para más tiempo.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pollo-estofado-a-la-sarten/
+  retrievedAt: 2026-12-24

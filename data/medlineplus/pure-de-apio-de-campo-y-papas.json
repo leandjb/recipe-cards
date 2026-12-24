@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 21,
+  "cookMinutes": 25,
+  "description": "Esta receta de puré de apio de campo y papas usa yogur o leche bajo en grasa para reducir el contenido de grasa. El apio de campo le da un sabor a nuez dulce y terroso que será una rica sorpresa.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_mashedparsnipsandpotatoes_fb.jpg",
+  "ingredients": [
+    "1/2 libra de apio de campo (chirivías)",
+    "1 libra de papas",
+    "1/2 taza de yogur natural o leche descremada",
+    "1/2 cucharadita de sal",
+    "1/4 cucharadita de pimienta",
+    "1/2 cucharadita de ajo en polvo",
+    "1 cucharada de margarina o mantequilla"
+  ],
+  "instructions": [
+    "Lávese las manos con jabón y agua. Junte los ingredientes y herramientas de cocina.",
+    "Frote el apio de campo con un cepillo de verduras limpio bajo agua corriente y pélelos si es necesario.",
+    "Corte las verduras en trozos del mismo tamaño.",
+    "En una cacerola mediana, cubra los trozos de verdura con agua fría. Caliente hasta hervir, luego reduzca el calor a fuego lento hasta que el apio de campo y las papas estén suaves, por unos 15 a 20 minutos.",
+    "Escurra las verduras y aplaste. Añada el yogur o la leche, la sal, la pimienta, el ajo en polvo y la margarina o mantequilla. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner",
+    "side"
+  ],
+  "photoSha256": "338a05f0cdf79c634a1af89692066848212cd97201c0fda36846160c70fd5295",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "pure-de-apio-de-campo-y-papas",
+  "title": "Puré de apio de campo y papas",
+  "url": "https://medlineplus.gov/spanish/recetas/pure-de-apio-de-campo-y-papas/"
+}

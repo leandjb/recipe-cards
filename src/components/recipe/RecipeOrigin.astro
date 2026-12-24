@@ -1,0 +1,32 @@
+---
+import { copy } from '../../lib/copy/es-co';
+
+interface Origin {
+  readonly region: string;
+  readonly city?: string | undefined;
+  readonly country: string;
+  readonly wikipedia: string;
+}
+
+interface Props {
+  origin?: Origin | undefined;
+}
+
+const { origin } = Astro.props;
+const location = origin?.city
+  ? `${origin.region}, ${origin.city}, ${origin.country}`
+  : `${origin?.region ?? ''}, ${origin?.country ?? ''}`;
+---
+
+{origin && (
+  <section class="recipe-origin">
+    <h2>{copy.recipe.originHeading}</h2>
+    <p>
+      {location}{' '}
+      <a href={origin.wikipedia} target="_blank" rel="noopener noreferrer">
+        Wikipedia
+        <span class="visually-hidden"> {copy.recipe.newTabNotice}</span>
+      </a>
+    </p>
+  </section>
+)}

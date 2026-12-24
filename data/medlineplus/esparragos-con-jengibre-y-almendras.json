@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 5,
+  "cookMinutes": 10,
+  "description": "Esta receta rápida y fáciles de espárragos con jengibre y almendras ¡está llena de sabor! Sofría y revuelva los espárragos para que los tallos estén tiernos y las orillas crujientes.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_gingeralmondasparagus_fb.jpg",
+  "ingredients": [
+    "3/4 libra de espárragos, enjuagados y cortados (2 1/2 tazas en rodajas)",
+    "1 cucharadita de aceite vegetal",
+    "3 cucharadas de almendras",
+    "1/4 cucharadita de sal",
+    "Una pizca pimienta",
+    "1/4 cucharadita de azúcar",
+    "1/8 cucharadita de jengibre molido"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Corte los espárragos diagonalmente en piezas de alrededor de 3/4 de pulgada.",
+    "Caliente el aceite en un sartén grande a fuego medio. Agregue los ingredientes restantes. Mezcle y sofría hasta que los espárragos estén de color verde brillante, de 3 a 5 minutos.",
+    "Reduzca la temperatura a fuego medio bajo; tape y cocine hasta que los espárragos estén tiernos. Evite cocinarlos demás. Agite el sartén unas cuantas veces mientras cocina para prevenir que se pegue al sartén o se queme.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "b0258a19072a2a8194508b1e4f317e5e7582e4917a00b57e17ae83bfb652f6c0",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "esparragos-con-jengibre-y-almendras",
+  "title": "Espárragos con jengibre y almendras",
+  "url": "https://medlineplus.gov/spanish/recetas/esparragos-con-jengibre-y-almendras/"
+}

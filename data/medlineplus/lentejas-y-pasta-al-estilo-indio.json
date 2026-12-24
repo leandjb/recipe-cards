@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 30,
+  "cookMinutes": 45,
+  "description": "Las lentejas son una excelente fuente de fibra y proteína. Si quiere agregarlas a su dieta, pruebe esta receta de lentejas y pasta al estilo indio. ¡Tiene mucho sabor!",
+  "diets": [
+    "vegetarian",
+    "dairy-free"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_indianlentilsandpasta_fb.jpg",
+  "ingredients": [
+    "1/2 taza de orzo o pasta pequeña",
+    "1/2 taza de lentejas secas, enjuagadas",
+    "1 cebolla grande, picada",
+    "1 lata (15 onzas) de tomates en trozos, con su jugo",
+    "2 dientes de ajo finamente picados o 1/2 cucharadita de ajo en polvo",
+    "1 cucharadita de comino molido",
+    "1 cucharadita de cúrcuma (turmeric)",
+    "2 chiles rojos pequeños, enteros y secos",
+    "3 tazas de agua",
+    "1/4 taza de cilantro fresco, picado"
+  ],
+  "instructions": [
+    "Ponga todo menos el cilantro en una sartén grande.",
+    "Deje hervir a fuego medio alto (350 °F en una sartén eléctrica).",
+    "Cubra y reduzca el fuego a bajo (250 °F en una sartén eléctrica).",
+    "Cocine por 35 minutos hasta que la pasta y las lentejas estén tiernas.",
+    "Saque los chiles, Agregue el cilantro y sirva.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "ab4ed1cc98c055c528634f7a9ed5dc3978055bcce7d04089b9fa7f9a4c35618c",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "lentejas-y-pasta-al-estilo-indio",
+  "title": "Lentejas y pasta al estilo indio",
+  "url": "https://medlineplus.gov/spanish/recetas/lentejas-y-pasta-al-estilo-indio/"
+}

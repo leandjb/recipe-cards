@@ -1,0 +1,70 @@
+title: Yogur con duraznos caramelizados
+summary: Yogur con duraznos tibios cocinados en azúcar morena y canela.
+photo:
+  file: ./photo.jpg
+  alt: Tazón de yogur blanco con duraznos dorados y caramelizados encima.
+  source: https://medlineplus.gov/images/recipe_peachsundae_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - fruity
+  - dairy
+  - spiced
+times:
+  prepMinutes: 10
+  cookMinutes: 5
+methods:
+  - sauteed
+mealTypes:
+  - breakfast
+  - dessert
+diets:
+  - gluten-free
+ingredients:
+  - id: margarina
+    quantity: 3
+    unit: g
+    name: margarina o mantequilla
+    household: media cucharadita
+  - id: duraznos
+    quantity: 66
+    unit: g
+    name: duraznos picados
+    household: 4 cucharadas
+  - id: azucar
+    quantity: 8
+    unit: g
+    name: azúcar morena
+    household: 2 cucharaditas
+  - id: canela
+    unit: pinch
+    name: canela molida
+  - id: yogur
+    quantity: 147
+    unit: g
+    name: yogur descremado
+    household: dos tercios de taza
+steps:
+  - text: Derrita la margarina en una sartén a fuego medio.
+    uses:
+      - margarina
+  - text: Añada los duraznos, el azúcar y la canela. Revuelva de vez en cuando hasta que los duraznos estén calientes. Retírelos del fuego.
+    minutes: 3
+    uses:
+      - duraznos
+      - azucar
+      - canela
+  - text: Ponga el yogur en un tazón y cúbralo con los duraznos calientes.
+    uses:
+      - yogur
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/yogur-con-duraznos-caramelizados/
+  retrievedAt: 2026-12-24

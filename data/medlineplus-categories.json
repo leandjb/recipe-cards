@@ -1,0 +1,2193 @@
+{
+  "aderezo-de-col-rizada": {
+    "mealTypes": [
+      "lunch",
+      "snack",
+      "sauce"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "aderezo-de-mostaza-y-miel": {
+    "mealTypes": [
+      "salad"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-sodium"
+    ]
+  },
+  "aderezo-ranch": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "sauce"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "agua-de-sandia": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-sodium"
+    ]
+  },
+  "albondigas-faciles-de-preparar": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "albondigas-horneadas": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "apio-de-campo-y-zanahorias-al-horno": {
+    "mealTypes": [
+      "snack",
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "arroz-con-frijoles-y-salchichon": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "arroz-con-leche-de-almendras": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "arroz-con-pollo": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "arroz-con-pollo-y-verduras": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "arroz-con-verduras-y-huevo": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "arroz-salvaje-con-estofado-de-salmon": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "atun-a-la-parrilla-con-ensalada-de-garbanzos-y-espinacas": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "avena-de-la-noche-a-la-manana": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "avena-horneada-con-bayas": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "avena-sabrosa": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "banana-split-para-el-desayuno": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "barquitos-de-calabacita": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "side"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "barras-de-avena-y-frambuesas": {
+    "mealTypes": [
+      "breakfast",
+      "dessert"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "barras-de-higo-fabulosas": {
+    "mealTypes": [
+      "snack",
+      "dessert"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "barras-de-mantequilla-de-mani-y-cereal": {
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "barritas-de-manzana": {
+    "mealTypes": [
+      "snack",
+      "dessert"
+    ],
+    "diets": []
+  },
+  "batido-de-frutas-veraniego": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "batido-de-mango": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "batido-energetico-de-pina-verde": {
+    "mealTypes": [
+      "breakfast",
+      "drink"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "bolitas-de-avena-con-arandanos-rojos": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "bolitas-de-brocoli": {
+    "mealTypes": [
+      "snack",
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "botes-de-platanos": {
+    "mealTypes": [
+      "snack",
+      "dessert"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "brocoli-en-ajonjoli": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "burritos-de-desayuno": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "burritos-de-pollo-y-salsa-de-frijoles-negros": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": []
+  },
+  "cacerola-de-macarrones-con-queso": {
+    "mealTypes": [
+      "lunch"
+    ],
+    "diets": []
+  },
+  "cacerola-de-pollo-con-dumplings": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "cacerola-de-tortillas": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "calabacin-al-horno-con-salsa-de-tomate": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "calabacita-salteada": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "calabaza-espagueti": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "calabaza-glaseada-al-horno": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "camotes-sabrosos": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "caracoles-rellenos-de-calabaza-y-queso-ricota": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "carne-de-res-y-brocoli": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "cazuela-de-arroz-picante": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "cazuela-de-atun-en-la-estufa": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "cazuela-de-carne-en-un-dos-por-tres": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "cazuela-de-pan-frances-con-fruta": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "chile-blanco-con-pollo": {
+    "mealTypes": [
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "chili-de-pavo-y-calabaza": {
+    "mealTypes": [
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "chili-vegetariano": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "chips-de-canela-al-horno": {
+    "mealTypes": [
+      "snack",
+      "dessert"
+    ],
+    "diets": []
+  },
+  "chips-de-maiz-horneados": {
+    "mealTypes": [
+      "snack",
+      "side"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "chips-de-manzana-al-horno": {
+    "mealTypes": [
+      "snack"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "col-china-con-ajo": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "coles-de-bruselas-con-limon-y-eneldo": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "coles-de-bruselas-tostadas-con-miel-y-mostaza": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-sodium"
+    ]
+  },
+  "crema-de-garbanzo-al-limon": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-sodium"
+    ]
+  },
+  "crema-de-garbanzos-para-untar-hummus-con-tahini": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "crema-de-garbanzos-para-untar-hummus-sin-tahini": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "crema-espesa-de-frijoles-negros": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "crema-para-untar-de-remolacha": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "croquetas-de-coliflor-al-horno": {
+    "mealTypes": [
+      "snack",
+      "side"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "cuscus-con-zanahorias-nueces-y-pasas": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "deliciosa-hamburguesa-en-el-sarten": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "enchiladas-de-espinacas-y-frijoles-negros": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "enchiladas-faciles-con-queso": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "enchiladas-vegetarianas-de-tofu": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "ensalada-de-brocoli-y-mucho-mas": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "ensalada-de-cebada-frijol-y-maiz": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "ensalada-de-coles-de-bruselas-arandanos-rojos-y-trigo-bulgur": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "ensalada-de-confeti-de-lentejas": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "ensalada-de-ejotes": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "ensalada-de-fruta-cremosa": {
+    "mealTypes": [
+      "side",
+      "salad",
+      "dessert"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "ensalada-de-frutas-y-sandia": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "snack",
+      "salad",
+      "dessert"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "ensalada-de-kiwi-platano-y-manzana": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "ensalada-de-pasta-y-tomate": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "ensalada-de-pavo": {
+    "mealTypes": [
+      "lunch",
+      "salad"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "ensalada-de-pescado": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "salad"
+    ],
+    "diets": []
+  },
+  "ensalada-de-primavera": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "ensalada-de-quinoa": {
+    "mealTypes": [
+      "lunch",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "ensalada-de-rabano-y-pepino": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "ensalada-de-repollo-con-frutas-y-nueces": {
+    "mealTypes": [
+      "snack",
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "ensalada-de-repollo-y-ramen": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": []
+  },
+  "ensalada-de-zanahoria-y-jengibre": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "dairy-free"
+    ]
+  },
+  "ensalada-fiesta-de-cebada": {
+    "mealTypes": [
+      "lunch",
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "dairy-free"
+    ]
+  },
+  "ensalada-tropical-de-zanahorias": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "ensalada-vaquera-vegetariana": {
+    "mealTypes": [
+      "lunch",
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "ensalada-verde-con-arvejas": {
+    "mealTypes": [
+      "lunch",
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "envuelto-de-pavo-jengibre-y-arroz-con-lechuga": {
+    "mealTypes": [
+      "dinner",
+      "snack"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "espagueti-a-la-sarten": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "espagueti-de-sesamo-con-brocoli-y-pollo": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "esparragos-con-jengibre-y-almendras": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "esparragos-rostizados": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "espinacas-y-pollo-italiano": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "estofado-de-verduras": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "filetes-de-coliflor-rostizados": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "flan-de-miel-clasico": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "frijoles-mung-salteados": {
+    "mealTypes": [
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "frijoles-refritos": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "galletas-de-calabaza-para-el-desayuno": {
+    "mealTypes": [
+      "breakfast",
+      "dessert"
+    ],
+    "diets": []
+  },
+  "galletas-de-platano-y-avena": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "galletas-saludables-de-pastel-de-zanahoria": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "garbanzos-asados-en-seco": {
+    "mealTypes": [
+      "snack"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "granola-al-sarten": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-sodium"
+    ]
+  },
+  "guisado-de-pescado-y-espinacas": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "hamburguesas-de-salmon": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "hojas-verdes-con-zanahorias": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "hojuelas-de-avena-remojadas-durante-la-noche-para-uno": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "huevos-cocidos-perfectos": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "lasana-rapida": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "lentejas-y-pasta-al-estilo-indio": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian",
+      "dairy-free"
+    ]
+  },
+  "licuado-de-arandanos-y-tofu": {
+    "mealTypes": [
+      "breakfast",
+      "snack",
+      "drink"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "licuado-de-bayas-y-remolachas": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "licuado-de-calabaza": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "licuado-de-naranja": {
+    "mealTypes": [
+      "breakfast",
+      "snack",
+      "drink"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "licuado-de-yogur-y-durazno": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "lomo-de-res-salteado-con-papas": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "macarrones-con-queso-clasico": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "side"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "manzana-al-horno-con-arandanos-rojos": {
+    "mealTypes": [
+      "breakfast",
+      "dessert"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-sodium"
+    ]
+  },
+  "masa-de-pizza-sin-levadura": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "melon-y-menta": {
+    "mealTypes": [
+      "side",
+      "salad"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "mezcla-de-cereales-y-frutos-secos-hecha-en-casa": {
+    "mealTypes": [
+      "snack"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "mezcla-de-ensalada-de-salmon": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "salad"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "mi-pizza-personal": {
+    "mealTypes": [
+      "snack"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "muffin-integral-de-arandanos-azules": {
+    "mealTypes": [
+      "breakfast",
+      "bread"
+    ],
+    "diets": []
+  },
+  "muffins-de-camote-y-naranja": {
+    "mealTypes": [
+      "breakfast",
+      "snack",
+      "dessert",
+      "bread"
+    ],
+    "diets": [
+      "vegetarian",
+      "dairy-free"
+    ]
+  },
+  "muffins-de-quiche-y-verduras": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "nachos-con-pimiento-morron": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "nuggets-de-pollo-crujientes": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "orzo-con-puerros-y-champinones": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "pan-de-calabaza-bajo-en-grasa": {
+    "mealTypes": [
+      "bread"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "pan-de-maiz": {
+    "mealTypes": [
+      "bread"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "pan-de-platano-y-avena": {
+    "mealTypes": [
+      "breakfast",
+      "bread"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "pan-de-trigo-integral-con-calabacita": {
+    "mealTypes": [
+      "breakfast",
+      "snack",
+      "dessert",
+      "bread"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "pan-integral-rapido": {
+    "mealTypes": [
+      "bread"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "pan-rapido-de-trigo-integral": {
+    "mealTypes": [
+      "bread"
+    ],
+    "diets": []
+  },
+  "panecillo-de-verduras-y-atun-fundido": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": []
+  },
+  "panecillos-tipo-scones": {
+    "mealTypes": [
+      "bread"
+    ],
+    "diets": []
+  },
+  "panqueques-de-calabaza": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": []
+  },
+  "panqueques-de-maiz": {
+    "mealTypes": [
+      "breakfast",
+      "snack",
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "panqueques-esponjosos-de-cereza": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "panqueques-favoritos-sin-huevo": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "papas-rellenas-al-estilo-del-sudoeste": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "papas-sazonadas": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-sodium"
+    ]
+  },
+  "parfait-de-arandanos": {
+    "mealTypes": [
+      "breakfast",
+      "snack"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "pasta-a-la-ratatouille": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": []
+  },
+  "pasta-caprese": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "pasta-con-carne-y-queso": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": []
+  },
+  "pasta-ramen-con-carne-de-res": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "pasta-tipo-manicotti-facil-de-hacer": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "pastel-de-carne-con-papas-y-verduras": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "pastel-de-polenta-con-queso": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "pasteles-de-vegetales-de-la-huerta": {
+    "mealTypes": [
+      "lunch"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "pavo-al-estilo-stroganoff": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "pepinos-de-refrigerador": {
+    "mealTypes": [
+      "snack",
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "pescado-crujiente-al-horno-con-queso-parmesano": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "pizza-de-frutas": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "platanos-secos": {
+    "mealTypes": [
+      "snack"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "pollo-a-la-criolla": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "pollo-con-brocoli-y-queso-a-la-sarten": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "pollo-con-mole": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "pollo-con-pimiento-dulce-al-horno": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "pollo-con-pina-y-verduras": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "pollo-en-salsa": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "pollo-estofado-a-la-sarten": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "postre-crujiente-de-invierno": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": []
+  },
+  "potente-batido-de-cacahuates-mani": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "pozole-con-pollo": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "pudin-de-pan-cocinado-en-el-microondas": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": []
+  },
+  "pudin-de-platano-con-tofu": {
+    "mealTypes": [
+      "breakfast",
+      "snack",
+      "dessert"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "puerros-y-manzanas-salteados": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "pupusas-revueltas": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "pure-de-apio-de-campo-y-papas": {
+    "mealTypes": [
+      "dinner",
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "pure-de-manzana-con-arandanos-rojos": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "pure-de-papas": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "quesadilla-de-flor-de-calabaza": {
+    "mealTypes": [
+      "lunch"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "quesadilla-de-pavo-y-arandanos-rojos": {
+    "mealTypes": [
+      "lunch"
+    ],
+    "diets": []
+  },
+  "quesadillas-vegetarianas-con-salsa-de-yogur-y-cilantro": {
+    "mealTypes": [
+      "lunch"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "quinoa-en-la-estufa": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "refresco-de-melon": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "relleno-de-lentejas-para-tacos": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "remolachas-tropicales": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "repollo-morado-con-manzanas": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "rollos-de-trigo-integral-con-yogur": {
+    "mealTypes": [
+      "bread"
+    ],
+    "diets": []
+  },
+  "sabrosa-sopa-de-tomate": {
+    "mealTypes": [
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "sabrosas-judias-verdes": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "salmon-con-pasta-al-sarten": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "salmon-horneado": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "salsa-de-cualquier-baya": {
+    "mealTypes": [
+      "breakfast",
+      "dessert",
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "salsa-de-durazno": {
+    "mealTypes": [
+      "snack",
+      "dessert",
+      "sauce"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "salsa-de-fresas": {
+    "mealTypes": [
+      "snack",
+      "dessert",
+      "sauce"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "salsa-de-kiwi": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-sodium"
+    ]
+  },
+  "salsa-de-tomate-rapida": {
+    "mealTypes": [
+      "snack",
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "salsa-de-tomate-rapida-para-pasta": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "salsa-de-yogur-con-frutas": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "salsa-del-mercado-de-agricultores": {
+    "mealTypes": [
+      "sauce"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "salsa-ranch": {
+    "mealTypes": [
+      "lunch",
+      "sauce"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "salteado-de-pollo-y-col": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "dairy-free",
+      "low-fat"
+    ]
+  },
+  "salteado-de-repollo": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "sandwiches-de-manzana": {
+    "mealTypes": [
+      "snack",
+      "dessert"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "sidra-caliente-de-naranja-y-manzana": {
+    "mealTypes": [
+      "drink"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free",
+      "low-sodium"
+    ]
+  },
+  "sofrito-de-col-rizada-y-arandanos-rojos": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free",
+      "low-sodium"
+    ]
+  },
+  "sofrito-de-pimientos": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "sofrito-de-vegetales-y-pavo": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": []
+  },
+  "sopa-cremosa-de-papas-y-puerros": {
+    "mealTypes": [
+      "lunch",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "sopa-de-albondigas": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "sopa-de-calabaza-al-curry": {
+    "mealTypes": [
+      "lunch",
+      "soup"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "sopa-de-chicharos-verdes": {
+    "mealTypes": [
+      "lunch",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "sopa-de-col-rizada-y-frijoles-blancos": {
+    "mealTypes": [
+      "lunch",
+      "soup"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "sopa-de-frijoles-negros": {
+    "mealTypes": [
+      "lunch",
+      "soup"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "sopa-de-mani-de-africa-occidental": {
+    "mealTypes": [
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "sopa-de-papa-con-queso": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "soup"
+    ],
+    "diets": []
+  },
+  "sopa-de-pollo-con-tortilla": {
+    "mealTypes": [
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "sopa-de-verduras-con-carne-de-res": {
+    "mealTypes": [
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "sopa-de-verduras-primaveral": {
+    "mealTypes": [
+      "lunch",
+      "soup"
+    ],
+    "diets": []
+  },
+  "sopa-italiana-de-legumbres": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "soup"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "sopa-tipo-bisque-de-calabaza-otonal-con-jengibre": {
+    "mealTypes": [
+      "soup"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "sopa-tipo-chowder-de-jamon-y-verduras": {
+    "mealTypes": [
+      "lunch",
+      "soup"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "succotash": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "tacos-de-pescado": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat"
+    ]
+  },
+  "tarta-de-manzana": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "dairy-free"
+    ]
+  },
+  "tarta-facil-de-arandanos": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "tazon-de-arroz-al-estilo-del-suroeste": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "tilapia-al-horno-con-tomates": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "tofu-horneado": {
+    "mealTypes": [
+      "lunch",
+      "dinner",
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "low-fat"
+    ]
+  },
+  "tofu-revuelto": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "tomates-con-queso-al-horno": {
+    "mealTypes": [
+      "snack"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "tortilla-de-verduras-en-taza": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free"
+    ]
+  },
+  "tortilla-o-frittata-de-huevo-con-vegetales": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "dairy-free"
+    ]
+  },
+  "tostada-francesa-con-pure-de-manzana": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": [
+      "low-fat"
+    ]
+  },
+  "trigo-bulgur-en-la-estufa": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "trigo-con-verduras-y-hongos": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "vegetarian"
+    ]
+  },
+  "un-sarten-de-pollo-alfredo": {
+    "mealTypes": [
+      "lunch",
+      "dinner"
+    ],
+    "diets": []
+  },
+  "vegetales-con-carne-a-la-sarten-al-estilo-mexicano": {
+    "mealTypes": [
+      "dinner"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "waffles-panqueques-de-avena-con-pacanas": {
+    "mealTypes": [
+      "breakfast"
+    ],
+    "diets": []
+  },
+  "wantan-de-pollo-al-vapor": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": []
+  },
+  "yogur-con-duraznos-caramelizados": {
+    "mealTypes": [
+      "breakfast",
+      "dessert"
+    ],
+    "diets": [
+      "gluten-free"
+    ]
+  },
+  "yogur-de-fresa-congelado": {
+    "mealTypes": [
+      "dessert"
+    ],
+    "diets": [
+      "gluten-free",
+      "low-fat",
+      "low-sodium"
+    ]
+  },
+  "zanahorias-y-arandanos-rojos-glaseados": {
+    "mealTypes": [
+      "side"
+    ],
+    "diets": [
+      "vegetarian",
+      "gluten-free",
+      "low-fat"
+    ]
+  }
+}

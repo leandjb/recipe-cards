@@ -1,0 +1,39 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 17,
+  "cookMinutes": 20,
+  "description": "Esta receta de pan de maíz produce una bandeja de delicioso pan dorado con un centro húmedo. También sirve para muffins.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_cornbread_fb.jpg",
+  "ingredients": [
+    "1 taza de harina de maíz",
+    "1 taza de harina de trigo integral o blanca",
+    "1/2 cucharadita de sal",
+    "2 cucharaditas de polvo para hornear",
+    "1 a 2 cucharadas de azúcar",
+    "1 taza de leche del 1% o sin grasa",
+    "2 huevos",
+    "1/4 de cucharadita de aceite vegetal o de margarina o mantequilla derretida"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 425 °F. Engrase ligeramente un molde para hornear cuadrado de 8 x 8 pulgadas o un molde redondo de 9 pulgadas.",
+    "En un tazón grande, mezcle la harina de maíz, la harina integral o blanca, la sal, el polvo para hornear y el azúcar.",
+    "En otro tazón, mezcle la leche, los huevos y el aceite.",
+    "Añada los ingredientes líquidos a los ingredientes secos y revuelva hasta que queden mezclados. Evite mezclar demasiado.",
+    "Vierta la masa en un molde para hornear. Hornee alrededor de 20 a 25 minutos, hasta que la parte superior esté ligeramente dorada y los lados se hayan despegado del molde.",
+    "Sirva caliente. Guarde lo que sobre en un recipiente hermético a temperatura ambiente."
+  ],
+  "mealTypes": [
+    "bread"
+  ],
+  "photoSha256": "3d1844ff5090cda041824447bb378f8964a9eacde0d90ccbfa4b6c77c41eb640",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "pan-de-maiz",
+  "title": "Pan de maíz",
+  "url": "https://medlineplus.gov/spanish/recetas/pan-de-maiz/"
+}

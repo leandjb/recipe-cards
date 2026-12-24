@@ -1,0 +1,40 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 11,
+  "cookMinutes": 45,
+  "description": "Estos muffins de quiche vegetarianos son una gran fuente proteína y calcio. Los puede preparar en el momento o congelarlos; y se pueden hornear en un molde para muffins o tartas.",
+  "diets": [
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_veggiequichemuffins_fb.jpg",
+  "ingredients": [
+    "3/4 de taza de queso cheddar rallado",
+    "1 taza de cebolla picada (cualquier tipo)",
+    "1 taza de brócoli picado",
+    "1 taza de tomates picados (frescos)",
+    "2 tazas de leche sin grasa o del 1%",
+    "4 huevos",
+    "1 taza de harina especial para muffins (bísquets o panqueques)",
+    "1 cucharadita de condimento italiano (o albahaca y orégano)",
+    "1/2 cucharadita de sal",
+    "1/2 cucharadita de pimienta"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 375 °F. Engrase ligeramente con aceite líquido o en espray 12 moldes para hacer muffins.",
+    "Espolvoree el queso, cebollas, brócoli y tomates en los moldes de muffins.",
+    "Coloque el resto de los ingredientes en un tazón y revuelva hasta que la mezcla esté suave. Vierta la mezcla sobre los otros ingredientes en los moldes de muffins.",
+    "Hornee hasta que quede dorado o hasta que un cuchillo insertado en el centro salga limpio, alrededor de 35 a 40 minutos. Déjelo enfriar por 5 minutos.",
+    "Refrigere las sobras en las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "18a5c3655806d78b895076ef049f95f32b31da28df0fae3553e1ba7b55199245",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 12,
+  "slug": "muffins-de-quiche-y-verduras",
+  "title": "Muffins de quiche y verduras",
+  "url": "https://medlineplus.gov/spanish/recetas/muffins-de-quiche-y-verduras/"
+}

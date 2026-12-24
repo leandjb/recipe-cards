@@ -1,0 +1,3 @@
+export const copy = {
+  title: 'Recetas: paso 1 de 3 (½ taza)',
+};

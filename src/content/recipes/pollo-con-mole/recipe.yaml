@@ -1,0 +1,114 @@
+title: Pollo con mole
+summary: Pollo tierno en una salsa espesa de chile y cacao, sin azúcar añadida.
+photo:
+  file: ./photo.jpg
+  alt: Presas de pollo bañadas en salsa de mole oscura, servidas en un plato hondo.
+  source: https://medlineplus.gov/images/recipe_chickenmole_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 3
+flavors:
+  - salty
+  - umami
+  - spicy
+  - bitter
+  - smoky
+times:
+  prepMinutes: 20
+  cookMinutes: 45
+methods:
+  - boiled
+  - stewed
+alternatives:
+  - replaces: boiled
+    method: pressure-cooked
+    minutes: 15
+    text: Cocine el pollo en olla a presión 15 minutos después de que empiece a pitar.
+mealTypes:
+  - dinner
+diets:
+  - low-carb
+origin:
+  country: México
+  region: Puebla
+  wikipedia: https://es.wikipedia.org/wiki/Estado_de_Puebla
+ingredients:
+  - id: pollo
+    quantity: 250
+    unit: g
+    name: presas de pollo sin piel
+    household: 2 presas medianas
+  - id: cebolla
+    quantity: 0.25
+    unit: unit
+    name: cebolla picada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: agua
+    quantity: 170
+    unit: ml
+    name: agua
+    household: tres cuartos de taza
+  - id: chile
+    quantity: 4.5
+    unit: g
+    name: chile en polvo
+    household: 1 cucharadita colmada
+  - id: oregano
+    unit: pinch
+    name: orégano
+  - id: cacao
+    quantity: 1
+    unit: g
+    name: cacao en polvo sin azúcar
+    household: un cuarto de cucharadita
+  - id: harina
+    quantity: 9
+    unit: g
+    name: harina de trigo
+    household: 1 cucharada
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+  - id: mani
+    quantity: 2
+    unit: g
+    name: mantequilla de maní
+    household: media cucharadita
+steps:
+  - text: Corte el pollo en presas y quítele la grasa y la piel. No lo enjuague; al cocinarlo se mueren las bacterias.
+    uses:
+      - pollo
+  - text: Ponga el pollo, la cebolla, el ajo y dos tercios del agua en una olla. Deje que hierva y baje a fuego bajo hasta que el pollo esté bien cocido.
+    minutes: 30
+    uses:
+      - cebolla
+      - ajo
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Mientras tanto mezcle el chile, el orégano, el cacao, la harina, la sal y la pimienta en un tazón. Agregue el resto del agua hasta que quede suave. Incorpore la mantequilla de maní.
+    uses:
+      - agua
+      - chile
+      - oregano
+      - cacao
+      - harina
+      - condimentos
+      - mani
+  - text: Saque el pollo del caldo y póngalo en un tazón. Agregue la mezcla de condimentos a la olla poco a poco, revolviendo para que no se hagan grumos.
+  - text: Deje que hierva y baje a fuego medio bajo. Cocine hasta que la salsa espese, revolviendo de vez en cuando.
+    minutes: 15
+  - text: Devuelva el pollo a la olla. Cocine hasta que se caliente por completo.
+notes:
+  - type: food-safety
+    text: Lávese las manos, la tabla y el cuchillo con agua y jabón después de tocar el pollo crudo.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pollo-con-mole/
+  retrievedAt: 2026-12-24

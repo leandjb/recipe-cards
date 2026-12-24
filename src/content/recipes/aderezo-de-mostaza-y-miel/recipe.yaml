@@ -1,0 +1,66 @@
+title: Aderezo de mostaza y miel
+summary: Un aderezo cremoso de yogur, mostaza y miel para alegrar cualquier ensalada.
+photo:
+  file: ./photo.jpg
+  alt: Aderezo cremoso de color amarillo pálido en un tazón pequeño junto a hojas de lechuga.
+  source: https://medlineplus.gov/images/recipe_honeymustarddressing_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - salty
+  - dairy
+times:
+  prepMinutes: 35
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - salad
+diets:
+  - gluten-free
+  - low-sodium
+  - low-carb
+ingredients:
+  - id: yogur
+    quantity: 20
+    unit: g
+    name: yogur natural bajo en grasa
+    household: 1 cucharada y media
+  - id: leche
+    quantity: 7.5
+    unit: ml
+    name: leche descremada
+    household: media cucharada
+  - id: miel
+    quantity: 2.5
+    unit: ml
+    name: miel
+    household: media cucharadita
+  - id: mostaza
+    quantity: 1.5
+    unit: g
+    name: mostaza preparada
+    household: un cuarto de cucharadita
+steps:
+  - text: Mezcle el yogur, la leche, la miel y la mostaza en un tazón pequeño hasta que quede suave.
+    uses:
+      - yogur
+      - leche
+      - miel
+      - mostaza
+  - text: Tape el tazón y déjelo en la nevera antes de servir.
+    minutes: 30
+notes:
+  - type: grandma-secret
+    text: Cualquier mostaza sirve. La de grano le da un gusto más campesino.
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde lo que sobre en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/aderezo-de-mostaza-y-miel/
+  retrievedAt: 2026-12-24

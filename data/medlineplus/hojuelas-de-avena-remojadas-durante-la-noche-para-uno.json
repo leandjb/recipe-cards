@@ -1,0 +1,35 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 46,
+  "cookMinutes": 0,
+  "description": "¡La conveniencia de hacer una sola porción de hojuelas de avena remojadas durante la noche es algo muy atractivo! Lo mejor de todo, le puede agregar cosas a su gusto.",
+  "diets": [
+    "low-fat",
+    "low-sodium"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_overnightoatsforone_fb.jpg",
+  "ingredients": [
+    "1/3 taza de avena tradicional en hojuelas",
+    "1/3 taza de yogurt",
+    "1/3 taza de leche",
+    "2 cucharadas de leche en polvo",
+    "1 pizca de canela u otra especia",
+    "1/2 taza de fruta cortada en pedacitos (fresca, enlatada o congelada)"
+  ],
+  "instructions": [
+    "En un tazón pequeño o en una taza de 12 onzas, mezcle la avena, yogurt, leche, leche en polvo y la canela.",
+    "Agregue la fruta ahora o justo antes de comer.",
+    "Tape y refrigere la mezcla de la avena de 6 a 12 horas.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "breakfast"
+  ],
+  "photoSha256": "299307b756fb7064bf9b237cbdc5bee25b2bcad763af314b4c5f1489a05059f1",
+  "prepMinutes": 15,
+  "retrievedAt": "2026-12-24",
+  "servings": 1,
+  "slug": "hojuelas-de-avena-remojadas-durante-la-noche-para-uno",
+  "title": "Hojuelas de avena remojadas durante la noche para uno",
+  "url": "https://medlineplus.gov/spanish/recetas/hojuelas-de-avena-remojadas-durante-la-noche-para-uno/"
+}

@@ -1,0 +1,41 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 16,
+  "cookMinutes": 30,
+  "description": "Esta saludable guarnición de apio de campo (chirivías) y zanahorias asadas al horno es una combinación perfecta con cualquier comida.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_roastedparsnipsandcarrots_fb.jpg",
+  "ingredients": [
+    "3/4 libra de apio de campo (chirivía o parsnips en inglés), pelado",
+    "3/4 libra de zanahorias peladas",
+    "1 cucharada de aceite de oliva o aceite vegetal",
+    "1/8 cucharadita de sal",
+    "1/8 cucharadita de ajo en polvo",
+    "1/8 cucharadita de pimienta negra"
+  ],
+  "instructions": [
+    "Precaliente el horno a 400 °F.",
+    "Corte el apio de campo (también conocido como chirivía) y zanahorias peladas en piezas iguales (como trozos de 3 pulgadas x 1/2 de pulgada o rebanadas de 1 pulgada de grosor).",
+    "Coloque los trozos de apio de campo y zanahorias en un recipiente grande. Agregue el aceite vegetal y revuelva para cubrir bien las zanahorias y el apio de campo.",
+    "En un tazón pequeño, mezcle la sal, el ajo en polvo y la pimienta negra. Añada las zanahorias y apio de campo y revuelva hasta que las verduras estén bien cubiertas con condimento.",
+    "Coloque las verduras en una sola capa sobre una bandeja para hornear grande teniendo cuidado de no llenarla. Para una limpieza fácil, cubra el interior de la bandeja para hornear con papel de aluminio o papel pergamino.",
+    "Hornee en el horno precalentado durante 20 a 30 minutos, revolviendo las verduras a la mitad del tiempo de cocción. Las zanahorias y el apio de campo deben quedar caramelizadas con un color marrón medio y con burbujas en la superficie en algunos puntos.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "snack",
+    "side"
+  ],
+  "photoSha256": "7422ea9d7e05d08f747b019d47182a97f27594fee0063ea2d86db4e147c934a3",
+  "prepMinutes": 5,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "apio-de-campo-y-zanahorias-al-horno",
+  "title": "Apio de campo y zanahorias al horno",
+  "url": "https://medlineplus.gov/spanish/recetas/apio-de-campo-y-zanahorias-al-horno/"
+}

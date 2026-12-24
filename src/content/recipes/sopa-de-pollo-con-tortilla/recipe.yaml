@@ -1,0 +1,120 @@
+title: Sopa de pollo con tortilla
+summary: Sopa de pollo con fríjoles blancos, tomate y chile, con tiras de tortilla de maíz.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa roja con pollo, fríjoles blancos, queso y tiras de tortilla.
+  source: https://medlineplus.gov/images/recipe_chickensoupwithtortilla_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - herbal
+times:
+  prepMinutes: 10
+  cookMinutes: 30
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+  - soup
+diets:
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite
+    household: un chorrito
+  - id: cebolla
+    quantity: 13
+    unit: g
+    name: cebolla picada
+    household: 1 cucharada
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: comino
+    unit: pinch
+    name: comino molido
+  - id: frijoles
+    quantity: 22
+    unit: g
+    name: fríjoles blancos cocidos y escurridos
+    household: 2 cucharadas
+  - id: tomate
+    quantity: 66
+    unit: g
+    name: tomate en trozos con su líquido
+    household: un cuarto de taza
+  - id: caldo
+    quantity: 72
+    unit: ml
+    name: caldo de pollo sin grasa
+    household: 5 cucharadas
+  - id: salsa
+    quantity: 19
+    unit: ml
+    name: salsa de tomate
+    household: 1 cucharada y media
+  - id: chiles
+    quantity: 19
+    unit: g
+    name: chiles verdes picados
+    household: 1 cucharada y media
+  - id: oregano
+    unit: pinch
+    name: orégano seco
+  - id: pollo
+    quantity: 23
+    unit: g
+    name: pollo cocido y picado
+    household: 2 cucharadas
+  - id: cilantro
+    unit: pinch
+    name: cilantro fresco picado
+  - id: queso
+    quantity: 9
+    unit: g
+    name: queso rallado
+    household: 1 cucharada
+  - id: tortilla
+    quantity: 1
+    unit: unit
+    name: tortilla de maíz cortada en tiras
+steps:
+  - text: Caliente el aceite en una olla. Sofría la cebolla, el ajo y el comino hasta que la cebolla esté blanda.
+    minutes: 4
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+      - comino
+  - text: Añada los fríjoles, el tomate con su líquido y el caldo. Cuando esté a punto de hervir, baje el fuego.
+    uses:
+      - frijoles
+      - tomate
+      - caldo
+  - text: Agregue la salsa de tomate, los chiles, el orégano y el pollo. Cocine a fuego lento.
+    minutes: 15
+    uses:
+      - salsa
+      - chiles
+      - oregano
+      - pollo
+  - text: Al servir, revuelva el cilantro y el queso hasta que se derrita. Ponga las tiras de tortilla encima.
+    uses:
+      - cilantro
+      - queso
+      - tortilla
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-pollo-con-tortilla/
+  retrievedAt: 2026-12-24

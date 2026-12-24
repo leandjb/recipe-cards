@@ -1,0 +1,4 @@
+.badge {
+  color: var(--color-text);
+  border-color: var(--color-accent-free);
+}

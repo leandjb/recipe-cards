@@ -1,0 +1,45 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 11,
+  "cookMinutes": 30,
+  "description": "¡El jengibre fresco, el jugo de naranja y la salsa de soya hacen de este pollo con piña y verduras una comida agridulce que toda la familia puede disfrutar!",
+  "diets": [
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_pineappleveggiechicken_fb.jpg",
+  "ingredients": [
+    "2 cucharaditas de aceite vegetal",
+    "3 pechugas de pollo, sin hueso, sin piel y cortadas en trozos de 2 pulgadas",
+    "2 tajadas de raíz de jengibre fresco, pelado y picado o 1/2 cucharadita de jengibre en polvo",
+    "1 diente de ajo picados muy fino o 1/4 de cucharadita de ajo en polvo",
+    "1 lata (8 onzas) piña en trozos, escurrida (guarde el jugo)",
+    "1/2 taza de caldo de pollo o agua",
+    "2 cucharadas de vinagre",
+    "4 tazas de verduras en rebanadas, como apio, pimiento morrón, cebolla y champiñones",
+    "1/2 taza de jugo de naranja",
+    "2 cucharadas de salsa de soya",
+    "1 cucharada de azúcar",
+    "3 cucharadas de maicena",
+    "1 tomate mediano, cortado en pedazos pequeños"
+  ],
+  "instructions": [
+    "Caliente el aceite en una sartén grande a fuego medio (350 °F en una sartén eléctrica).",
+    "Añada el pollo, el jengibre y el ajo y cocínelos por 5 minutos o hasta que el pollo no esté rosado por dentro.",
+    "Añada el jugo de piña, el caldo de pollo y el vinagre. Cubra y cocine a fuego lento por 5 minutos.",
+    "Añada los vegetales. Cubra y cocine por 3 minutos.",
+    "Mezcle el jugo de naranja, la salsa de soya, el azúcar y la maicena en un recipiente pequeño. Revuelva hasta que esté sin grumos. Añada a la sartén y cocine, revolviendo constantemente, hasta que la mezcla hierva y se espese.",
+    "Añada las tajadas de tomate y los trozos de piña.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "56f03286eab907851d02bf063641fd3a4a51faa27276c7a35b8e4288e63b822e",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 10,
+  "slug": "pollo-con-pina-y-verduras",
+  "title": "Pollo con piña y verduras",
+  "url": "https://medlineplus.gov/spanish/recetas/pollo-con-pina-y-verduras/"
+}

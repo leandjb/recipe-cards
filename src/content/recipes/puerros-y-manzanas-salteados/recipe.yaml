@@ -1,0 +1,75 @@
+title: Puerros y manzanas salteados
+summary: Puerro y manzana salteados, con un toque de miel y vinagre.
+photo:
+  file: ./photo.jpg
+  alt: Puerro y trozos de manzana dorados en una sartén, con un brillo de miel.
+  source: https://medlineplus.gov/images/recipe_sauteedleeksandapples_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - sweet
+  - sour
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - side
+diets:
+  - gluten-free
+  - dairy-free
+  - low-carb
+ingredients:
+  - id: puerro
+    quantity: 0.25
+    unit: unit
+    name: puerro mediano picado
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite vegetal
+    household: media cucharadita
+  - id: manzana
+    quantity: 0.25
+    unit: unit
+    name: manzana mediana picada y sin corazón
+  - id: miel
+    quantity: 2
+    unit: ml
+    name: miel de abejas
+    household: media cucharadita
+  - id: vinagre
+    quantity: 1
+    unit: ml
+    name: vinagre
+    household: un chorrito
+  - id: condimentos
+    unit: pinch
+    name: sal y pimienta
+steps:
+  - text: Saltee el puerro en el aceite en una sartén a fuego medio, revolviendo de vez en cuando, hasta que ablande.
+    minutes: 5
+    uses:
+      - puerro
+      - aceite
+  - text: Agregue la manzana y siga cocinando, revolviendo seguido, hasta que empiece a ablandar.
+    minutes: 3
+    uses:
+      - manzana
+  - text: Retire del fuego. Añada la miel, el vinagre, la sal y la pimienta. Revuelva con suavidad y sirva caliente.
+    uses:
+      - miel
+      - vinagre
+      - condimentos
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/puerros-y-manzanas-salteados/
+  retrievedAt: 2026-12-24

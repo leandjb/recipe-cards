@@ -1,0 +1,55 @@
+title: Tomates con queso al horno
+summary: Rodajas gruesas de tomate gratinadas con queso, orégano y ajo.
+photo:
+  file: ./photo.jpg
+  alt: Rodajas de tomate cubiertas con queso dorado y orégano sobre una bandeja de hornear.
+  source: https://medlineplus.gov/images/recipe_bakedtomatoeswithcheese_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - herbal
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 10
+methods:
+  - oven-baked
+mealTypes:
+  - snack
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: tomate
+    quantity: 0.5
+    unit: unit
+    name: tomate grande en rodajas gruesas
+  - id: queso
+    quantity: 9
+    unit: g
+    name: queso parmesano, suizo o cheddar rallado
+    household: 1 cucharada
+  - id: condimentos
+    unit: pinch
+    name: orégano, sal, pimienta y ajo en polvo
+steps:
+  - text: Caliente el horno a 200 °C. Ponga las rodajas de tomate en una sola capa sobre una bandeja.
+    uses:
+      - tomate
+  - text: En un tazón pequeño mezcle el queso con los condimentos. Esparza la mezcla sobre los tomates.
+    uses:
+      - queso
+      - condimentos
+  - text: Hornee hasta que el queso dore y haga burbujas. Sirva caliente.
+    minutes: 8
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tomates-con-queso-al-horno/
+  retrievedAt: 2026-12-24

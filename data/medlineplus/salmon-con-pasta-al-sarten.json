@@ -1,0 +1,37 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 22,
+  "cookMinutes": 20,
+  "description": "Pruebe esta sencilla receta de salmón con pasta al sartén para una comida saludable y familiar. Use salmón fresco cocido o enlatado. ¡Es sabrosa, rápida y fácil de preparar!",
+  "diets": [
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_salmonpastaskillet_fb.jpg",
+  "ingredients": [
+    "1 1/2 taza de pasta integral (pruebe pastas tipo conchas, coditos o corbatines)",
+    "1 cucharada de margarina o mantequilla",
+    "2 cucharadas cebolla picada",
+    "1 lata (5 onzas) de salmón escurrido (aproximadamente 1/2 taza de salmón cocido)",
+    "2 tomates pequeños picados",
+    "3 cucharadas de jugo de limón amarillo",
+    "1 cucharada de perejil fresco picado o 1 cucharadita de perejil seco",
+    "1/4 de cucharadita de sal"
+  ],
+  "instructions": [
+    "Cocine la pasta según las instrucciones del paquete. Escurra y luego déjela a un lado.",
+    "Mientras cocina la pasta, caliente la mantequilla en una sartén mediana a fuego medio (300 °F en una sartén eléctrico). Añada la cebolla y cocine hasta que esté tierna.",
+    "Añada la pasta cocida, el salmón, el tomate, el jugo de limón amarillo, el perejil y la sal. Cocine hasta que todo esté caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "dinner"
+  ],
+  "photoSha256": "6d9ebc42e82c7d6beaeccd6251d71bd8833f620516cd9bbb90344e180c27872a",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 6,
+  "slug": "salmon-con-pasta-al-sarten",
+  "title": "Salmón con pasta al sartén",
+  "url": "https://medlineplus.gov/spanish/recetas/salmon-con-pasta-al-sarten/"
+}

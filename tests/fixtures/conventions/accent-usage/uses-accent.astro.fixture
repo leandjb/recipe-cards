@@ -1,0 +1,7 @@
+<span class="badge">Nuevo</span>
+
+<style>
+  .badge {
+    color: var(--color-accent);
+  }
+</style>

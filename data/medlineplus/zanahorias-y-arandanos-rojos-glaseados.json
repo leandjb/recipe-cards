@@ -1,0 +1,38 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 23,
+  "cookMinutes": 15,
+  "description": "Las zanahorias y arándanos rojos glaseados son un excelente acompañamiento fácil de preparar para cualquier comida festiva o cena informal.",
+  "diets": [
+    "vegetarian",
+    "gluten-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_glazedcarrotsandcranberries_fb.jpg",
+  "ingredients": [
+    "1 libra de zanahorias (unos 450 gramos), peladas y cortadas en rodajas en forma diagonal (de 1/4 de pulgada de grueso)",
+    "1/2 cucharadita de sal",
+    "3 cucharadas de azúcar, dividida",
+    "1 taza de caldo de pollo",
+    "1 cucharada de mantequilla",
+    "1/2 taza de arándanos rojos secos",
+    "2 cucharaditas de jugo de limón"
+  ],
+  "instructions": [
+    "En una sartén grande sobre fuego medio-alto, añada las zanahorias, la sal, una cucharada de azúcar y el caldo. Caliente hasta que hierva. Cubra y baje el fuego. Cocine a fuego lento, revolviendo ocasionalmente, hasta que las zanahorias estén casi suaves, entre 5 y 8 minutos.",
+    "Destape y aumente el calor a fuego alto. Revuelva ocasionalmente hasta que el líquido sea reducido a unas 2 cucharadas, entre 1 a 2 minutos.",
+    "Añada la mantequilla y el azúcar restante a la sartén, revuelva las zanahorias hasta que estén bien cubiertas. Añada los arándanos secos y cocine, revolviendo frecuentemente hasta que las zanahorias estén completamente tiernas y la glasé sea de un color dorado ligero, por unos 3 minutos.",
+    "Retire del fuego y añada el jugo de limón. Sirva caliente.",
+    "Refrigere las sobras dentro de las siguientes 2 horas."
+  ],
+  "mealTypes": [
+    "side"
+  ],
+  "photoSha256": "1d37faff08b1d46bd96f58c1d76d1ded9a9bbfefae68d4e6aca1eda635873ea3",
+  "prepMinutes": 10,
+  "retrievedAt": "2026-12-24",
+  "servings": 4,
+  "slug": "zanahorias-y-arandanos-rojos-glaseados",
+  "title": "Zanahorias y arándanos rojos glaseados",
+  "url": "https://medlineplus.gov/spanish/recetas/zanahorias-y-arandanos-rojos-glaseados/"
+}

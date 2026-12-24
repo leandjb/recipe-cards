@@ -1,0 +1,50 @@
+{
+  "author": "Héroe de Alimentos",
+  "carbohydratesPerServingGrams": 28,
+  "cookMinutes": 15,
+  "description": "Pruebe todos los sabores de un pastel de zanahoria, pero en forma de galletas fáciles de preparar. Estas galletas saludables de pastel de zanahoria están hechas con harina integral, avena, zanahorias y pasas.",
+  "diets": [
+    "dairy-free",
+    "low-fat"
+  ],
+  "imageUrl": "https://medlineplus.gov/images/recipe_healthycarrotcakecookies_fb.jpg",
+  "ingredients": [
+    "1/2 taza de azúcar morena empacada",
+    "1/2 taza de azúcar",
+    "1/2 taza de aceite vegetal",
+    "1/2 taza de puré de manzana sin endulzar o puré de otra fruta",
+    "2 huevos",
+    "1 cucharadita de vainilla",
+    "1 taza de harina para todo uso",
+    "1 taza de harina integral",
+    "1 cucharadita de bicarbonato de sodio",
+    "1 cucharadita de polvo de hornear",
+    "1/4 cucharadita de sal",
+    "1 cucharadita de canela",
+    "1/2 cucharadita de nuez moscada",
+    "1/2 cucharadita de jengibre molido",
+    "2 tazas de avena tradicional",
+    "1 1/2 taza de zanahoria finamente rallada (unas 3 zanahorias grandes)",
+    "1 taza de pasas (o cualquier tipo de fruta seca)"
+  ],
+  "instructions": [
+    "Lávese las manos con agua y con jabón.",
+    "Precaliente el horno a 350 °F. Engrase ligeramente una charola para hornear.",
+    "En un recipiente grande mezcle el azúcar, aceite, puré de manzana, huevos y vainilla. Mezcle bien.",
+    "En un tazón por separado, mezcle todos los ingredientes secos.",
+    "Agregue los ingredientes secos en la mezcla. Agregue las zanahorias y pasas.",
+    "Coloque la masa con una cucharita en la charola para hornear.",
+    "Hornee de 12 a 15 minutos hasta que estén doradas.",
+    "Guarde en un recipiente hermético."
+  ],
+  "mealTypes": [
+    "dessert"
+  ],
+  "photoSha256": "0f46a2443b6a400c5f7993e41fae0024c4d00adf8a49f6ca2f49eda2bd3ab4c9",
+  "prepMinutes": 20,
+  "retrievedAt": "2026-12-24",
+  "servings": 24,
+  "slug": "galletas-saludables-de-pastel-de-zanahoria",
+  "title": "Galletas saludables de pastel de zanahoria",
+  "url": "https://medlineplus.gov/spanish/recetas/galletas-saludables-de-pastel-de-zanahoria/"
+}

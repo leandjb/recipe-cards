@@ -1,0 +1,66 @@
+title: Sopa de arvejas verdes
+summary: Sopa de arvejas machacadas con leche, cebolla y ajo.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa verde espesa de arvejas, servida caliente.
+  source: https://medlineplus.gov/images/recipe_greenpeasoup_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - earthy
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 15
+methods:
+  - boiled
+mealTypes:
+  - lunch
+  - soup
+diets:
+  - gluten-free
+  - low-fat
+ingredients:
+  - id: arvejas
+    quantity: 210
+    unit: g
+    name: arvejas enlatadas con su líquido
+    household: una taza
+  - id: leche
+    quantity: 60
+    unit: ml
+    name: leche descremada
+    household: un cuarto de taza
+  - id: caldo
+    unit: pinch
+    name: caldo de pollo o de verduras en polvo
+  - id: cebolla
+    quantity: 1.5
+    unit: g
+    name: cebolla en polvo
+    household: media cucharadita
+  - id: condimentos
+    unit: pinch
+    name: ajo en polvo y pimienta
+steps:
+  - text: Caliente las arvejas con su líquido en una olla a fuego medio. A medida que se calienten, macháquelas con un tenedor a su gusto.
+    uses:
+      - arvejas
+  - text: Revuelva la leche, el caldo, la cebolla en polvo, el ajo y la pimienta. Cocine a fuego lento. Sirva caliente.
+    minutes: 15
+    uses:
+      - leche
+      - caldo
+      - cebolla
+      - condimentos
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sopa-de-chicharos-verdes/
+  retrievedAt: 2026-12-24

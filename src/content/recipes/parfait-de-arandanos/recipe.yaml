@@ -1,0 +1,68 @@
+title: Parfait de arándanos
+summary: Capas de fresas, granola, arándanos y yogur en un vaso.
+photo:
+  file: ./photo.jpg
+  alt: Vaso transparente con capas de fresas, granola, arándanos azules y yogur blanco.
+  source: https://medlineplus.gov/images/recipe_berryblastoff_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - dairy
+times:
+  prepMinutes: 5
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - breakfast
+  - snack
+diets:
+  - low-fat
+  - low-sodium
+ingredients:
+  - id: fresas
+    quantity: 41
+    unit: g
+    name: fresas
+    household: 4 fresas
+  - id: granola
+    quantity: 22
+    unit: g
+    name: granola baja en grasa
+    household: un cuarto de taza
+  - id: arandanos
+    quantity: 38
+    unit: g
+    name: arándanos azules u otra fruta
+    household: 3 cucharadas
+  - id: yogur
+    quantity: 61
+    unit: g
+    name: yogur natural bajo en grasa
+    household: un cuarto de taza
+steps:
+  - text: Ponga las fresas en el fondo de un vaso.
+    uses:
+      - fresas
+  - text: Espolvoree la granola sobre las fresas.
+    uses:
+      - granola
+  - text: Coloque los arándanos encima de la granola.
+    uses:
+      - arandanos
+  - text: Agregue el yogur con una cuchara. Disfrútelo enseguida.
+    uses:
+      - yogur
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/parfait-de-arandanos/
+  retrievedAt: 2026-12-24

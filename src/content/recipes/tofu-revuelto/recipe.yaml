@@ -1,0 +1,83 @@
+title: Tofu revuelto
+summary: Tofu desmenuzado y salteado con espinaca, pimentón, cebolla y queso.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con tofu revuelto, espinaca, pimentón y queso cheddar derretido.
+  source: https://medlineplus.gov/images/recipe_tofuscramble_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - earthy
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - breakfast
+diets:
+  - vegetarian
+  - gluten-free
+  - low-carb
+ingredients:
+  - id: tofu
+    quantity: 80
+    unit: g
+    name: tofu extra firme
+    household: 4 cucharadas
+  - id: cebolla
+    quantity: 32
+    unit: g
+    name: cebolla picada
+    household: 3 cucharadas
+  - id: pimenton
+    quantity: 30
+    unit: g
+    name: pimentón picado
+    household: 3 cucharadas
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite
+    household: un chorrito
+  - id: espinaca
+    quantity: 57
+    unit: g
+    name: espinaca picada descongelada y escurrida
+    household: un cuarto de taza
+  - id: condimentos
+    unit: pinch
+    name: ajo en polvo, sal y pimienta
+  - id: queso
+    quantity: 5.5
+    unit: g
+    name: queso cheddar
+    household: 1 cucharada
+steps:
+  - text: Escurra y presione el tofu para sacarle el líquido. Desmenúcelo y déjelo a un lado.
+    uses:
+      - tofu
+  - text: En una sartén a fuego medio saltee la cebolla y el pimentón en el aceite hasta que estén tiernos.
+    minutes: 6
+    uses:
+      - cebolla
+      - pimenton
+      - aceite
+  - text: Añada la espinaca y los condimentos. Revuelva bien.
+    uses:
+      - espinaca
+      - condimentos
+  - text: Agregue el tofu y revuelva hasta que esté caliente. Ponga el queso encima y sirva caliente.
+    uses:
+      - queso
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/tofu-revuelto/
+  retrievedAt: 2026-12-24

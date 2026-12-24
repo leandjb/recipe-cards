@@ -1,0 +1,70 @@
+title: Pizza de frutas
+summary: Media tostada de panecillo con queso crema y fruta fresca encima.
+photo:
+  file: ./photo.jpg
+  alt: Panecillo inglés tostado con queso crema, fresas, arándanos azules y piña picada.
+  source: https://medlineplus.gov/images/recipe_fruitpizza_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 1
+flavors:
+  - sweet
+  - sour
+  - fruity
+  - dairy
+times:
+  prepMinutes: 10
+  cookMinutes: 0
+methods:
+  - no-cook
+mealTypes:
+  - dessert
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: panecillo
+    quantity: 0.5
+    unit: unit
+    name: panecillo inglés integral
+  - id: queso-crema
+    quantity: 15
+    unit: g
+    name: queso crema bajo en grasa
+    household: 1 cucharada
+  - id: fresas
+    quantity: 10
+    unit: g
+    name: fresas en rebanadas
+    household: 1 cucharada
+  - id: arandanos
+    quantity: 10
+    unit: g
+    name: arándanos azules
+    household: 1 cucharada
+  - id: pina
+    quantity: 10
+    unit: g
+    name: piña en trozos
+    household: 1 cucharada
+steps:
+  - text: Tueste la mitad del panecillo hasta que esté ligeramente dorada.
+    uses:
+      - panecillo
+  - text: Unte el queso crema sobre el panecillo.
+    uses:
+      - queso-crema
+  - text: Ponga encima las fresas, los arándanos y la piña. Cómala enseguida, porque sabe mejor recién hecha.
+    uses:
+      - fresas
+      - arandanos
+      - pina
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pizza-de-frutas/
+  retrievedAt: 2026-12-24

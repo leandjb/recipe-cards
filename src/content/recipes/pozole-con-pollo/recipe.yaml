@@ -1,0 +1,90 @@
+title: Pozole con pollo
+summary: Sopa de pollo desmechado con maíz para pozole, chile y comino.
+photo:
+  file: ./photo.jpg
+  alt: Plato hondo de sopa roja con maíz para pozole y pollo desmechado.
+  source: https://medlineplus.gov/images/recipe_pozolewithchicken_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - spicy
+  - spiced
+times:
+  prepMinutes: 20
+  cookMinutes: 25
+methods:
+  - sauteed
+  - stewed
+mealTypes:
+  - dinner
+diets:
+  - low-fat
+  - low-carb
+ingredients:
+  - id: aceite
+    quantity: 1
+    unit: ml
+    name: aceite vegetal
+    household: un chorrito
+  - id: cebolla
+    quantity: 27
+    unit: g
+    name: cebolla picada
+    household: 3 cucharadas
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: salsa
+    quantity: 47
+    unit: ml
+    name: salsa de chile rojo
+    household: 3 cucharadas
+  - id: caldo
+    quantity: 120
+    unit: ml
+    name: caldo de pollo bajo en sodio
+    household: media taza
+  - id: especias
+    unit: pinch
+    name: comino y orégano
+  - id: maiz
+    quantity: 48
+    unit: g
+    name: maíz para pozole escurrido
+    household: un cuarto de taza
+  - id: pollo
+    quantity: 47
+    unit: g
+    name: pollo cocido y desmenuzado
+    household: un tercio de taza
+steps:
+  - text: En una olla a fuego medio sofría la cebolla en el aceite hasta que empiece a ablandar. Agregue el ajo y cocine un minuto.
+    minutes: 5
+    uses:
+      - aceite
+      - cebolla
+      - ajo
+  - text: Agregue la salsa de chile, el caldo, el comino, el orégano y el maíz. Deje que hierva y revuelva.
+    uses:
+      - salsa
+      - caldo
+      - especias
+      - maiz
+  - text: Baje el fuego y cocine sin tapar.
+    minutes: 10
+  - text: Incorpore el pollo y caliéntelo bien. Sirva en un tazón con los acompañantes que quiera.
+    minutes: 2
+    uses:
+      - pollo
+notes:
+  - type: food-safety
+    text: Lávese las manos con agua y jabón antes de empezar.
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pozole-con-pollo/
+  retrievedAt: 2026-12-24

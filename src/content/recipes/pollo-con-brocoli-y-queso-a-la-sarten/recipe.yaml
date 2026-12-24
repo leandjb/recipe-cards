@@ -1,0 +1,93 @@
+title: Pollo con brócoli y queso a la sartén
+summary: Pollo, pasta y brócoli cocidos en una sola sartén, con queso cheddar derretido.
+photo:
+  file: ./photo.jpg
+  alt: Sartén con conchitas de pasta, trozos de pollo, brócoli y queso cheddar derretido.
+  source: https://medlineplus.gov/images/recipe_chickenbroccoliandcheeseskillet_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - dairy
+times:
+  prepMinutes: 15
+  cookMinutes: 30
+methods:
+  - sauteed
+  - boiled
+mealTypes:
+  - dinner
+diets: []
+ingredients:
+  - id: pollo
+    quantity: 65
+    unit: g
+    name: pechuga de pollo sin hueso y sin piel
+    household: 1 trozo pequeño
+  - id: aceite
+    quantity: 1.5
+    unit: ml
+    name: aceite
+    household: media cucharadita
+  - id: agua
+    quantity: 43
+    unit: ml
+    name: agua
+    household: 3 cucharadas
+  - id: caldo
+    unit: pinch
+    name: caldo de pollo en polvo
+  - id: crema
+    quantity: 43
+    unit: g
+    name: crema de pollo condensada enlatada
+    household: 3 cucharadas
+  - id: condimentos
+    unit: pinch
+    name: pimienta y ajo picado
+  - id: pasta
+    quantity: 28
+    unit: g
+    name: pasta de conchitas pequeña sin cocer
+    household: un cuarto de taza
+  - id: brocoli
+    quantity: 32
+    unit: g
+    name: brócoli picado
+    household: un tercio de taza
+  - id: queso
+    quantity: 16
+    unit: g
+    name: queso cheddar rallado
+    household: 2 cucharadas
+steps:
+  - text: Corte el pollo en pedazos del tamaño de un bocado. Saltéelos en el aceite a fuego medio alto hasta que apenas se doren.
+    minutes: 3
+    uses:
+      - pollo
+      - aceite
+    note:
+      type: food-safety
+      text: El pollo está listo cuando por dentro llega a 74 °C.
+  - text: Agregue el agua, el caldo, la crema y los condimentos. Revuelva hasta que quede suave. Añada la pasta y el brócoli.
+    uses:
+      - agua
+      - caldo
+      - crema
+      - condimentos
+      - pasta
+      - brocoli
+  - text: Deje que hierva. Tape y cocine a fuego medio bajo hasta que la pasta esté tierna. Si hace falta, añada un poco de agua.
+    minutes: 15
+  - text: Agregue el queso en los últimos dos minutos.
+    uses:
+      - queso
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/pollo-con-brocoli-y-queso-a-la-sarten/
+  retrievedAt: 2026-12-24

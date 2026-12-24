@@ -1,0 +1,82 @@
+title: Sofrito de vegetales y pavo
+summary: Verduras salteadas con pavo, jengibre y ajo, servidas sobre arroz integral.
+photo:
+  file: ./photo.jpg
+  alt: Arroz integral cubierto con verduras salteadas y cubitos de pavo.
+  source: https://medlineplus.gov/images/recipe_vegetablesandturkeystirfry_fb.jpg
+  credit: MedlinePlus / Héroe de Alimentos
+difficulty: 2
+flavors:
+  - salty
+  - umami
+  - earthy
+times:
+  prepMinutes: 10
+  cookMinutes: 10
+methods:
+  - sauteed
+mealTypes:
+  - dinner
+diets: []
+ingredients:
+  - id: aceite
+    quantity: 2
+    unit: ml
+    name: aceite
+    household: media cucharadita
+  - id: verduras
+    quantity: 25
+    unit: g
+    name: verduras picadas a su gusto
+    household: 2 cucharadas
+  - id: ajo
+    unit: to-taste
+    name: ajo picado
+  - id: jengibre
+    quantity: 1
+    unit: g
+    name: jengibre fresco picado
+    household: un trozo pequeño
+  - id: sal
+    unit: pinch
+    name: sal
+  - id: pavo
+    quantity: 18
+    unit: g
+    name: pavo cocido en cubitos
+    household: 2 cucharadas
+  - id: azucar
+    unit: pinch
+    name: azúcar
+  - id: arroz
+    quantity: 60
+    unit: g
+    name: arroz integral cocido
+    household: un tercio de taza
+steps:
+  - text: Caliente el aceite en una sartén a fuego medio.
+    uses:
+      - aceite
+  - text: Añada las verduras, el jengibre, el ajo y la sal. Sofría unos minutos.
+    minutes: 3
+    uses:
+      - verduras
+      - jengibre
+      - ajo
+      - sal
+  - text: Baje el fuego para que no se queme. Añada el pavo y el azúcar. Cocine hasta que las verduras estén tiernas y el pavo caliente.
+    minutes: 3
+    uses:
+      - pavo
+      - azucar
+  - text: Sírvalo sobre el arroz.
+    uses:
+      - arroz
+notes:
+  - type: storage
+    text: Guarde las sobras en la nevera antes de dos horas.
+source:
+  publisher: MedlinePlus
+  author: Héroe de Alimentos
+  url: https://medlineplus.gov/spanish/recetas/sofrito-de-vegetales-y-pavo/
+  retrievedAt: 2026-12-24
