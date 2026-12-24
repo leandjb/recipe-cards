@@ -82,6 +82,17 @@ describe('container toolchain', () => {
     expect(telemetryDisabled).toBe(true);
   });
 
+  it('disables Chromium crash reporting in container E2E tests', () => {
+    // Arrange
+    const launcher = readFileSync(join(repoRoot, 'tests/helpers/e2e/page.ts'), 'utf8');
+
+    // Act
+    const crashReportingDisabled = launcher.includes('--disable-crash-reporter');
+
+    // Assert
+    expect(crashReportingDisabled).toBe(true);
+  });
+
   it('provides an executable Chromium at CHROME_PATH or /usr/bin/chromium', () => {
     // Arrange
     const chromium = process.env['CHROME_PATH'] ?? '/usr/bin/chromium';

@@ -19,7 +19,13 @@ export const launchBrowser = (): Promise<Browser> =>
   puppeteer.launch({
     executablePath: process.env['CHROME_PATH'] ?? '/usr/bin/chromium',
     headless: true,
-    args: ['--no-sandbox', '--disable-dev-shm-usage'],
+    args: [
+      '--no-sandbox',
+      '--disable-dev-shm-usage',
+      '--disable-breakpad',
+      '--disable-crash-reporter',
+      '--disable-features=Crashpad',
+    ],
   });
 
 export interface OpenOptions {
