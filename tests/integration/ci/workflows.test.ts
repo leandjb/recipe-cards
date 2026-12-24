@@ -165,4 +165,22 @@ describe('deploy workflow', () => {
     expect(deployJobs).toHaveLength(1);
     expect(permissions[0]).toMatchObject({ pages: 'write', 'id-token': 'write' });
   });
+
+  it('enables Pages and grants build permissions when the site is not configured', () => {
+    // Arrange
+    const workflow = loadWorkflow('deploy.yml');
+    const jobs = jobsOf(workflow);
+    const buildJob = jobs['build'];
+    const configureStep = (buildJob?.steps ?? []).find((step) =>
+      step.uses?.startsWith('actions/configure-pages'),
+    );
+
+    // Act
+    const enablement = configureStep?.with?.['enablement'];
+    const permissions = permissionsOf(workflow, buildJob ?? {});
+
+    // Assert
+    expect(enablement).toBe(true);
+    expect(permissions).toMatchObject({ pages: 'write', 'id-token': 'write' });
+  });
 });
