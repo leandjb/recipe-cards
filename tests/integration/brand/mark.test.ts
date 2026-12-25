@@ -57,4 +57,48 @@ describe('brand mark', () => {
     expect(outsidePalette).toEqual([]);
     expect(styled).toEqual([]);
   });
+
+  it('draws at most three flat shapes', () => {
+    // Arrange
+    const SHAPES = new Set(['path', 'circle', 'rect', 'ellipse', 'polygon']);
+    const elements = allElements(readMark());
+
+    // Act
+    const shapes = elements.filter((element) => SHAPES.has(element.name));
+
+    // Assert
+    expect(shapes.length).toBeLessThanOrEqual(3);
+  });
+
+  it('uses no gradient, filter or shadow element', () => {
+    // Arrange
+    const FORBIDDEN = new Set(['linearGradient', 'radialGradient', 'filter', 'feDropShadow']);
+    const elements = allElements(readMark());
+
+    // Act
+    const forbidden = elements.filter((element) => FORBIDDEN.has(element.name));
+
+    // Assert
+    expect(forbidden).toEqual([]);
+  });
+
+  it('paints with the espresso, icaco and hoja primitives', () => {
+    // Arrange
+    const elements = allElements(readMark());
+
+    // Act
+    const paints = new Set(
+      elements.flatMap((element) =>
+        PAINT_ATTRIBUTES.flatMap((name) => {
+          const value = element.attributes[name];
+          return value === undefined ? [] : [value.toUpperCase()];
+        }),
+      ),
+    );
+
+    // Assert
+    expect(paints).toContain(palette.espresso);
+    expect(paints).toContain(palette.icaco);
+    expect(paints).toContain(palette.hoja);
+  });
 });

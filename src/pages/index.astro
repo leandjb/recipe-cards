@@ -4,6 +4,7 @@ import Mark from '../assets/brand/mark.svg';
 import PageLayout from '../layouts/PageLayout.astro';
 import RecipeCard from '../components/catalog/RecipeCard.astro';
 import CatalogFilters from '../components/catalog/CatalogFilters.astro';
+import CatalogPagination from '../components/catalog/CatalogPagination.astro';
 import { copy } from '../lib/copy/es-co';
 import { buildFilterIndex } from '../lib/filters/index';
 
@@ -34,19 +35,24 @@ const indexJson = JSON.stringify(filterIndex);
   </section>
 
   <section id="recetas" class="catalog" aria-labelledby="recetas-title">
-    <h2 id="recetas-title">{copy.catalog.title}</h2>
+    <h2 id="recetas-title" tabindex="-1">
+      {copy.catalog.title}
+    </h2>
 
     <div class="catalog__layout">
       <aside class="catalog__filters">
         <CatalogFilters indexJson={indexJson} total={recipes.length} />
       </aside>
-      <ul class="catalog__results" aria-label={copy.catalog.title}>
-        {recipes.map((entry, index) => (
-          <li data-result-slug={entry.id}>
-            <RecipeCard recipe={entry.data} slug={entry.id} eager={index < 3} />
-          </li>
-        ))}
-      </ul>
+      <div class="catalog__main">
+        <ul class="catalog__results" aria-label={copy.catalog.title}>
+          {recipes.map((entry, index) => (
+            <li data-result-slug={entry.id}>
+              <RecipeCard recipe={entry.data} slug={entry.id} eager={index < 3} />
+            </li>
+          ))}
+        </ul>
+        <CatalogPagination />
+      </div>
     </div>
   </section>
 </PageLayout>
@@ -75,6 +81,12 @@ const indexJson = JSON.stringify(filterIndex);
   .catalog__layout {
     display: grid;
     gap: var(--space-xl);
+  }
+
+  .catalog__main {
+    display: grid;
+    gap: var(--space-xl);
+    min-inline-size: 0;
   }
 
   .catalog__results {

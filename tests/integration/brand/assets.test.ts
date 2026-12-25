@@ -9,6 +9,8 @@ const publicFile = (name: string): string => join(repoRoot, 'public', name);
 
 const MAX_SHARE_IMAGE_BYTES = 150 * 1024;
 const MIN_STANDARD_DEVIATION = 0.01;
+// The lockup is far wider than the square mark, so its visible content is wider than tall.
+const MIN_LOCKUP_ASPECT = 2;
 
 const RASTERS = [
   { name: 'favicon-32.png', width: 32, height: 32 },
@@ -18,6 +20,10 @@ const RASTERS = [
 
 const identify = (file: string, format: string): string =>
   execFileSync('magick', ['identify', '-format', format, file], { encoding: 'utf8' });
+
+// Size of the visible content once the harina background is trimmed away.
+const trimmedSize = (file: string): string =>
+  execFileSync('magick', [file, '-trim', '-format', '%w %h', 'info:'], { encoding: 'utf8' });
 
 describe('generated brand assets', () => {
   it('copies the brand mark byte for byte as the SVG favicon', () => {
@@ -64,5 +70,16 @@ describe('generated brand assets', () => {
 
     // Assert
     expect(bytes).toBeLessThanOrEqual(MAX_SHARE_IMAGE_BYTES);
+  });
+
+  it('shows the wide logo lockup, not the square mark, in the share image', () => {
+    // Arrange
+    const file = publicFile('og-default.png');
+
+    // Act
+    const [width = 0, height = 0] = trimmedSize(file).split(' ').map(Number);
+
+    // Assert
+    expect(width).toBeGreaterThan(height * MIN_LOCKUP_ASPECT);
   });
 });

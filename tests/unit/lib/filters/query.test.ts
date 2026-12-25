@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseSelection, serializeSelection } from '../../../../src/lib/filters/query';
+import { parsePage, parseSelection, serializeSelection } from '../../../../src/lib/filters/query';
 
 describe('Filter URL selection', () => {
   it('parses known slugs and ignores unknown values', () => {
@@ -60,5 +60,36 @@ describe('Filter URL selection', () => {
 
     // Assert
     expect(query).toBe('');
+  });
+
+  it.each([
+    ['?pagina=2', 2],
+    ['', 1],
+    ['?pagina=dos', 1],
+    ['?pagina=0', 1],
+    ['?pagina=-1', 1],
+    ['?pagina=2.5', 1],
+  ])('parses the page from %s', (search, expected) => {
+    // Arrange
+    const params = new URLSearchParams(search);
+
+    // Act
+    const page = parsePage(params);
+
+    // Assert
+    expect(page).toBe(expected);
+  });
+
+  it('writes the page only above 1, after the filters', () => {
+    // Arrange
+    const selection = parseSelection('?comida=cena');
+
+    // Act
+    const first = serializeSelection(selection, 1);
+    const third = serializeSelection(selection, 3);
+
+    // Assert
+    expect(first).toBe('comida=cena');
+    expect(third).toBe('comida=cena&pagina=3');
   });
 });

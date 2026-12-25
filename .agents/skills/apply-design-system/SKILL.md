@@ -29,7 +29,21 @@ Pages are composed from the shared components in `src/components/ui/` and styled
 - Icons always sit next to text. A lone icon needs a `label`.
 - Phones held sideways match `compactHeight` from `src/lib/design/tokens.ts`. Media queries cannot read custom properties, so copy that exact string.
 - Spanish text comes from `src/lib/copy/es-co.ts`; use the `write-casa-icaco-copy` skill for wording.
+- The brand lockup sizes the mark to `1lh` of the name. The name's font size and line height go on the link that holds both, so the mark and the name share one line box and one vertical center.
 - Read `references/tokens.md` only when you need exact token names and values.
+
+## Colors
+
+- Use the color roles only, such as `var(--color-text)`. Each role names what the color is for.
+- A color theme overrides the color roles of one page. The page selects it with the `theme` prop of `BaseLayout`, such as the cooking page.
+- Components MUST NOT branch on the theme. Do not name a theme, write theme-specific CSS or select on `data-theme` inside a component.
+
+## Depth and shape
+
+- Use the `rule` color role with `--size-rule-width` for decorative separators only. It MUST NOT color text or the boundary of an interactive control; controls keep the `border` role.
+- Use the radius scale: `--radius-control` for buttons, checkboxes, notes and panels, `--radius-media` for photos, and `--radius-pill` for chips and badges.
+- Add no shadows and no hover scaling. Separate with space and rules, and mark hover or focus with a thicker underline or a color change.
+- Group a page into full-width `surface` bands and ruled sections instead of boxed cards.
 
 ## Checks
 
@@ -48,5 +62,5 @@ After changing tokens, run `pnpm design:reference` and commit `references/tokens
 - No raw colors or font sizes in `src/`. Use `var(--color-...)` and `var(--font-size-...)`.
 - No text below 18 px (`--font-size-small`).
 - Every interactive element is at least 48 x 48 px. Links inside running text are the only small targets.
-- No shadows, no emoji, no tracked uppercase labels.
+- No shadows, no hover scaling, no emoji, no tracked uppercase labels. The flat-depth convention check fails on a shadow or a scale on hover.
 - Icons injected with `set:html` do not get Astro scope attributes; style them with `:global(...)`.

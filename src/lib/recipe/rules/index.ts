@@ -1,3 +1,4 @@
+import { appliancesRule } from './appliances.ts';
 import { celsiusRule } from './celsius.ts';
 import { dietRule } from './diets.ts';
 import { hygieneRule } from './hygiene.ts';
@@ -15,4 +16,5 @@ export const contentRules: readonly ContentRule[] = Object.freeze([
   hygieneRule,
   sanityRule,
   provenanceRule,
+  appliancesRule,
 ]);

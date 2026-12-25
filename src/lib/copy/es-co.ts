@@ -33,7 +33,16 @@ export const copy = {
     empty: 'No encontramos recetas con esa combinaci\u00f3n. Quite un filtro y pruebe otra vez.',
     statusPrefix: 'Mostrando',
     statusConnector: 'de',
+    statusRangeConnector: 'a',
     statusUnit: 'recetas',
+    statusUnitSingular: 'receta',
+    pagination: {
+      label: 'Páginas de recetas',
+      previous: 'Anterior',
+      next: 'Siguiente',
+      page: 'Página',
+      of: 'de',
+    },
   },
   recipe: {
     originHeading: 'Origen',

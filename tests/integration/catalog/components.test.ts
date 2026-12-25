@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import RecipeCard from '../../../src/components/catalog/RecipeCard.astro';
 import CatalogFilters from '../../../src/components/catalog/CatalogFilters.astro';
+import CatalogPagination from '../../../src/components/catalog/CatalogPagination.astro';
 import { buildRecipe } from '../../helpers/builders/recipe';
 import { tagsOf, tagsWhere } from '../../helpers/html';
 import { renderComponent } from '../../helpers/render';
@@ -65,5 +66,35 @@ describe('CatalogFilters', () => {
     expect(html).toContain('Dificultad');
     expect(details[0]?.['open']).toBe('');
     expect(jsonScripts).toHaveLength(1);
+  });
+
+  it('renders a single clear action', async () => {
+    // Arrange
+    const indexJson = '[]';
+
+    // Act
+    const html = await renderComponent(CatalogFilters, { props: { indexJson } });
+    const occurrences = html.split('Quitar filtros').length - 1;
+
+    // Assert
+    expect(occurrences).toBe(1);
+    expect(tagsWhere(html, 'button', { id: 'empty-clear-filters' })).toHaveLength(0);
+  });
+});
+
+describe('CatalogPagination', () => {
+  it('renders a hidden labelled nav with both buttons and the indicator', async () => {
+    // Arrange
+    // Act
+    const html = await renderComponent(CatalogPagination, { props: {} });
+    const navs = tagsOf(html, 'nav');
+
+    // Assert
+    expect(navs).toHaveLength(1);
+    expect(navs[0]?.['hidden']).toBe('');
+    expect(navs[0]?.['aria-label']).toBe('P\u00e1ginas de recetas');
+    expect(tagsWhere(html, 'button', { id: 'catalog-prev' })).toHaveLength(1);
+    expect(tagsWhere(html, 'button', { id: 'catalog-next' })).toHaveLength(1);
+    expect(html).toContain('data-page-indicator');
   });
 });

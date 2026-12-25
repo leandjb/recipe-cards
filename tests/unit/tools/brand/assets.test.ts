@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   brandRasters,
   faviconArgs,
+  logoRasterArgs,
   markRasterArgs,
   shareImageArgs,
   touchIconArgs,
@@ -76,18 +77,29 @@ describe('brand asset command arguments', () => {
     ]);
   });
 
-  it('renders the mark at 32, 140 and 360 pixels for the three rasters', () => {
+  it('rasterizes the mark at 32 and 140 pixels and the lockup at 840 pixels wide for the share image', () => {
     // Arrange
     const rasters = brandRasters('public');
 
     // Act
-    const sizes = rasters.map(({ file, markSize }) => [file, markSize]);
+    const sizes = rasters.map(({ file, source, size }) => [file, source, size]);
 
     // Assert
     expect(sizes).toEqual([
-      ['public/favicon-32.png', 32],
-      ['public/apple-touch-icon.png', 140],
-      ['public/og-default.png', 360],
+      ['public/favicon-32.png', 'mark', 32],
+      ['public/apple-touch-icon.png', 'mark', 140],
+      ['public/og-default.png', 'logo', 840],
     ]);
+  });
+
+  it('rasterizes the lockup at the requested width', () => {
+    // Arrange
+    const logo = 'src/assets/brand/logo.svg';
+
+    // Act
+    const args = logoRasterArgs(logo, 840);
+
+    // Assert
+    expect(args).toEqual(['--width', '840', logo]);
   });
 });

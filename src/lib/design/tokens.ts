@@ -93,6 +93,7 @@ export const tokens = deepFreeze({
   size: {
     touchMin: '3rem',
     siteBar: '4.5rem',
+    logo: '2.75rem',
     controlPrimary: '3.5rem',
     checkboxBox: '2rem',
     focusWidth: '3px',

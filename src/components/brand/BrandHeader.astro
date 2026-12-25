@@ -1,5 +1,5 @@
 ---
-import Mark from '../../assets/brand/mark.svg';
+import Logo from '../../assets/brand/logo.svg';
 import { copy } from '../../lib/copy/es-co';
 import { href } from '../../lib/site/paths';
 
@@ -14,8 +14,7 @@ const { current } = Astro.props;
 <header class="site-bar">
   <nav class="site-bar__nav" aria-label={copy.nav.label}>
     <a class="site-bar__home" href={href('/')} aria-label={copy.brand.homeLinkLabel}>
-      <Mark class="site-bar__mark" aria-hidden="true" />
-      <span class="site-bar__name">{copy.brand.name}</span>
+      <Logo class="site-bar__logo" aria-hidden="true" />
     </a>
     <a
       class="site-bar__link"
@@ -57,27 +56,19 @@ const { current } = Astro.props;
     gap: var(--space-s);
   }
 
-  /* The mark is one line tall, like the name, so both share one line box and one center. */
+  /* The lockup sets the height of the logo link; the link keeps the touch target height. */
   .site-bar__home {
     display: inline-flex;
     align-items: center;
-    gap: var(--space-s);
     min-block-size: var(--size-touch-min);
-    font-size: var(--font-size-2);
-    line-height: var(--font-line-height-heading);
-    text-decoration: none;
+    max-inline-size: 100%;
   }
 
-  .site-bar__mark {
-    inline-size: 1lh;
-    block-size: 1lh;
+  .site-bar__logo {
+    block-size: var(--size-logo);
+    inline-size: auto;
+    max-inline-size: 100%;
     flex: none;
-  }
-
-  .site-bar__name {
-    font-family: var(--font-display);
-    font-weight: var(--font-weight-display);
-    color: var(--color-accent);
   }
 
   .site-bar__link {

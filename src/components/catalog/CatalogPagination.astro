@@ -1,0 +1,33 @@
+---
+import Button from '../ui/Button.astro';
+import { copy } from '../../lib/copy/es-co';
+---
+
+<nav class="catalog-pagination" aria-label={copy.catalog.pagination.label} hidden>
+  <Button id="catalog-prev" type="button" variant="secondary">
+    {copy.catalog.pagination.previous}
+  </Button>
+  <p class="catalog-pagination__indicator" data-page-indicator></p>
+  <Button id="catalog-next" type="button" variant="secondary">
+    {copy.catalog.pagination.next}
+  </Button>
+</nav>
+
+<style>
+  .catalog-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-m);
+  }
+
+  .catalog-pagination[hidden] {
+    display: none;
+  }
+
+  .catalog-pagination__indicator {
+    margin: 0;
+    font-weight: var(--font-weight-bold);
+  }
+</style>

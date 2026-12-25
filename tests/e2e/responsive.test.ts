@@ -41,6 +41,45 @@ describe('responsive pages', () => {
       await expectAtMostOnePrimaryAction(page);
     });
 
+    it(`passes audits on an empty catalog at ${String(viewport.width)} x ${String(viewport.height)}`, async () => {
+      // Arrange
+      const { page } = await openPage(browser, SITE_PATH, viewport);
+      await page.$eval('input[name="comida"][value="desayuno"]', (element) => {
+        element.checked = true;
+        element.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      await page.$eval('input[name="dieta"][value="baja-en-sodio"]', (element) => {
+        element.checked = true;
+        element.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      await page.$eval('input[name="dificultad"][value="5"]', (element) => {
+        element.checked = true;
+        element.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+      await page.$eval('input[name="cocina"][value="freidora-de-aire"]', (element) => {
+        element.checked = true;
+        element.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+
+      // Act & Assert
+      const emptyHidden = await page.$eval('#catalog-empty', (element) =>
+        element.hasAttribute('hidden'),
+      );
+      expect(emptyHidden).toBe(false);
+      await expectNoHorizontalOverflow(page);
+      await expectTouchTargets(page);
+    });
+
+    it(`passes audits on catalog page 2 at ${String(viewport.width)} x ${String(viewport.height)}`, async () => {
+      // Arrange
+      const { page } = await openPage(browser, `${SITE_PATH}?pagina=2`, viewport);
+
+      // Act & Assert
+      await expectNoA11yViolations(page);
+      await expectNoHorizontalOverflow(page);
+      await expectTouchTargets(page);
+    });
+
     it(`passes audits on a recipe page at ${String(viewport.width)} x ${String(viewport.height)}`, async () => {
       // Arrange
       const { page } = await openPage(browser, `${SITE_PATH}recetas/pollo-con-mole/`, viewport);

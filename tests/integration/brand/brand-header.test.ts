@@ -2,7 +2,7 @@ import { experimental_AstroContainer as AstroContainer } from 'astro/container';
 import { describe, it, expect } from 'vitest';
 import BrandHeader from '../../../src/components/brand/BrandHeader.astro';
 import { copy } from '../../../src/lib/copy/es-co';
-import { tagsOf, tagsWhere, textOf } from '../../helpers/html';
+import { tagsOf, tagsWhere } from '../../helpers/html';
 
 const render = async (current?: 'recipes'): Promise<string> => {
   const container = await AstroContainer.create();
@@ -36,19 +36,32 @@ describe('BrandHeader', () => {
     expect(links).toHaveLength(2);
   });
 
-  it('links home with the accessible name and the brand name, marked by an aria-hidden mark', async () => {
+  it('links home with the accessible name and one aria-hidden inline logo lockup', async () => {
     // Arrange
     const html = await render();
 
     // Act
     const [home] = tagsWhere(html, 'a', { 'aria-label': copy.brand.homeLinkLabel });
-    const marks = tagsOf(html, 'svg');
+    const svgs = tagsOf(html, 'svg');
+    const [lockup] = svgs;
+    const [, , width = 0, height = 0] = (lockup?.['viewBox'] ?? '').split(/\s+/).map(Number);
 
     // Assert
     expect(home?.['href']).toBe('/recipe-cards/');
-    expect(textOf(html, 'span')).toContain(copy.brand.name);
-    expect(marks).toHaveLength(1);
-    expect(marks[0]?.['aria-hidden']).toBe('true');
+    expect(svgs).toHaveLength(1);
+    expect(lockup?.['aria-hidden']).toBe('true');
+    expect(width).toBeGreaterThan(height);
+  });
+
+  it('has no separate name text span', async () => {
+    // Arrange
+    const html = await render();
+
+    // Act
+    const names = tagsWhere(html, 'span', { class: 'site-bar__name' });
+
+    // Assert
+    expect(names).toEqual([]);
   });
 
   it('links to the catalog section with the Recetas label', async () => {

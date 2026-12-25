@@ -79,6 +79,54 @@ describe('filter matching', () => {
   });
 });
 
+describe('equipment filter semantics', () => {
+  const base = {
+    slug: 'recipe',
+    mealTypes: [],
+    diets: [],
+    mainFlavors: [],
+    difficulty: 1,
+  };
+  const none = { mealTypes: [], diets: [], mainFlavors: [], difficulty: [] };
+
+  it('does not match a no-cook entry against an equipment selection', () => {
+    // Arrange
+    const entry = { ...base, equipmentOptions: [[]] };
+
+    // Act
+    const selected = matches(entry, { ...none, equipment: ['air-fryer'] });
+    const unselected = matches(entry, { ...none, equipment: [] });
+
+    // Assert
+    expect(selected).toBe(false);
+    expect(unselected).toBe(true);
+  });
+
+  it('matches when any alternative option is covered by the selection', () => {
+    // Arrange
+    const entry = { ...base, equipmentOptions: [['oven'], ['air-fryer']] };
+
+    // Act
+    const result = matches(entry, { ...none, equipment: ['air-fryer'] });
+
+    // Assert
+    expect(result).toBe(true);
+  });
+
+  it('requires every item of an option to be selected', () => {
+    // Arrange
+    const entry = { ...base, equipmentOptions: [['stove', 'air-fryer']] };
+
+    // Act
+    const partial = matches(entry, { ...none, equipment: ['air-fryer'] });
+    const full = matches(entry, { ...none, equipment: ['stove', 'air-fryer'] });
+
+    // Assert
+    expect(partial).toBe(false);
+    expect(full).toBe(true);
+  });
+});
+
 describe('filter index', () => {
   it('builds one compact entry per recipe', () => {
     // Arrange

@@ -201,6 +201,9 @@ importers:
       '@fission-ai/openspec':
         specifier: 1.17.0
         version: 1.17.0(@types/node@24.19.5)
+      '@fontsource/passion-one':
+        specifier: 5.3.1
+        version: 5.3.1
       '@types/node':
         specifier: 24.19.5
         version: 24.19.5
@@ -225,6 +228,9 @@ importers:
       node-html-parser:
         specifier: 9.0.23
         version: 9.0.23
+      opentype.js:
+        specifier: 2.0.2
+        version: 2.0.2
       prettier:
         specifier: 3.10.3
         version: 3.10.3
@@ -639,6 +645,9 @@ packages:
 
   '@fontsource-variable/fraunces@5.3.2':
     resolution: {integrity: sha512-OGyiJOTaae2Wf6PO26LGuXTAgZTV11gb0vqs+F6xpmk5OkUvnCArlIT//2yV78XgYGvrgDPUJzC4Gq9jdso7DQ==}
+
+  '@fontsource/passion-one@5.3.1':
+    resolution: {integrity: sha512-uhDRCtnmZLMNIVzSuI4amJJUCnSYTjBXtoH/jUphyCzavA1zKeYP+/DskKq6YWUn6amikqc6MHXBicyIaS82rw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2147,6 +2156,10 @@ packages:
   oniguruma-to-es@4.3.6:
     resolution: {integrity: sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA==}
 
+  opentype.js@2.0.2:
+    resolution: {integrity: sha512-LliKRkSHBh8+muxnIv+d+C09WDH8KOJWttdsbRDpekgfSet0KkhbVVFPci+W8D+ijV52VhPvTipL+6FuYL0F+w==}
+    hasBin: true
+
   optionator@0.9.4:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
     engines: {node: '>= 0.8.0'}
@@ -3261,6 +3274,8 @@ snapshots:
   '@fontsource-variable/atkinson-hyperlegible-next@5.3.1': {}
 
   '@fontsource-variable/fraunces@5.3.2': {}
+
+  '@fontsource/passion-one@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -4706,6 +4721,8 @@ snapshots:
       oniguruma-parser: 0.12.2
       regex: 6.1.0
       regex-recursion: 6.0.2
+
+  opentype.js@2.0.2: {}
 
   optionator@0.9.4:
     dependencies:

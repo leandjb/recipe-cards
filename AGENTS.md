@@ -49,6 +49,7 @@ Each term has an English identifier for code, a Spanish label for the user inter
 | snapshot                 | `Copia de la fuente`      | The frozen source data of one recipe, with its photo hash, in `data/medlineplus/`.          |
 | scaffold                 | `Borrador`                | A new recipe file with the facts from the snapshot and empty judgment fields.               |
 | catalog                  | `Catálogo`                | The full list of recipes shown on the site.                                                 |
+| catalog page             | `Página del catálogo`     | One group of up to 12 matching recipes shown at a time on the catalog.                      |
 | filter group             | `Grupo de filtros`        | A set of options that narrows the catalog.                                                  |
 | equipment option         | `Opción de equipo`        | One set of kitchen equipment that can cook a recipe, considering alternatives.              |
 | URL selection parameters | `Parámetros de selección` | The Spanish query parameters that preserve catalog filter selections in the URL.            |
@@ -65,6 +66,7 @@ Each term has an English identifier for code, a Spanish label for the user inter
 | brand name               | `Casa Icaco`              | The name of the site, shown in the header and in every page title.                          |
 | slogan                   | `Eslogan`                 | The brand promise shown under the name and used as default description.                     |
 | brand mark               | `Isotipo`                 | The square drawing of an icaco under a roof, used as logo and icon.                         |
+| logo lockup              | `Logotipo`                | The brand mark and the name `Casa Icaco` drawn together in one SVG.                         |
 | palette primitive        | `Color base`              | One of the six named brand colors that every other color builds on.                         |
 | design token             | `Token de diseño`         | A named visual value, such as a color or a size, emitted as a CSS var.                      |
 | color role               | `Rol de color`            | A design token that names what a color is for, such as text or border.                      |
@@ -100,8 +102,8 @@ Each term has an English identifier for code, a Spanish label for the user inter
 | `src/assets/icons/`       | The custom outline icon set: 24 x 24, 2 px stroke, drawn with `currentColor`.                                               |
 | `src/styles/`             | Global base styles: reset, typography, links, focus ring and reduced motion.                                                |
 | `src/tools/design/`       | Node command-line tool that writes the token reference of the design system skill.                                          |
-| `src/assets/brand/`       | The SVG brand mark, the source of every brand icon.                                                                         |
-| `src/tools/brand/`        | Node command-line tool that generates the brand icons and share image.                                                      |
+| `src/assets/brand/`       | The SVG brand mark and logo lockup, the source of every brand icon and logo.                                                |
+| `src/tools/brand/`        | Node command-line tool that generates the logo lockup, the brand icons and the share image.                                 |
 | `src/tools/importer/`     | MedlinePlus importer: polite fetching, page parsing, photos, snapshots and scaffolds.                                       |
 | `src/tools/recipes/`      | Recipe checker and catalog checks: completeness and photo integrity.                                                        |
 | `src/content/recipes/`    | One folder per recipe: `recipe.yaml` and `photo.jpg`. Folder names are source slugs.                                        |
@@ -197,6 +199,7 @@ Project skills live in `.agents/skills/<name>/SKILL.md`. Load a skill when its p
 - Node runs TypeScript natively, so only erasable syntax is allowed: no `enum` and no `namespace`.
 - `localStorage` and `sessionStorage` keys use the `casa-icaco:` prefix.
 - Run `pnpm brand:assets` after changing `src/assets/brand/mark.svg`, and commit the files in `public/`. `rsvg-convert` rasterizes the mark, because ImageMagick's own SVG renderer drops strokes.
+- `pnpm brand:assets` also regenerates the logo lockup, `src/assets/brand/logo.svg` and `public/logo.svg`, from Passion One 900 through `@fontsource/passion-one`. Passion One is a build-time source only, and no page loads it.
 - `.unslop-anything/chart.md` records the brand and the accepted design exceptions for `unslop-anything`.
 - Colors and font sizes MUST come from design tokens. Convention tests reject raw values, emoji and the accent color outside the primary button, the lower third and the brand name.
 - Styles under `src/` MUST NOT declare shadows or scale elements on hover or focus; the flat-depth convention test in `tests/unit/conventions/design-conventions.test.ts` fails on both. Use the `rule` color role for decorative separators only.
@@ -206,7 +209,7 @@ Project skills live in `.agents/skills/<name>/SKILL.md`. Load a skill when its p
 - Icons are inlined with `set:html`, so scoped styles do not reach them. Style them with `:global(...)`.
 - `happy-dom` has no layout engine and no file `import.meta.url`. DOM helper tests stub element boxes and resolve fixtures from the project root.
 - `puppeteer` build scripts are denied in `pnpm-workspace.yaml`, so no browser is downloaded at install time.
-- Catalog filter changes use `history.replaceState`; they do not add a history entry for every chip toggle.
+- Catalog filter and page changes use `history.replaceState`; they do not add a history entry for every chip toggle or page. The `pagina` parameter is written only above page 1, and any filter change resets it.
 - Ingredient checklist state uses the `casa-icaco:checks:<slug>` session-storage prefix and resets on the catalog page.
 - Timer logic in `src/lib/cooking/` MUST receive time from the caller; browser code owns `Date.now()` and never the pure modules.
 - Wake lock is released automatically when hidden and MUST be re-acquired when the document becomes visible again.

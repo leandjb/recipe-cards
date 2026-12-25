@@ -1,6 +1,7 @@
 import type { Browser, Page } from 'puppeteer-core';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { launchBrowser, openPage, SITE_PATH } from '../helpers/e2e/page';
+import { expectNoHorizontalOverflow } from '../helpers/e2e/assertions';
 import { copy } from '../../src/lib/copy/es-co';
 import { tokens } from '../../src/lib/design/tokens';
 import { hexToRgb } from '../helpers/e2e/dom-audits';
@@ -11,6 +12,15 @@ const DESKTOP = { width: 1440, height: 900 };
 const SMALL_PHONE = { width: 320, height: 568 };
 const RECIPE_PATH = `${SITE_PATH}recetas/pollo-con-mole/`;
 const MAX_TABS = 300;
+const TOUCH_TARGET_PX = 48;
+const AUDITED_VIEWPORTS = [
+  { width: 320, height: 568 },
+  { width: 390, height: 844 },
+  { width: 844, height: 390 },
+  { width: 768, height: 1024 },
+  { width: 1024, height: 768 },
+  { width: 1440, height: 900 },
+];
 
 interface Box {
   readonly top: number;
@@ -53,32 +63,35 @@ describe('site bar', () => {
     await browser.close();
   });
 
-  it('shows the brand name in the header and the slogan only as the h1', async () => {
+  it('shows one aria-hidden logo lockup in the header and no name text, with the slogan only as the h1', async () => {
     // Arrange
     const { page } = await openPage(browser, SITE_PATH, DESKTOP);
 
     // Act
-    const header = await page.$eval('header', (element) => element.textContent);
+    const lockups = await page.$$eval('header a svg', (elements) =>
+      elements.map((element) => element.getAttribute('aria-hidden')),
+    );
+    const names = await page.$$('.site-bar__name');
     const heading = await page.$eval('h1', (element) => element.textContent.trim());
 
     // Assert
-    expect(header).toContain(copy.brand.name);
-    expect(header).not.toContain(copy.brand.slogan);
+    expect(lockups).toEqual(['true']);
+    expect(names).toEqual([]);
     expect(heading).toBe(copy.brand.slogan);
   });
 
-  for (const viewport of [PHONE, DESKTOP]) {
-    it(`aligns the mark with the name at ${String(viewport.width)} × ${String(viewport.height)}`, async () => {
+  for (const viewport of AUDITED_VIEWPORTS) {
+    it(`gives the logo link a touch target without horizontal overflow at ${String(viewport.width)} × ${String(viewport.height)}`, async () => {
       // Arrange
       const { page } = await openPage(browser, SITE_PATH, viewport);
 
       // Act
-      const mark = await boxOf(page, '.site-bar__mark');
-      const name = await boxOf(page, '.site-bar__name');
+      const home = await boxOf(page, '.site-bar__home');
 
       // Assert
-      expect(Math.abs(mark.height - name.height)).toBeLessThanOrEqual(2);
-      expect(Math.abs(mark.centerY - name.centerY)).toBeLessThanOrEqual(2);
+      expect(home.width).toBeGreaterThanOrEqual(TOUCH_TARGET_PX);
+      expect(home.height).toBeGreaterThanOrEqual(TOUCH_TARGET_PX);
+      await expectNoHorizontalOverflow(page);
     });
   }
 

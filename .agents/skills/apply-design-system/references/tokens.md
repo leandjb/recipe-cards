@@ -15,6 +15,7 @@ Generated from `src/lib/design/tokens.ts` by `pnpm design:reference`. Do not edi
 | `--color-border` | `#857463` |
 | `--color-focus` | `#2B231D` |
 | `--color-rating` | `#9A6510` |
+| `--color-rule` | `#C8B9A6` |
 | `--color-note-important-background` | `#FBE7B8` |
 | `--color-note-important-border` | `#9A6510` |
 | `--color-note-grandma-secret-background` | `#E4EBD9` |
@@ -62,19 +63,23 @@ Generated from `src/lib/design/tokens.ts` by `pnpm design:reference`. Do not edi
 
 | Token | Value |
 | --- | --- |
-| `--radius-control` | `0.25rem` |
-| `--radius-media` | `0.5rem` |
+| `--radius-control` | `0.5rem` |
+| `--radius-media` | `0.75rem` |
+| `--radius-pill` | `999rem` |
 
 ## size
 
 | Token | Value |
 | --- | --- |
 | `--size-touch-min` | `3rem` |
+| `--size-site-bar` | `4.5rem` |
+| `--size-logo` | `2.75rem` |
 | `--size-control-primary` | `3.5rem` |
 | `--size-checkbox-box` | `2rem` |
 | `--size-focus-width` | `3px` |
 | `--size-focus-offset` | `2px` |
 | `--size-border-width` | `2px` |
+| `--size-rule-width` | `1px` |
 | `--size-lower-third-band` | `0.5rem` |
 
 ## motion
@@ -82,6 +87,31 @@ Generated from `src/lib/design/tokens.ts` by `pnpm design:reference`. Do not edi
 | Token | Value |
 | --- | --- |
 | `--motion-duration` | `150ms` |
+
+## theme: solarized-light
+
+| Token | Value |
+| --- | --- |
+| `--color-page` | `#FDF6E3` |
+| `--color-surface` | `#EEE8D5` |
+| `--color-text` | `#073642` |
+| `--color-text-muted` | `#36474D` |
+| `--color-accent` | `#86300A` |
+| `--color-on-accent` | `#FDF6E3` |
+| `--color-border` | `#586E75` |
+| `--color-focus` | `#073642` |
+| `--color-rating` | `#8A6A00` |
+| `--color-rule` | `#93A1A1` |
+| `--color-note-important-background` | `#F7EBC6` |
+| `--color-note-important-border` | `#8A6A00` |
+| `--color-note-grandma-secret-background` | `#ECEFD0` |
+| `--color-note-grandma-secret-border` | `#5F6E00` |
+| `--color-note-substitution-background` | `#E0ECF4` |
+| `--color-note-substitution-border` | `#1F6FA8` |
+| `--color-note-food-safety-background` | `#F9E1DA` |
+| `--color-note-food-safety-border` | `#B02A27` |
+| `--color-note-storage-background` | `#DCEFEA` |
+| `--color-note-storage-border` | `#1D746C` |
 
 ## media
 

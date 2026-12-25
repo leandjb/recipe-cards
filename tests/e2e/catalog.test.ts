@@ -1,7 +1,8 @@
 import type { Browser } from 'puppeteer-core';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { tokens } from '../../src/lib/design/tokens';
-import { matches, type FilterIndexEntry } from '../../src/lib/filters/match';
+import { matches, type FilterIndexEntry, type FilterSelection } from '../../src/lib/filters/match';
+import { CATALOG_PAGE_SIZE } from '../../src/lib/filters/pagination';
 import { expectFocusRing } from '../helpers/e2e/assertions';
 import { hexToRgb } from '../helpers/e2e/dom-audits';
 import { launchBrowser, openPage, SITE_PATH } from '../helpers/e2e/page';
@@ -15,6 +16,30 @@ const EDITORIAL_VIEWPORTS = [
 
 const readIndex = async (page: import('puppeteer-core').Page): Promise<FilterIndexEntry[]> =>
   page.$eval('#recipe-index', (element) => JSON.parse(element.textContent) as FilterIndexEntry[]);
+
+const NO_SELECTION: FilterSelection = {
+  mealTypes: [],
+  diets: [],
+  mainFlavors: [],
+  equipment: [],
+  difficulty: [],
+};
+
+const firstPage = (index: FilterIndexEntry[], selection: Partial<FilterSelection>) =>
+  index
+    .filter((entry) => matches(entry, { ...NO_SELECTION, ...selection }))
+    .slice(0, CATALOG_PAGE_SIZE)
+    .map((entry) => entry.slug);
+
+const visibleSlugs = async (page: import('puppeteer-core').Page): Promise<string[]> =>
+  page.$$eval('li[data-result-slug]', (cards) =>
+    cards
+      .filter((card) => card.getAttribute('hidden') === null)
+      .map((card) => card.getAttribute('data-result-slug') ?? ''),
+  );
+
+const statusText = async (page: import('puppeteer-core').Page): Promise<string> =>
+  page.$eval('[role="status"]', (element) => element.textContent.replace(/\s+/g, ' ').trim());
 
 const setChip = async (
   page: import('puppeteer-core').Page,
@@ -55,43 +80,46 @@ describe('catalog page', () => {
     expect(cards).toHaveLength(index.length);
   });
 
+  it('shows the first page of every card on load', async () => {
+    // Arrange
+    const { page } = await openPage(browser, SITE_PATH, PHONE);
+    const index = await readIndex(page);
+
+    // Act
+    const visible = await visibleSlugs(page);
+    const status = await statusText(page);
+
+    // Assert
+    expect(visible).toEqual(index.slice(0, CATALOG_PAGE_SIZE).map((entry) => entry.slug));
+    expect(status).toBe(
+      `Mostrando 1 a ${String(CATALOG_PAGE_SIZE)} de ${String(index.length)} recetas`,
+    );
+  });
+
   it('filters by dinner and gluten-free and keeps the selection on reload', async () => {
     // Arrange
     const { page } = await openPage(browser, SITE_PATH, PHONE);
     const index = await readIndex(page);
-    const expected = index.filter((entry) =>
-      matches(entry, {
-        mealTypes: ['dinner'],
-        diets: ['gluten-free'],
-        mainFlavors: [],
-        equipment: [],
-        difficulty: [],
-      }),
-    );
+    const selection = { mealTypes: ['dinner'], diets: ['gluten-free'] };
+    const total = index.filter((entry) => matches(entry, { ...NO_SELECTION, ...selection })).length;
 
     // Act
     await setChip(page, 'input[name="comida"][value="cena"]', true);
     await setChip(page, 'input[name="dieta"][value="sin-gluten"]', true);
-    const visible = await page.$$eval('[data-result-slug]', (cards) =>
-      cards
-        .filter((card) => card.getAttribute('hidden') === null)
-        .map((card) => card.getAttribute('data-result-slug')),
-    );
+    const visible = await visibleSlugs(page);
+    const status = await statusText(page);
     await page.reload({ waitUntil: 'load' });
-    const afterReload = await page.$$eval('[data-result-slug]', (cards) =>
-      cards
-        .filter((card) => card.getAttribute('hidden') === null)
-        .map((card) => card.getAttribute('data-result-slug')),
-    );
+    const afterReload = await visibleSlugs(page);
 
     // Assert
-    expect(new Set(visible)).toEqual(new Set(expected.map((entry) => entry.slug)));
+    expect(visible).toEqual(firstPage(index, selection));
     expect(afterReload).toEqual(visible);
+    expect(status).toContain(` de ${String(total)} `);
     expect(new URL(page.url()).searchParams.get('comida')).toBe('cena');
     expect(new URL(page.url()).searchParams.get('dieta')).toBe('sin-gluten');
   });
 
-  it('uses equipment subsets and clears to every card', async () => {
+  it('uses equipment subsets and clears to the first page', async () => {
     // Arrange
     const { page } = await openPage(browser, SITE_PATH, PHONE);
     const index = await readIndex(page);
@@ -101,27 +129,59 @@ describe('catalog page', () => {
     // Act
     await page.click('#clear-filters');
     await setChip(page, 'input[name="cocina"][value="microondas"]', true);
-    const compatible = index.filter((entry) =>
-      matches(entry, {
-        mealTypes: [],
-        diets: [],
-        mainFlavors: [],
-        equipment: ['microwave'],
-        difficulty: [],
-      }),
-    );
-    const visible = await page.$$eval('[data-result-slug]', (cards) =>
-      cards
-        .filter((card) => card.getAttribute('hidden') === null)
-        .map((card) => card.getAttribute('data-result-slug')),
-    );
+    const visible = await visibleSlugs(page);
     await page.click('#clear-filters');
-    const cards = await page.$$('[data-result-slug]');
+    const afterClear = await visibleSlugs(page);
 
     // Assert
-    expect(new Set(visible)).toEqual(new Set(compatible.map((entry) => entry.slug)));
-    expect(cards).toHaveLength(index.length);
+    expect(visible).toEqual(firstPage(index, { equipment: ['microwave'] }));
+    expect(afterClear).toEqual(firstPage(index, {}));
     expect(new URL(page.url()).search).toBe('');
+  });
+
+  it('shows only recipes that use the air fryer and no no-cook recipe', async () => {
+    // Arrange
+    const { page } = await openPage(browser, SITE_PATH, PHONE);
+    const index = await readIndex(page);
+    const matching = index.filter((entry) =>
+      matches(entry, { ...NO_SELECTION, equipment: ['air-fryer'] }),
+    );
+
+    // Act
+    await setChip(page, 'input[name="cocina"][value="freidora-de-aire"]', true);
+    const visible = await visibleSlugs(page);
+    const status = await statusText(page);
+
+    // Assert
+    expect(visible.length).toBeGreaterThan(0);
+    for (const slug of visible) {
+      const options = index.find((entry) => entry.slug === slug)?.equipmentOptions ?? [];
+      expect(options.some((option) => option.includes('air-fryer'))).toBe(true);
+      expect(options.some((option) => option.length === 0)).toBe(false);
+    }
+    expect(status).toContain(` de ${String(matching.length)} `);
+  });
+
+  it('pages forward, keeps the page on reload and focuses the heading', async () => {
+    // Arrange
+    const { page } = await openPage(browser, SITE_PATH, PHONE);
+    const index = await readIndex(page);
+
+    // Act
+    await page.click('#catalog-next');
+    const visible = await visibleSlugs(page);
+    const focused = await page.evaluate(() => document.activeElement?.textContent.trim());
+    const pageParam = new URL(page.url()).searchParams.get('pagina');
+    await page.reload({ waitUntil: 'load' });
+    const afterReload = await visibleSlugs(page);
+
+    // Assert
+    expect(visible).toEqual(
+      index.slice(CATALOG_PAGE_SIZE, CATALOG_PAGE_SIZE * 2).map((entry) => entry.slug),
+    );
+    expect(pageParam).toBe('2');
+    expect(afterReload).toEqual(visible);
+    expect(focused).toBe('Recetas saludables');
   });
 
   it('shows an empty state for a combination with no match', async () => {
@@ -179,8 +239,19 @@ describe('catalog page', () => {
       return element?.hidden ?? true;
     });
 
+    const clearButtons = await page.evaluate(() =>
+      [...document.querySelectorAll<HTMLElement>('button')]
+        .filter((button) => button.textContent.trim() === 'Quitar filtros')
+        .map((button) => button.getBoundingClientRect().height > 0),
+    );
+    await page.click('#clear-filters');
+    const afterClear = await visibleSlugs(page);
+
     // Assert
     expect(emptyHidden).toBe(false);
+    expect(clearButtons).toEqual([true]);
+    expect(afterClear).toEqual(firstPage(index, {}));
+    expect(new URL(page.url()).search).toBe('');
   });
 
   it('restores selection after back navigation from a recipe', async () => {
@@ -225,12 +296,22 @@ describe('catalog page', () => {
       return element?.hidden ?? false;
     });
 
-    // Assert
     if (response === null) {
       throw new Error('No no-JavaScript response');
     }
     expect([200, 304]).toContain(response.status());
+    const hiddenCards = await page.$$('li[data-result-slug][hidden]');
+    const paginationShown = await page.evaluate(
+      () =>
+        getComputedStyle(
+          document.querySelector('nav[aria-label="P\u00e1ginas de recetas"]') as Element,
+        ).display !== 'none',
+    );
+
+    // Assert
     expect(cards.length).toBeGreaterThan(0);
+    expect(hiddenCards).toHaveLength(0);
+    expect(paginationShown).toBe(false);
     expect(formHidden).toBe(true);
   });
 
@@ -263,14 +344,16 @@ describe('catalog page', () => {
       const { page } = await openPage(browser, SITE_PATH, viewport);
 
       // Act
-      const photos = await page.$$eval('.recipe-card img', (images) =>
-        images.map((image) => {
-          const box = image.getBoundingClientRect();
-          return {
-            radius: getComputedStyle(image).borderTopLeftRadius,
-            ratio: box.width / box.height,
-          };
-        }),
+      const photos = await page.$$eval(
+        'li[data-result-slug]:not([hidden]) .recipe-card img',
+        (images) =>
+          images.map((image) => {
+            const box = image.getBoundingClientRect();
+            return {
+              radius: getComputedStyle(image).borderTopLeftRadius,
+              ratio: box.width / box.height,
+            };
+          }),
       );
 
       // Assert

@@ -61,7 +61,12 @@ const slugForId = <TId extends string>(
   entries: readonly { id: TId; urlSlug?: string }[],
 ): string | undefined => entries.find((entry) => entry.id === id)?.urlSlug;
 
-export const serializeSelection = (selection: FilterSelection): string => {
+export const parsePage = (params: URLSearchParams): number => {
+  const value = params.get('pagina');
+  return value !== null && /^[1-9]\d*$/.test(value) ? Number(value) : 1;
+};
+
+export const serializeSelection = (selection: FilterSelection, page = 1): string => {
   const params = new URLSearchParams();
   const mealValues = selection.mealTypes
     .map((id) => slugForId(id as (typeof mealTypes)[number]['id'], mealTypes))
@@ -107,6 +112,10 @@ export const serializeSelection = (selection: FilterSelection): string => {
     [...new Set(selection.difficulty)].forEach((value) => {
       params.append('dificultad', String(value));
     });
+  }
+
+  if (page > 1) {
+    params.set('pagina', String(page));
   }
 
   return params.toString();

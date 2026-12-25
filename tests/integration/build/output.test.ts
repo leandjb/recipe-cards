@@ -179,6 +179,20 @@ describe('static build output', () => {
     expect(thirdParty).toEqual([]);
   });
 
+  it('declares no Passion One font face, because the lockup is outlined at build time', () => {
+    // Arrange
+    const faces = stylesheetSources().flatMap(fontFaces);
+
+    // Act
+    const passionOne = faces.filter(
+      (face) =>
+        /passion one/i.test(face.family) || face.urls.some((url) => /passion-one/i.test(url)),
+    );
+
+    // Assert
+    expect(passionOne).toEqual([]);
+  });
+
   it('keeps external URLs unchanged', () => {
     // Arrange
     const external = htmlFiles().flatMap((file) =>

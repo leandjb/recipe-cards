@@ -36,7 +36,7 @@ export const matches = (entry: FilterIndexEntry, selection: FilterSelection): bo
   }
 
   const selected = new Set(selection.equipment);
-  return entry.equipmentOptions.some((option) =>
-    option.every((equipment) => selected.has(equipment)),
+  return entry.equipmentOptions.some(
+    (option) => option.length > 0 && option.every((equipment) => selected.has(equipment)),
   );
 };
